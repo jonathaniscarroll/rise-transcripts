@@ -4,7 +4,7 @@ This repository holds source presentation subtitles and corrected translations. 
 
 ## Required first step for every task
 
-Read the current version of this README, including the glossary and unresolved terms, before every translation, correction, or review. Also read AGENTS.md, the requested source and target files, and any relevant existing correction script or review notes. Do not rely on an earlier chat, a cached glossary, or filenames alone to identify the spoken language.
+Read the current version of this README, including the glossary and unresolved terms, before every translation, correction, or review. Also read AGENTS.md, STATUS.md, the requested source and target files, and any relevant existing correction script or review notes. Do not rely on an earlier chat, a cached glossary, or filenames alone to identify the spoken language.
 
 This document is the project's shared terminology record. Update it when a task establishes a useful term, name, translation decision, or unresolved ambiguity. Read the updated version again when starting the next task. A README cannot force an unrelated future chat to load it: use a prompt from PROMPTS.md to make that requirement explicit.
 
@@ -12,11 +12,13 @@ This document is the project's shared terminology record. Update it when a task 
 
 - Root SRT files: original inputs. Do not overwrite, rename, or delete them without explicit approval.
 - corrected/<speaker>-en.srt and corrected/<speaker>-fr.srt: corrected deliverables. Use -es or another appropriate language code when required; do not assume every pair is English/French.
+- corrections/<speaker>-<lang>.txt: reviewed cue-level corrections that the generator applies to a root SRT file (see below).
 - scripts/: reproducible correction or validation scripts.
 - .github/workflows/: automation. Inspect relevant workflows before changing files that may trigger them.
 - README.md: workflow, glossary, and unresolved terminology.
 - AGENTS.md: short instructions for assistants working in the repository.
 - PROMPTS.md: copy-ready requests for future tasks.
+- STATUS.md: list of completed, in-progress and to-do transcripts. Update it in the same commit as each batch of corrected files.
 
 Keep existing filename spelling and case for source references. Ignore files beginning with ._ when pairing transcripts; do not delete them as part of a translation task. Do not create empty subtitle files, abbreviated transcripts, or scripts in place of the requested SRT deliverables.
 
@@ -31,15 +33,18 @@ Keep existing filename spelling and case for source references. Ignore files beg
 7. Preserve each file's original cue numbers and timestamps by default, even when the two languages have different cue counts. Do not force a one-to-one cue alignment. Revise within the existing cues where possible; check sentence continuity and meaning across boundaries. Any redistribution of text still needs playback review for precise synchronization. Retiming, merging, or splitting cues requires explicit permission.
 8. Update the glossary with new decisions and unresolved terms, including evidence and the presentation/timecode where useful. Keep verified spellings, project conventions, and provisional readings separate. Do not promote a guess into a rule because it appeared in an earlier corrected file.
 9. Validate the complete outputs. Check sequential cue numbers, expected cue counts, SRT timestamp syntax, positive durations, nonempty text, and exact timestamp preservation when retiming was not authorized. Flag pre-existing overlaps, new overlaps, excessive reading speed, and awkward line breaks. Aim for two display lines and roughly 42 characters per line where feasible; these are project review targets, not certification to a broadcaster's specification. Never drop content merely to pass a formatting check.
-10. Review the diff against the originals and prior corrected versions. Ensure nothing is missing, duplicated, reordered, silently fact-checked, or left as machine-translation nonsense. Report unresolved uncertainty markers and whether audio was checked. Mark work as an editorial draft until the required review is complete.
+10. Review the diff against the originals and prior corrected versions. Ensure nothing is missing, duplicated, reordered, silently fact-checked, or left as machine-translation nonsense. When a correction row replaces a cue, confirm that every original word that should survive is still present: a replacement row replaces the whole cue, including lines the editor did not retype. Report unresolved uncertainty markers and whether audio was checked. Mark work as an editorial draft until the required review is complete.
 11. Prepare the corrected SRT files and relevant documentation changes. Obtain any confirmation required by the connector before committing the exact approved content. Prefer direct file commits; use generation workflows only when appropriate and explicitly approved. Do not add automation or broaden token permissions silently.
-12. Verify the actual repository results after committing. If a workflow generates the files, verify the generated SRT files, not just the workflow commit. Report the output paths and verified commit. Never say 'uploaded', 'committed', or 'finished' when the action is only proposed, queued, or unverified.
+12. Verify the actual repository results after committing. If a workflow generates the files, read the generated SRT files back from GitHub and compare them with the originals, not just the workflow commit. Report the output paths and verified commit. Never say 'uploaded', 'committed', or 'finished' when the action is only proposed, queued, or unverified.
 
-## Existing Tonya automation
+## Generation automation
 
-The repository contains scripts/correct_tonya.py and .github/workflows/correct-tonya.yml. The workflow runs on changes to those two paths on main, or by manual dispatch, and generates corrected/tonya-en.srt and corrected/tonya-fr.srt before committing them. The script checks the original input hashes and expects 902 English cues and 999 French cues. These counts apply to Tonya only.
+Two generators exist. Both write only to corrected/ and read the untouched root files.
 
-Do not run this script on another presentation or treat its hard-coded substitutions as a general translation system. It can overwrite Tonya's corrected outputs when rerun. Keep future approved Tonya edits consistent with the generator, or propose an explicit change to the generation policy. Updating this README alone does not update the script's embedded corrections or automatically apply glossary changes to any subtitles. Tonya's existing outputs are editorial drafts, not an audio-certified gold standard.
+- Tonya (older, specific): scripts/correct_tonya.py with .github/workflows/correct-tonya.yml generates corrected/tonya-en.srt and corrected/tonya-fr.srt. The script checks the original input hashes and expects 902 English cues and 999 French cues. Do not run it on another presentation or treat its hard-coded substitutions as a general translation system. It can overwrite Tonya's corrected outputs when rerun. Tonya's outputs are editorial drafts, not an audio-certified gold standard.
+- Patch-based (general): scripts/apply_corrections.py with .github/workflows/apply-corrections.yml. For each corrections/<speaker>-<lang>.txt it checks the source file's git blob hash and cue count, replaces only the listed cues, keeps every cue number and timestamp, and writes the @output file. Rows look like SPAN|ANCHOR|NEW TEXT. ANCHOR is a phrase from the first original cue (matched forward in file order, case-insensitive, curly and straight apostrophes treated alike). Use ' // ' between cue texts for an explicit split across SPAN cues. A row replaces the entire cue text, so retype every word that should remain. The workflow runs on changes to corrections/, the script, or the workflow file, and commits generated files to main. If an anchor, hash or count check fails, no file is written.
+
+Updating this README alone does not change any SRT.
 
 ## Living glossary and decisions
 
@@ -49,7 +54,7 @@ Status meanings:
 - Provisional: plausible contextual reading; do not apply globally without review.
 - Needs audio/context: not resolved; keep out of automatic replacements.
 
-The initial entries below carry forward decisions and sources from the Tonya review. Their scope and uncertainty are intentional.
+The entries below carry forward decisions and sources from the Tonya and Kim reviews. Their scope and uncertainty are intentional.
 
 | English / source form | French / preferred treatment | Meaning and usage | Status / evidence |
 | --- | --- | --- | --- |
@@ -57,16 +62,18 @@ The initial entries below carry forward decisions and sources from the Tonya rev
 | SamQwan / Sam'Gwan | Preserve the verified chosen spelling in context. | Public artist-name variants exist; the stage-name passage in the transcript is not thereby resolved. | Verified public name, needs audio for the spoken introduction: S2. |
 | Eddy Firmin | Eddy Firmin | Symposium participant; do not substitute Eddie without evidence. | Verified spelling: S1. |
 | Wendi Lee Wilson | Wendi Lee Wilson | Symposium participant; Wendi is the documented first-name spelling. | Verified spelling: S1. |
-| NSCAD | NSCAD | Preserve the institutional acronym; not NASCAR. | Verified institution/context: S1, S2. |
+| NSCAD | NSCAD | Preserve the institutional acronym; not NASCAR (recurs in Tonya and Kim). | Verified institution/context: S1, S2. |
 | Institute for the Study of Canadian Slavery | Retain the official English name unless an official French name is verified. | Institution named in NSCAD's account of Tonya's residency; do not invent an official French title. | Verified official English name: S2. |
 | Foundry Hill | Foundry Hill | Truro community also called 'the Hill'; not 'Founders Hill'. | Verified spelling and local context: S3. |
 | Wabasca; Bigstone Cree Nation | Wabasca; retain Bigstone Cree Nation for the official organization; descriptive 'Cris de Bigstone' where appropriate. | Place and nation names, not an adjective meaning 'very big Stone'. A place-name check does not verify a speaker's genealogy. | Verified English names: S4; descriptive French is a project convention. |
 | Mi'kmaq / Mi'kmaw / Mi'kma'ki | Preserve appropriate community spellings and distinguish the terms. | Do not treat people, language/adjectival forms, and territory as interchangeable. Check the context and authoritative community usage before changing a form. | Context-sensitive project convention; unresolved cases need a community source or audio. |
 | unceded territory | territoire non cédé | Territorial acknowledgement; not 'unseated' or 'territoire déposé'. | Project convention; English acknowledgement context: S1. |
-| Black Loyalists | loyalistes noirs | Historical group name; not 'Black lawless'. | Project convention, historical terminology; preserve the speaker's claim. |
+| Black Loyalists | loyalistes noirs | Historical group name; not 'Black lawless'. Plural in 'granted to Black Loyalists'. | Project convention, historical terminology; preserve the speaker's claim. |
 | Jamaican Maroons | Marrons jamaïcains | Historical group name; not literal colour terminology. | Project convention, historical terminology. |
 | African Nova Scotian / Black Nova Scotian | Néo-Écossais noir / Néo-Écossaise noire, or a context-appropriate descriptive expression | Preserve the speaker's particular self-identification; these are not automatic replacements for every use of African, Black, or Scotian. | Project convention; match grammatical gender and context. |
+| African Nova Scotian vs. Afro Nova Scotian | Néo-Écossais d'origine africaine vs. afro-néo-écossais(e) | Kim contrasts the two terms, so the French must keep them distinct. The official French term for 'African Nova Scotian' was not verified. | Provisional project convention (Kim, about 01:20 and 06:35); needs an official French source. |
 | Indigenous | autochtone | Default French choice in these presentations; not a claim that every person or community uses identical identity terms. | Project convention. |
+| Indigenous Black Canadian (IBC) | IBC; Canadienne noire autochtone (Kim) | Kim's self-chosen term. The transcript's 'IBC and not an S' is read as 'IBC and not ANS' (African Nova Scotian). Identity wording is the speaker's own. | Provisional reading of 'an S' (Kim, about 16:10); needs audio. |
 | kinship | parenté; liens de parenté | Family and relational connections; do not automatically replace with fraternité. | Project convention. |
 | land dispossession | dépossession des terres; dépossession foncière | Loss or taking of land; not 'dispositions des terres'. | Project convention. |
 | deed / land title | acte de propriété / titre de propriété | Select by legal context; not every occurrence of 'act' refers to a deed. | Project convention, context-sensitive. |
@@ -78,8 +85,22 @@ The initial entries below carry forward decisions and sources from the Tonya rev
 | Taurus | Taureau | Probable reading of 'tourist' in the personality/astrological remarks. | Provisional: Tonya, about 21:31 and 29:10; needs audio. |
 | tinctures | teintures; teintures médicinales | Probable reading of 'tensions' in the medicinal-preparation passage. | Provisional: Tonya, about 39:49 onward; needs audio. |
 | infungibility / infungible practice | Record the presenter's established French term before choosing a preferred equivalent. | Central symposium terminology; do not silently substitute non-fungible-token terminology or collapse theoretical distinctions. | Needs presentation-specific definition and bilingual source. |
+| Nnedi Okorafor; Africanfuturism / Africanfuturist | Nnedi Okorafor; africanfuturisme / africanfuturiste | Nigerian-American author who coined the term and distinguishes it from Afrofuturism. The transcript gave 'Nita Okafor' and 'African Futurism / African futurist'; the coined form is one word. Kim says the term is 'capitalized'; keep her wording. | Verified spelling: S5 (Kim, about 05:40 to 06:20). |
+| Afrofuturism | afrofuturisme | Distinct from Africanfuturism (Kim's source says it focuses on the Black diasporic experience). | Project convention. |
+| George Elliott Clarke | George Elliott Clarke | Poet and writer; not 'Eliot'. | Verified spelling: S6 (Kim, about 08:28). |
+| Beatrice Chancy | Beatrice Chancy | Verse play and opera by Clarke (libretto); not 'Beaches Clancy'. Keep the title untranslated. | Verified title: S6 (Kim, about 09:39 to 09:49). |
+| Measha Brueggergosman | Measha Brueggergosman | Soprano who sang the title role in the opera's premiere; transcript gave 'Misha. Bruce.' | Verified spelling and role: S6; the audio of the two-cue name is not checked (Kim, about 09:53). |
+| One Heart Broken Into Song | One Heart Broken Into Song (title kept in English) | Film with a screenplay by Clarke, set in Whylah Falls. Kim says it was never released; that claim is not checked. | Verified title: S6 (Kim, about 08:55). |
+| George & Rue | George & Rue (title kept in English) | Clarke's novel about brothers and a crime in Nova Scotia, as Kim describes it. | Provisional title; not source-checked in this task (Kim, about 09:15). |
+| Wanda Thomas Bernard | l'honorable Wanda Thomas Bernard | Senator for Nova Scotia (East Preston). Kim reads from her statement; the transcript's 'Sadek' is 'static' ('never been simple, static or easily claimed'), and 'defined by welcome and exclusion, rejection and resilience, struggle and survival'. Kim's reading differs slightly from the printed text; keep Kim's wording where it does. | Verified name and quoted passage: S7 (Kim, about 06:56 to 08:00). |
+| First Baptist Church (Toronto); Elder Washington Christian | église baptiste First Baptist; l'ancien (Elder) Washington Christian | Founded in 1826 by Elder Washington Christian and 12 people who escaped slavery; the transcript's '1860 / 26' is 1826, matching Kim's remark that it just celebrated 200 years. | Verified: S8 (Kim, about 02:15). |
+| Underground Railroad | chemin de fer clandestin | Standard Canadian French for the historical network; not 'métro'. | Project convention. |
+| Adinkra | adinkra | West African symbols; transcript gave 'a drink of symbols' and 'intricacies'. | Provisional (Kim, about 13:09 and 13:23); needs audio. |
+| Black Death; Red Earth; Looking Back While Moving Forward; Visual Biography; The Funeral for the N-word; The Black Default | Keep the English titles; add a short descriptive translation only if needed | Kim's artwork and presentation titles. 'Black Death' is a painting title here, not the plague; French must not translate it as 'la peste noire'. The French title of the presentation is 'The Black Default' in guillemets. | Provisional titles (capitalization inferred from the spoken titles); needs the slide deck or audio. |
+| WIF Club (West Indian Federation) | club WIF; West Indian Federation | Toronto social club where Kim's parents went; transcript gave 'the with club'. | Provisional reading of 'with' (Kim, about 03:47); needs audio. |
+| 'to group people' (not 'to gather people') | regrouper les gens selon leurs traits physiques | Social-construct passage on racial labels. | Provisional reading (Kim, about 01:12); needs audio. |
 
-### Evidence used for initial entries
+### Evidence used for entries
 
 S1: NSCAD symposium programme and acknowledgement: https://nscad.ca/rise-symposium-ii/
 
@@ -88,6 +109,14 @@ S2: NSCAD artist profile, including public artist name and residency institution
 S3: Colchester Historeum, African Nova Scotian History in Truro and Colchester, including Foundry Hill: https://colchesterhistoreum.ca/cmsb/uploads/african-nova-scotian-history-part-i-and-part-ii-combined-9-august-2023.pdf
 
 S4: Bigstone Cree Nation, official website: https://www.bigstone.ca/
+
+S5: Nnedi Okorafor, 'Africanfuturism Defined': http://nnedi.blogspot.com/2019/10/africanfuturism-defined.html
+
+S6: George Elliott Clarke, performances list (film, opera and libretto credits): https://www.georgeelliottclarke.net/performances-full-list ; Canadian Encyclopedia entry for Clarke (Beatrice Chancy premiere with Measha Brueggergosman): https://thecanadianencyclopedia.ca/index.php/en/article/george-elliott-clarke
+
+S7: Senator Wanda Thomas Bernard, 'Welcome and exclusion, struggle and survival' (Senate of Canada, 10 July 2026): https://sencanada.ca/en/sencaplus/opinion/welcome-and-exclusion-struggle-and-survival-reflections-on-being-canadian-senator-bernard/
+
+S8: First Baptist Church Toronto, Black history page: https://www.fbctoronto.ca/black-history
 
 These references support specific spelling/context decisions, not all historical, legal, or genealogical assertions made in a presentation. If a reference is unavailable, state that rather than claiming a new verification.
 
@@ -105,11 +134,20 @@ Use this structure, extending the table or adding a longer note when necessary:
 
 Do not store unnecessary personal or genealogical information. Record only what is needed to interpret and translate the presentation. Keep conflicting evidence visible; do not overwrite a decision without explaining the change.
 
+## Speaker notes
+
+- Tonya Paris: uses she/her; French uses feminine agreement for her own statements.
+- Kim (Cain): speaks of herself as a Black woman; the existing French translation used masculine agreement for her own statements, which the corrected French changes to feminine. Timecodes cited above are approximate.
+
 ## Unresolved items carried from Tonya
 
 The spoken artist-name introduction; the opening greeting and pronunciation commentary; unidentified nation/reserve/lake names; the Matthew/Mathieu de Costa name variants and burial-place wording; programme and residential-school names; several family names; the museum-display title; and medicinal-practice names need audio or additional context. The Taurus, Tracadie, Eskasoni/Shubie, Westphal, and tinctures readings should not become blanket substitutions. Public place-name evidence and phonetic plausibility are not the same as an audio check.
 
 Preserve the distinction between editorial repair and factual review for claims about ancestry, Indigenous citizenship, reserve counts, settlement chronology, Membertou, da Costa, land rights, and laws. If factual review is requested, document it separately rather than silently changing the subtitles.
+
+## Unresolved items carried from Kim
+
+'Upper Air Monastery' (schoolhouse place, marked [place name unclear]); 'Anna' (place where Kim's mother is from, marked); the school name (transcript gave 'Ashley Jefferson', marked); the 'David Woods' exhibition and its title (the transcript's 'in this place show' may be a title; left as spoken in English and marked [titre incertain] in French); the Wikipedia term in 'black engineering ingenuity' (marked [term unclear]); the surname 'Ash' for the photographed students; the spoken form of 'Paramount' (venue); 'red clay' versus 'Red Earth'; whether 'he went through all of the symbols' meant 'we' (changed to 'we'); and who 'didn't know that there was slavery here in Canada' (the subject is missing, so the French uses an impersonal 'on'). The 'with club' to WIF Club, 'gather' to 'group', Adinkra, and 'an S' to ANS readings need audio before they become rules. The 'Honourable Wanda Thomas Bernard' passage was checked against her published text, but Kim's spoken version differs slightly in places and was kept as spoken.
 
 ## Completion message
 
