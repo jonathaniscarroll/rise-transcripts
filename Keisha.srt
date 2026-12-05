@@ -1,0 +1,4267 @@
+﻿1
+00:00:08,008 --> 00:00:08,375
+this morning.
+
+2
+00:00:08,375 --> 00:00:09,609
+I'll just get right down to it.
+
+3
+00:00:09,609 --> 00:00:14,681
+I hope everyone had a good night and 
+is ready for our first day of conference.
+
+4
+00:00:15,215 --> 00:00:18,251
+So our first speaker
+this morning is Kisha Coffee,
+
+5
+00:00:18,485 --> 00:00:22,655
+and Kisha is a public historian,
+a curator, and a children's book author
+
+6
+00:00:23,123 --> 00:00:27,527
+whose work centers black history in Canada
+from the 17th to the 18th century.
+
+7
+00:00:27,727 --> 00:00:32,165
+She is founder and CEO of Black
+Legacy Collective, which is a national
+
+8
+00:00:32,165 --> 00:00:36,569
+nonprofit preserving black history,
+heritage, and material culture.
+
+9
+00:00:36,936 --> 00:00:41,808
+She co-curated the permanent Black History
+exhibit at Upper Canada Village,
+
+10
+00:00:41,908 --> 00:00:46,146
+which received the 2026 National Trust
+for Canada Governor's Award.
+
+11
+00:00:47,747 --> 00:00:51,751
+She was also the first external curator
+for the Canadian Museum of History.
+
+12
+00:00:51,951 --> 00:00:55,688
+Hands on history series
+with Reclaiming Leisure.
+
+13
+00:00:55,755 --> 00:00:57,891
+Black, White That celebration.
+
+14
+00:00:57,891 --> 00:00:59,426
+He is competing an M.A.
+
+15
+00:00:59,426 --> 00:01:03,163
+in Canadian Studies, Heritage
+and Planning at Carleton
+
+16
+00:01:03,163 --> 00:01:07,834
+and begins of PhD in History
+at Concordia in January 2027.
+
+17
+00:01:08,568 --> 00:01:12,672
+She's the author of the bestselling D
+is for Dazzling
+
+18
+00:01:12,672 --> 00:01:16,810
+the Time Keepers and C is for Courageous
+The Three Hours.
+
+19
+00:01:17,610 --> 00:01:22,549
+Kisha lives and works in on Algonquin
+Anishinaabe territory.
+
+20
+00:01:22,649 --> 00:01:24,617
+So join me in welcoming Kesha.
+
+21
+00:01:29,389 --> 00:01:31,157
+Hello.
+
+22
+00:01:31,157 --> 00:01:33,526
+So, how are you?
+
+23
+00:01:33,526 --> 00:01:34,994
+Good morning.
+
+24
+00:01:34,994 --> 00:01:36,229
+So my books.
+
+25
+00:01:36,229 --> 00:01:38,364
+Because I know Doctor Bonnar.
+
+26
+00:01:38,364 --> 00:01:39,666
+They are in English and French.
+
+27
+00:01:39,666 --> 00:01:44,604
+So Dieter Diamond, sepulchral is P
+are the guardian of the top.
+
+28
+00:01:44,971 --> 00:01:47,807
+So I'm going to talk to you today
+
+29
+00:01:47,807 --> 00:01:51,244
+about some of my work that combines
+
+30
+00:01:51,711 --> 00:01:57,083
+my historical practice
+with heritage planning, my Ma,
+
+31
+00:01:57,217 --> 00:02:01,354
+and some curatorial work
+that I've done for various museums.
+
+32
+00:02:01,888 --> 00:02:04,891
+So my Ma is titled
+
+33
+00:02:05,058 --> 00:02:08,995
+who's in the room A Black Curators View
+Through the Looking-Glass,
+
+34
+00:02:09,295 --> 00:02:14,234
+and it looks at body memory
+as an fungible practice,
+
+35
+00:02:14,534 --> 00:02:18,371
+and where black knowledge is allowed
+to stand within Canadian museums.
+
+36
+00:02:20,573 --> 00:02:23,176
+So first,
+I want to preface this by saying that
+
+37
+00:02:23,176 --> 00:02:28,548
+I am in territory as a visitor,
+and African Nova Scotian communities
+
+38
+00:02:28,648 --> 00:02:33,286
+have kept these histories long
+before any institution has been asked.
+
+39
+00:02:33,486 --> 00:02:37,423
+And when I say the room, my titles to
+
+40
+00:02:37,490 --> 00:02:41,728
+my screens are probably a little bit
+more filled in than usual,
+
+41
+00:02:41,794 --> 00:02:45,965
+because I'm so used to teaching
+for great eights and great minds.
+
+42
+00:02:45,965 --> 00:02:49,636
+So I put a lot of the stuff
+that I like to say on the slides.
+
+43
+00:02:49,636 --> 00:02:53,072
+So the room is where an institute decides
+what is told,
+
+44
+00:02:53,406 --> 00:02:56,176
+in what order, and by whom and for whom.
+
+45
+00:02:56,176 --> 00:02:59,479
+So when we look at Mizuno,
+we are looking at the curators
+
+46
+00:02:59,746 --> 00:03:03,750
+and the managers, the supervisors,
+but also you're looking at aloft
+
+47
+00:03:03,816 --> 00:03:07,287
+times the board,
+because a lot of these things come through
+
+48
+00:03:07,687 --> 00:03:10,690
+whenever you see friends of the museum.
+
+49
+00:03:10,723 --> 00:03:12,292
+Those are foundations.
+
+50
+00:03:12,292 --> 00:03:15,128
+Those are always
+the fundraising arms of the museum.
+
+51
+00:03:15,128 --> 00:03:19,766
+And where money goes and where money flows
+is what the sides, what is shown.
+
+52
+00:03:19,933 --> 00:03:22,802
+And as we know, traditionally,
+black history
+
+53
+00:03:22,802 --> 00:03:27,373
+is never included in these conversations
+except when it was 2020,
+
+54
+00:03:28,675 --> 00:03:31,911
+in front of all knowledge
+that cannot be swapped or absorbed.
+
+55
+00:03:32,045 --> 00:03:35,048
+The refusal of fungibility,
+which was Hartman's term
+
+56
+00:03:35,048 --> 00:03:37,917
+for the captive body,
+made interchangeable.
+
+57
+00:03:37,917 --> 00:03:42,989
+So what I had with my exhibit
+at the Canadian Museum of History,
+
+58
+00:03:42,989 --> 00:03:48,161
+this is a temporary five year
+exhibit from 2025, you'll go until 2030.
+
+59
+00:03:48,361 --> 00:03:52,165
+It's cycling through with a beaver exhibit
+
+60
+00:03:52,165 --> 00:03:55,835
+that they have there as well
+that talks about the trade, the fur trade.
+
+61
+00:03:55,935 --> 00:04:01,007
+So I titled the exhibit Reclaiming Leisure
+Black Life and Celebration.
+
+62
+00:04:01,040 --> 00:04:04,010
+And it was a combination
+
+63
+00:04:04,010 --> 00:04:09,148
+of my practicum journal for my project,
+plus a position
+
+64
+00:04:09,148 --> 00:04:13,086
+that I had created for myself
+by going to the museum and saying, hey,
+
+65
+00:04:13,086 --> 00:04:17,123
+I've got this project that I need to do,
+give me a job.
+
+66
+00:04:17,357 --> 00:04:21,694
+And I was very fortunate that they agreed,
+and they also told me
+
+67
+00:04:21,694 --> 00:04:24,297
+only after I had started
+that I was the first one to do it.
+
+68
+00:04:24,297 --> 00:04:26,566
+So that was wonderful.
+
+69
+00:04:26,566 --> 00:04:29,569
+It was also good because it helped 
+prevent my nose at the beginning.
+
+70
+00:04:30,003 --> 00:04:33,640
+So I have my meeting notes, my journals,
+I kept weekly notes,
+
+71
+00:04:33,806 --> 00:04:37,677
+and I also went through the process
+of taking copyrights.
+
+72
+00:04:37,810 --> 00:04:40,947
+So these are all things
+that I had to accumulate.
+
+73
+00:04:41,080 --> 00:04:46,185
+And I looked through it through a black
+lens and a black female lens.
+
+74
+00:04:47,553 --> 00:04:51,090
+So has anyone heard of the term
+the Garrett?
+
+75
+00:04:52,525 --> 00:04:55,528
+Has anyone read?
+
+76
+00:04:55,995 --> 00:04:58,364
+McKittrick demonic grounds.
+
+77
+00:04:58,364 --> 00:05:03,970
+So it's in there,
+and she talks about Harriet Jacobs,
+
+78
+00:05:04,203 --> 00:05:08,241
+who had spent seven years in a crawl space
+and her grandmother's attic.
+
+79
+00:05:08,441 --> 00:05:11,444
+Now Harriet Jacobs was enslaved,
+
+80
+00:05:11,444 --> 00:05:14,447
+and she was
+
+81
+00:05:15,415 --> 00:05:19,519
+obviously abused by her enslaver,
+and her children were enslaved.
+
+82
+00:05:19,552 --> 00:05:23,723
+Her grandmother had a lot of rights
+as being someone
+
+83
+00:05:23,723 --> 00:05:27,593
+who is able to provide for the families.
+
+84
+00:05:27,727 --> 00:05:29,629
+She raised a lot of them.
+
+85
+00:05:29,629 --> 00:05:33,399
+So she was to obtain a certain
+kind of hierarchy, which you usually don't
+
+86
+00:05:33,399 --> 00:05:35,001
+see during this time.
+
+87
+00:05:35,001 --> 00:05:39,305
+So what she did is finally
+she couldn't take it anymore,
+
+88
+00:05:39,372 --> 00:05:44,043
+and she hid in a crawl space
+that was seven by three for seven years.
+
+89
+00:05:44,243 --> 00:05:45,611
+Imagine that.
+
+90
+00:05:45,611 --> 00:05:48,748
+So seven feet by three feet.
+
+91
+00:05:50,049 --> 00:05:51,818
+Her body suffered.
+
+92
+00:05:51,818 --> 00:05:53,519
+Her spirit suffered.
+
+93
+00:05:53,519 --> 00:05:56,356
+And still she prevailed.
+
+94
+00:05:56,356 --> 00:05:58,491
+So, Adam. So it's most violent.
+
+95
+00:05:58,491 --> 00:06:01,494
+The garret is where people hid
+so they would not be killed.
+
+96
+00:06:01,627 --> 00:06:04,297
+I borrow the spatial logic of it.
+
+97
+00:06:04,297 --> 00:06:06,866
+I do not follow the violence.
+
+98
+00:06:06,866 --> 00:06:09,869
+So it helps me to know how
+
+99
+00:06:10,269 --> 00:06:13,873
+knowledge was contained,
+how people's physical body was contained.
+
+100
+00:06:14,107 --> 00:06:19,846
+How resistance is developed and nurtured,
+and how people fight
+
+101
+00:06:20,313 --> 00:06:24,317
+even when seemingly unable to fight.
+
+102
+00:06:28,421 --> 00:06:29,822
+This is the exhibit.
+
+103
+00:06:29,822 --> 00:06:35,027
+This is the image that I chose to
+represent the exhibit on the museum site.
+
+104
+00:06:35,027 --> 00:06:39,465
+So if you search Reclaim Leisure,
+this gentleman is what will come up.
+
+105
+00:06:39,632 --> 00:06:42,702
+And it was a wonderful representation
+for me
+
+106
+00:06:42,702 --> 00:06:46,939
+because I feel too often
+we don't see black men smiling.
+
+107
+00:06:47,740 --> 00:06:49,976
+We don't see black joy.
+
+108
+00:06:49,976 --> 00:06:54,781
+We don't see dark black men, and we don't
+see back men from this time period.
+
+109
+00:06:55,014 --> 00:06:57,950
+So this choice was deliberate.
+
+110
+00:06:57,950 --> 00:07:02,088
+Him lighting his pipe,
+that cheeky grin was just.
+
+111
+00:07:02,155 --> 00:07:04,290
+It just I loved it. And
+
+112
+00:07:05,458 --> 00:07:06,292
+when I saw this
+
+113
+00:07:06,292 --> 00:07:10,196
+photo, it was between this
+and a group of three young women
+
+114
+00:07:10,196 --> 00:07:14,267
+who were very stylish with their glasses
+on and the beautiful dresses in the field.
+
+115
+00:07:14,367 --> 00:07:16,536
+And for some reason,
+I just kept on coming back to this
+
+116
+00:07:16,536 --> 00:07:20,139
+and I was like,
+this is going to represent my exhibit.
+
+117
+00:07:20,506 --> 00:07:24,210
+And so it's located in Gatineau.
+
+118
+00:07:24,610 --> 00:07:29,215
+And I had to help the interpreters
+go through the exhibit,
+
+119
+00:07:29,382 --> 00:07:32,585
+which featured four stations
+that represented four provinces
+
+120
+00:07:33,152 --> 00:07:36,222
+Alberta, Ontario, Nova Scotia and Quebec.
+
+121
+00:07:36,689 --> 00:07:39,892
+And it featured joy as resistance.
+
+122
+00:07:40,126 --> 00:07:43,863
+And it did not start with enslavement
+as a starting point
+
+123
+00:07:43,930 --> 00:07:47,834
+because black history was interrupted
+by enslavement.
+
+124
+00:07:47,834 --> 00:07:51,938
+It didn't start with it,
+and we have a very big problem
+
+125
+00:07:51,971 --> 00:07:54,974
+in Canada and the North America as a whole
+
+126
+00:07:55,308 --> 00:08:00,580
+that always has this narrative
+that black history began with enslavement.
+
+127
+00:08:01,547 --> 00:08:03,649
+Black people were traders.
+
+128
+00:08:03,649 --> 00:08:05,451
+We built cities.
+
+129
+00:08:05,451 --> 00:08:07,453
+We had science, medicine.
+
+130
+00:08:07,453 --> 00:08:08,988
+We knew how to bathe.
+
+131
+00:08:08,988 --> 00:08:11,491
+There were so many things that we bought
+
+132
+00:08:11,491 --> 00:08:15,127
+to Europeans that they did not have before
+
+133
+00:08:15,194 --> 00:08:19,065
+established trade routes,
+teaching them language, culture.
+
+134
+00:08:19,365 --> 00:08:24,704
+And this was all eradicated through
+just a period for enslavement.
+
+135
+00:08:24,704 --> 00:08:27,106
+And we focus on that way too much.
+
+136
+00:08:27,106 --> 00:08:30,576
+So I was a contractor
+at the museum practicum student,
+
+137
+00:08:30,576 --> 00:08:32,578
+and I will see this move by both.
+
+138
+00:08:32,578 --> 00:08:36,148
+The museum saw me as a contractor
+of the university, saw me as a student.
+
+139
+00:08:36,649 --> 00:08:39,852
+I was always in the room,
+but I was never part of it.
+
+140
+00:08:42,688 --> 00:08:45,691
+So when I first started this,
+
+141
+00:08:46,292 --> 00:08:49,695
+I'm not only say a spring chicken,
+I'm not 20.
+
+142
+00:08:49,795 --> 00:08:55,468
+So I luckily came
+in with a very well defined,
+
+143
+00:08:57,336 --> 00:08:58,671
+regard for myself.
+
+144
+00:08:58,671 --> 00:09:01,674
+I knew what I wanted to do
+and I knew what things I wouldn't allow.
+
+145
+00:09:01,674 --> 00:09:07,280
+And this experience reminds me how much
+we have to support the younger generation.
+
+146
+00:09:07,513 --> 00:09:09,615
+Because
+
+147
+00:09:09,615 --> 00:09:13,519
+if I was someone who didn't have
+that strength that my mother raised me
+
+148
+00:09:13,519 --> 00:09:16,722
+with, I would have probably folded
+to this request.
+
+149
+00:09:16,856 --> 00:09:20,793
+When a manager told me that she wants to
+open with a short explanation of slavery.
+
+150
+00:09:21,294 --> 00:09:23,429
+I said no. I said, why would we need.
+
+151
+00:09:23,429 --> 00:09:25,298
+I said, oh,
+for just some people to have context.
+
+152
+00:09:25,298 --> 00:09:26,399
+I'm like, are you joking?
+
+153
+00:09:26,399 --> 00:09:28,134
+I think everyone knows what slavery is.
+
+154
+00:09:28,134 --> 00:09:29,936
+I don't think we need to reiterate
+
+155
+00:09:29,936 --> 00:09:33,239
+that in an exhibition
+that focused on leisure and joy.
+
+156
+00:09:33,839 --> 00:09:36,642
+So I push back on that and it ended up
+
+157
+00:09:36,642 --> 00:09:39,645
+being my supervisor supported me,
+which was wonderful.
+
+158
+00:09:39,645 --> 00:09:43,349
+And they actually ended up
+getting into a tiff about it.
+
+159
+00:09:43,649 --> 00:09:47,653
+And it was very interesting
+because from her place,
+
+160
+00:09:48,254 --> 00:09:50,489
+the manager,
+she was generally just saying, you know,
+
+161
+00:09:50,489 --> 00:09:56,262
+she wanted to conform it to something
+that made her feel more comfortable.
+
+162
+00:09:56,295 --> 00:10:02,935
+It was to cater to their comfort, not to
+the work that I was trying to do. So
+
+163
+00:10:04,070 --> 00:10:05,638
+they wanted to explain it.
+
+164
+00:10:05,638 --> 00:10:06,906
+But the thing is that what happened
+
+165
+00:10:06,906 --> 00:10:11,010
+is that the visitor would receive this
+before you arrive.
+
+166
+00:10:11,110 --> 00:10:14,213
+So enslavement would set the terms
+for everything
+
+167
+00:10:14,213 --> 00:10:17,516
+that would have come from this exhibit,
+everything that would have followed.
+
+168
+00:10:17,650 --> 00:10:20,286
+And that was not
+what I wanted to have happen.
+
+169
+00:10:20,286 --> 00:10:24,724
+I do not believe that she did this
+out of malice, but I think it was reflex.
+
+170
+00:10:25,157 --> 00:10:29,395
+It is what we always like to fall back
+on, you know?
+
+171
+00:10:29,595 --> 00:10:32,632
+And white comfort is very much
+
+172
+00:10:32,632 --> 00:10:36,002
+something that is baked into society.
+
+173
+00:10:37,003 --> 00:10:39,905
+So the museum is reaching for a frame
+that already had.
+
+174
+00:10:39,905 --> 00:10:43,175
+And Phillips talks about it
+when she talks about toxic.
+
+175
+00:10:46,846 --> 00:10:48,481
+Toxic hospitality,
+
+176
+00:10:48,481 --> 00:10:52,251
+where you are focusing on something
+just to make it
+
+177
+00:10:52,251 --> 00:10:55,988
+be comfortable for someone else
+and refusing it for what it is.
+
+178
+00:10:55,988 --> 00:10:59,692
+So sharp calls it wake work,
+insisting that this is black life.
+
+179
+00:10:59,692 --> 00:11:05,164
+So I refused it and the institution
+supported it with my supervisor's help.
+
+180
+00:11:05,164 --> 00:11:08,167
+So it also showed that
+they were not one voice.
+
+181
+00:11:08,434 --> 00:11:13,506
+These are the four stations and the images
+that I had, among others included.
+
+182
+00:11:13,506 --> 00:11:17,576
+So obviously you recognize Weymouth Falls
+for all of you from Nova Scotia.
+
+183
+00:11:18,044 --> 00:11:20,246
+So that's the African Baptist
+Church picnic.
+
+184
+00:11:20,246 --> 00:11:22,148
+Nova Scotia, circa 1900s.
+
+185
+00:11:22,148 --> 00:11:25,084
+This is courtesy of Dalhousie Archives.
+
+186
+00:11:25,084 --> 00:11:28,120
+Dalhousie, Dalhousie, Dalhousie. Sorry.
+
+187
+00:11:28,721 --> 00:11:30,356
+You tell from out from out of province.
+
+188
+00:11:30,356 --> 00:11:33,893
+I always say that wrong. John
+where story.
+
+189
+00:11:33,893 --> 00:11:36,362
+For those of you
+who don't know, John Ware is a cowboy.
+
+190
+00:11:36,362 --> 00:11:38,531
+In the 1800s, he had his own ranch.
+
+191
+00:11:38,531 --> 00:11:39,932
+This is his image here.
+
+192
+00:11:39,932 --> 00:11:43,436
+Sheriff Foggo, if you don't know about
+your father, you need to Google sheriff.
+
+193
+00:11:43,436 --> 00:11:45,371
+Although her history is incredible.
+
+194
+00:11:45,371 --> 00:11:46,472
+This is his ranch.
+
+195
+00:11:46,472 --> 00:11:48,607
+It's in the Glenbow archives.
+
+196
+00:11:48,607 --> 00:11:50,509
+And this is John. We're here.
+
+197
+00:11:50,509 --> 00:11:54,547
+These are his children riding on horseback
+here as well on their property.
+
+198
+00:11:54,680 --> 00:11:56,248
+And he had property in Millard.
+
+199
+00:11:56,248 --> 00:12:01,721
+He also actually, he was the one
+who bought irrigation to that area.
+
+200
+00:12:01,987 --> 00:12:06,692
+So he did so much, including drive 3000
+head of cattle from the US to Canada.
+
+201
+00:12:07,026 --> 00:12:08,127
+So much history there.
+
+202
+00:12:08,127 --> 00:12:10,896
+I wanted to share that
+because you don't see,
+
+203
+00:12:10,896 --> 00:12:13,232
+particularly for me, I'm
+a critical children's museum.
+
+204
+00:12:13,232 --> 00:12:14,934
+Just I don't see children.
+
+205
+00:12:14,934 --> 00:12:17,803
+I definitely don't
+see black children in the archives.
+
+206
+00:12:17,803 --> 00:12:20,439
+And this is a huge thing that is missing.
+
+207
+00:12:20,439 --> 00:12:23,242
+And I want to see their everyday life.
+What what was it like?
+
+208
+00:12:23,242 --> 00:12:24,877
+What were they doing?
+
+209
+00:12:24,877 --> 00:12:29,014
+This is from what was titled
+The Greatest Freedom Show on Earth,
+
+210
+00:12:29,215 --> 00:12:34,353
+and this was station
+de Park Parade in Windsor, Ontario.
+
+211
+00:12:34,453 --> 00:12:35,387
+And Mr.
+
+212
+00:12:35,387 --> 00:12:39,759
+Emancipation, as he was titled,
+was the one who sets this up.
+
+213
+00:12:39,792 --> 00:12:45,364
+And it occurred from the 1950s and 60s
+and it was a huge event.
+
+214
+00:12:45,397 --> 00:12:49,235
+People from Detroit
+would travel over to attend Cross Borders.
+
+215
+00:12:49,235 --> 00:12:54,373
+Martin Luther King attended
+Eleanor Roosevelt, the Supremes.
+
+216
+00:12:54,673 --> 00:12:56,776
+It was it was a big thing.
+
+217
+00:12:56,776 --> 00:13:01,614
+It was a meeting of minds,
+black culture, black resistance,
+
+218
+00:13:01,680 --> 00:13:06,519
+black advocacy occurred
+during this time at this event.
+
+219
+00:13:07,486 --> 00:13:08,921
+This was amazing.
+
+220
+00:13:08,921 --> 00:13:11,891
+This was an incredible find in Quebec.
+
+221
+00:13:11,891 --> 00:13:15,227
+This is the barbershop of the Williams
+brothers.
+
+222
+00:13:15,728 --> 00:13:18,230
+This is currently at Oscar
+
+223
+00:13:18,230 --> 00:13:21,267
+Canadian, the restaurant in Quebec City,
+
+224
+00:13:21,634 --> 00:13:26,872
+and it was originally thought to have been
+the headquarters of General Macomb.
+
+225
+00:13:27,473 --> 00:13:29,175
+But it was proved that it wasn't.
+
+226
+00:13:29,175 --> 00:13:30,910
+However, the barbers,
+
+227
+00:13:30,910 --> 00:13:34,513
+the Williams, their barbers had owned
+this and ran it perhaps a century.
+
+228
+00:13:35,147 --> 00:13:36,348
+There's no history about them.
+
+229
+00:13:36,348 --> 00:13:41,387
+In the 1800s,
+two black brothers ran a barber shop.
+
+230
+00:13:41,387 --> 00:13:43,155
+They catered to the military.
+
+231
+00:13:43,155 --> 00:13:46,792
+They catered to the black population,
+to the white population, to everyone.
+
+232
+00:13:46,826 --> 00:13:48,928
+They were well regarded, well red.
+
+233
+00:13:48,928 --> 00:13:52,164
+And he actually has 
+one of the brothers has patents.
+
+234
+00:13:53,265 --> 00:13:56,268
+This history is what we're missing.
+
+235
+00:13:56,468 --> 00:13:58,537
+So what I say is
+
+236
+00:13:58,537 --> 00:14:01,807
+that leisure is memory
+that the body carries.
+
+237
+00:14:01,874 --> 00:14:03,209
+We carry trauma.
+
+238
+00:14:03,209 --> 00:14:06,278
+Yes, we carry joy, of course.
+
+239
+00:14:06,879 --> 00:14:10,115
+So leisure, the way that we interact
+
+240
+00:14:10,115 --> 00:14:13,586
+with people, the way that we relax
+with our community, the way that you feel
+
+241
+00:14:13,953 --> 00:14:17,957
+when you are in a room
+among people who look like you,
+
+242
+00:14:17,990 --> 00:14:24,230
+when your whole body just ha,
+that is important.
+
+243
+00:14:24,396 --> 00:14:28,968
+And these are some of the things
+that I wanted to bring to this exhibit.
+
+244
+00:14:29,001 --> 00:14:31,036
+So physical aspects.
+
+245
+00:14:31,036 --> 00:14:34,573
+This is called the Hands on History
+exhibit at the Museum of History.
+
+246
+00:14:34,640 --> 00:14:40,279
+So I chose physical items
+as manifestations of the areas
+
+247
+00:14:40,279 --> 00:14:41,280
+that were represented.
+
+248
+00:14:41,280 --> 00:14:44,350
+So for Alberta, I purchased a cowboy hat.
+
+249
+00:14:44,850 --> 00:14:47,786
+I got a last one line and a saddle.
+
+250
+00:14:47,786 --> 00:14:49,755
+So all of these things are tactile.
+
+251
+00:14:49,755 --> 00:14:52,892
+I'm very much a person
+that's like tactile as an artist.
+
+252
+00:14:52,925 --> 00:14:55,194
+Like I like to feel, I like to touch.
+
+253
+00:14:55,194 --> 00:14:59,932
+And not only children love this, but
+adults who had never seen a saddle before.
+
+254
+00:15:00,032 --> 00:15:03,836
+So many people have never seen a saddle
+or ridden Nova Scotia.
+
+255
+00:15:03,836 --> 00:15:07,640
+We had Picnic Basket Sunday, so cool 
+clothes, hats, Ontario.
+
+256
+00:15:07,773 --> 00:15:09,208
+I had a band jacket made.
+
+257
+00:15:09,208 --> 00:15:10,910
+We had flag costumes.
+
+258
+00:15:10,910 --> 00:15:11,443
+Quebec.
+
+259
+00:15:11,443 --> 00:15:15,014
+The barber pole
+was made a razor and brush.
+
+260
+00:15:16,115 --> 00:15:16,749
+Fascinating.
+
+261
+00:15:16,749 --> 00:15:18,684
+Side note on the barber pole.
+
+262
+00:15:18,684 --> 00:15:21,687
+Does anyone know why it's red and white?
+
+263
+00:15:22,288 --> 00:15:24,323
+Do you know that
+that's the original color that it was?
+
+264
+00:15:24,323 --> 00:15:26,325
+It's not red, blue and white.
+
+265
+00:15:26,325 --> 00:15:27,393
+So the butter.
+
+266
+00:15:27,393 --> 00:15:32,331
+Poor barbers were also considered
+medical practitioners.
+
+267
+00:15:32,798 --> 00:15:35,334
+So it was for bloodletting.
+
+268
+00:15:35,334 --> 00:15:37,036
+If you had red and white
+or your Bible pole,
+
+269
+00:15:37,036 --> 00:15:39,204
+you could also get bloodletting done
+at that time.
+
+270
+00:15:39,204 --> 00:15:40,806
+So these are the things, you know.
+
+271
+00:15:40,806 --> 00:15:43,042
+Now you're disagreeing
+
+272
+00:15:43,042 --> 00:15:44,610
+I, I'm here with you.
+
+273
+00:15:44,610 --> 00:15:47,646
+So, you know, that's that's gone
+the way of eels too.
+
+274
+00:15:47,680 --> 00:15:49,248
+I'm just like, I'm glad you can keep that.
+
+275
+00:15:49,248 --> 00:15:50,749
+But that is what it was.
+
+276
+00:15:50,749 --> 00:15:53,752
+But then it became red, white and blue.
+
+277
+00:15:53,852 --> 00:15:56,855
+And I think we all could figure out
+why for that one.
+
+278
+00:15:57,089 --> 00:15:59,325
+So access is a spatial decision.
+
+279
+00:15:59,325 --> 00:16:02,895
+And one of the things that someone
+had said to me for this exhibit,
+
+280
+00:16:03,028 --> 00:16:04,730
+let's put all the histories on one table.
+
+281
+00:16:05,965 --> 00:16:09,668
+And that was really problematic for me,
+and I pushed against that.
+
+282
+00:16:09,668 --> 00:16:15,641
+So that was one of one of the second,
+like one of the multiple, discussions
+
+283
+00:16:15,641 --> 00:16:21,280
+that we had that I had to say, no,
+this is not what I want for this exhibit.
+
+284
+00:16:21,280 --> 00:16:22,481
+This is not how I see it.
+
+285
+00:16:22,481 --> 00:16:27,353
+And it's just going to produce one
+generic black history.
+
+286
+00:16:27,353 --> 00:16:31,557
+So you have a table regular eight by six
+
+287
+00:16:32,091 --> 00:16:35,227
+table whatever feet they are, six by four
+whatever.
+
+288
+00:16:35,227 --> 00:16:39,932
+And then you have all of the items
+that I described the lasso, the hat,
+
+289
+00:16:39,965 --> 00:16:43,135
+the dress, the picnic basket,
+the barber pole, the barber's
+
+290
+00:16:43,135 --> 00:16:46,372
+dress, the the, the dresses, the picnics,
+whatever.
+
+291
+00:16:46,405 --> 00:16:48,173
+Everything is on one table.
+
+292
+00:16:48,173 --> 00:16:49,475
+What does that do to a guest?
+
+293
+00:16:51,443 --> 00:16:53,445
+It's only warming, cinnamon.
+
+294
+00:16:53,445 --> 00:16:55,247
+It just. It's just like it's too much.
+
+295
+00:16:55,247 --> 00:16:59,718
+So it just forces you to pick
+which history you want to learn.
+
+296
+00:16:59,885 --> 00:17:05,858
+So I told them, no, I'll put two tables,
+and on each table you'll have two items.
+
+297
+00:17:05,858 --> 00:17:11,030
+And usually they will always they
+have to be something that interconnect.
+
+298
+00:17:11,196 --> 00:17:13,198
+So that's what we did.
+
+299
+00:17:13,198 --> 00:17:16,802
+So one of the other things
+this is John Wear, this is his marriage
+
+300
+00:17:16,802 --> 00:17:19,638
+certificate this incredible
+to have something from this time.
+
+301
+00:17:19,638 --> 00:17:22,641
+So he was illiterate.
+His wife was literate.
+
+302
+00:17:22,841 --> 00:17:25,044
+And Mildred Lewis was very learned.
+
+303
+00:17:25,044 --> 00:17:26,812
+And she actually came from Ontario.
+
+304
+00:17:26,812 --> 00:17:28,480
+And a family moved down there.
+
+305
+00:17:28,480 --> 00:17:34,253
+And to have their marriage certificate
+from the 1800s is quite remarkable.
+
+306
+00:17:34,253 --> 00:17:37,156
+So these are their two children, what,
+two of their children?
+
+307
+00:17:37,156 --> 00:17:38,590
+And the saddle.
+
+308
+00:17:38,590 --> 00:17:41,727
+The seam also wanted me
+to just pick a generic saddle.
+
+309
+00:17:41,994 --> 00:17:45,230
+There's a difference between
+the western saddle and an English saddle.
+
+310
+00:17:45,631 --> 00:17:48,333
+So western saddle,
+which is what John, we're used,
+
+311
+00:17:48,333 --> 00:17:51,837
+was something
+that could be used for long journeys.
+
+312
+00:17:52,538 --> 00:17:55,707
+If you didn't have a Western saddle, you
+
+313
+00:17:55,808 --> 00:17:58,811
+the swords you would get,
+you would not make it very far.
+
+314
+00:17:59,178 --> 00:18:02,681
+It is like I mean, I wouldn't
+compare it to a mattress,
+
+315
+00:18:02,681 --> 00:18:05,684
+but it's very comfortable
+for a long journey
+
+316
+00:18:05,717 --> 00:18:07,052
+and they're just like, well,
+it doesn't matter.
+
+317
+00:18:07,052 --> 00:18:08,153
+We'll just use whatever subtle.
+
+318
+00:18:08,153 --> 00:18:10,722
+And I said, well, that's not the story,
+that's not true.
+
+319
+00:18:10,722 --> 00:18:12,691
+So why would I, in a museum of history,
+
+320
+00:18:13,892 --> 00:18:14,393
+where you're
+
+321
+00:18:14,393 --> 00:18:17,930
+supposed to be telling accurate
+representation
+
+322
+00:18:18,230 --> 00:18:21,633
+of our stories, use
+something that would not have been true.
+
+323
+00:18:22,201 --> 00:18:24,269
+So purchase a saddle.
+
+324
+00:18:24,269 --> 00:18:25,671
+And it was within budget too.
+
+325
+00:18:25,671 --> 00:18:29,074
+So that was something that had to
+then go into the freezer
+
+326
+00:18:29,174 --> 00:18:32,711
+for several days, for two weeks, actually,
+to make sure there were no pests.
+
+327
+00:18:32,711 --> 00:18:36,415
+And that's just normal, normal practice.
+
+328
+00:18:36,682 --> 00:18:38,517
+So this is the building
+that I was talking about.
+
+329
+00:18:38,517 --> 00:18:45,457
+Oh, I see, so this is in Quebec
+and this is the building in the 1800s.
+
+330
+00:18:45,491 --> 00:18:47,025
+See the barber pole.
+
+331
+00:18:47,025 --> 00:18:48,794
+So barber poles no longer there.
+
+332
+00:18:48,794 --> 00:18:51,196
+The building is almost exactly the same.
+
+333
+00:18:51,196 --> 00:18:52,798
+It has not changed.
+
+334
+00:18:52,798 --> 00:18:55,734
+And it was wrongly claimed that it was
+
+335
+00:18:55,734 --> 00:18:59,071
+Montcalm headquarters in 1759.
+
+336
+00:18:59,138 --> 00:19:02,207
+But it's now been debunked.
+
+337
+00:19:02,374 --> 00:19:04,376
+And with the museum
+
+338
+00:19:04,376 --> 00:19:08,147
+we had the barber pool, we had the brush
+and we had some shaving implements.
+
+339
+00:19:08,247 --> 00:19:10,449
+But people were so fascinated
+to find this.
+
+340
+00:19:10,449 --> 00:19:11,950
+There is no plaque here.
+
+341
+00:19:11,950 --> 00:19:16,355
+There's no plaque that says
+William Brothers over 50 years in Quebec.
+
+342
+00:19:17,489 --> 00:19:20,792
+That is a lifetime for a lot of people
+who live to 50.
+
+343
+00:19:20,826 --> 00:19:23,795
+At that time, they lived 50 years.
+
+344
+00:19:23,795 --> 00:19:27,065
+They ran the shop,
+so they were alive much longer.
+
+345
+00:19:27,399 --> 00:19:30,602
+And their history is only now
+being shared,
+
+346
+00:19:30,602 --> 00:19:33,705
+and largely because it's in French,
+it's left out.
+
+347
+00:19:34,306 --> 00:19:35,807
+And that's another problem.
+
+348
+00:19:35,807 --> 00:19:38,277
+We don't go into archives.
+
+349
+00:19:38,277 --> 00:19:40,646
+That is not a predominant language.
+
+350
+00:19:40,646 --> 00:19:44,249
+And the dominant language, the language
+killer, I would argue, is English.
+
+351
+00:19:44,249 --> 00:19:46,752
+Whatever English arrives,
+
+352
+00:19:46,752 --> 00:19:48,187
+other languages do die out.
+
+353
+00:19:48,187 --> 00:19:49,354
+And that's proven.
+
+354
+00:19:49,354 --> 00:19:53,292
+And I think that we need to open up
+more of the archives
+
+355
+00:19:53,325 --> 00:19:56,328
+in different languages to make sure
+that we're getting more of our histories.
+
+356
+00:19:57,362 --> 00:20:00,599
+So when the knowledge was allowed
+to stand, is anyone keeping track of time?
+
+357
+00:20:00,599 --> 00:20:01,366
+Because I'm not
+
+358
+00:20:02,568 --> 00:20:03,001
+real?
+
+359
+00:20:03,001 --> 00:20:05,571
+I like
+started late talking to somebody else.
+
+360
+00:20:05,571 --> 00:20:06,872
+Can you wait for something?
+
+361
+00:20:06,872 --> 00:20:08,907
+So when I was allowed to stand.
+
+362
+00:20:08,907 --> 00:20:11,910
+So the toxic hospitality
+that I spoke about earlier.
+
+363
+00:20:13,111 --> 00:20:16,281
+It's when the museum welcomes the work,
+but it's on a timer.
+
+364
+00:20:16,748 --> 00:20:18,150
+Yes. Come in, come in.
+
+365
+00:20:18,150 --> 00:20:21,186
+We'll have you do an exhibit,
+and then you can leave after.
+
+366
+00:20:21,720 --> 00:20:24,122
+And then you can take your exhibit
+with you. Or there's.
+
+367
+00:20:24,122 --> 00:20:25,991
+You're
+just going to have this for this time.
+
+368
+00:20:25,991 --> 00:20:27,492
+Nothing permanent changes.
+
+369
+00:20:27,492 --> 00:20:30,329
+The structure remains the same.
+
+370
+00:20:30,329 --> 00:20:32,331
+That is the issue
+that we have been fighting for so long.
+
+371
+00:20:32,331 --> 00:20:36,168
+My work, the things that I do literally
+
+372
+00:20:36,468 --> 00:20:41,006
+need to happen in the cannon
+I this is great.
+
+373
+00:20:41,373 --> 00:20:44,176
+It is not something that I
+
+374
+00:20:44,176 --> 00:20:47,145
+am particularly.
+
+375
+00:20:48,046 --> 00:20:48,947
+I'm not going to boast about it.
+
+376
+00:20:48,947 --> 00:20:51,216
+I don't talk about it a lot because I'm
+just like, oh yeah, this is great.
+
+377
+00:20:51,216 --> 00:20:53,585
+I was the first one to do it.
+I don't want to be the last.
+
+378
+00:20:53,585 --> 00:20:56,088
+I want other people to do it,
+but I want it to be permanent.
+
+379
+00:20:56,088 --> 00:20:59,091
+I don't want to have something
+that will just come and go,
+
+380
+00:20:59,124 --> 00:21:00,826
+because when it's in the cannon,
+
+381
+00:21:00,826 --> 00:21:04,496
+when it's ingrained in your systems,
+it is incredibly hard to remove.
+
+382
+00:21:04,997 --> 00:21:08,233
+Hey, when we look at books for other right
+now, we're still reading Huckleberry
+
+383
+00:21:08,267 --> 00:21:08,634
+Finn.
+
+384
+00:21:08,634 --> 00:21:12,170
+We're still reading Anna Green Gables,
+where the other authors?
+
+385
+00:21:12,170 --> 00:21:13,605
+Where are the other children's books?
+
+386
+00:21:15,707 --> 00:21:17,442
+What the journal left out.
+
+387
+00:21:17,442 --> 00:21:20,412
+My journal was some of the objects
+
+388
+00:21:20,412 --> 00:21:24,950
+that were asked for, some of the budgets,
+the mundane questions,
+
+389
+00:21:25,284 --> 00:21:28,487
+but it also leaves out the body.
+
+390
+00:21:28,553 --> 00:21:30,389
+So where did I sit?
+
+391
+00:21:30,389 --> 00:21:32,190
+What did it feel like?
+
+392
+00:21:32,190 --> 00:21:34,293
+What did visitors do after August 1st?
+
+393
+00:21:34,293 --> 00:21:37,029
+And this is included in Miami
+because there are some things
+
+394
+00:21:37,029 --> 00:21:40,032
+that you can include, but then
+
+395
+00:21:40,832 --> 00:21:43,068
+it just doesn't give the full picture.
+
+396
+00:21:43,068 --> 00:21:46,972
+So I was lucky that within Miami
+I could include some of these things,
+
+397
+00:21:46,972 --> 00:21:50,676
+but even then, the m a is limited
+because it's not a true account
+
+398
+00:21:50,709 --> 00:21:53,712
+of all of my emotions appealing
+because it has to be academic
+
+399
+00:21:54,146 --> 00:21:55,614
+so nobody really cares.
+
+400
+00:21:55,614 --> 00:21:57,115
+We're like,
+oh, what are you feeling? That moment?
+
+401
+00:21:57,115 --> 00:21:58,617
+They don't care.
+
+402
+00:21:58,617 --> 00:22:00,919
+And he's like, oh, that was
+that was difficult.
+
+403
+00:22:00,919 --> 00:22:01,687
+Was that awkward?
+
+404
+00:22:01,687 --> 00:22:04,056
+Was it,
+you know, did did you send something.
+
+405
+00:22:04,056 --> 00:22:06,258
+No. It has to be verifiable.
+
+406
+00:22:06,258 --> 00:22:07,893
+The information that you present
+
+407
+00:22:07,893 --> 00:22:12,431
+has to be something that conforms
+to Western forms of learning.
+
+408
+00:22:12,531 --> 00:22:16,268
+So I have to be able to talk about
+my framework, my methodology.
+
+409
+00:22:16,601 --> 00:22:19,438
+I have to be able to talk and to represent
+
+410
+00:22:19,438 --> 00:22:22,708
+the statistical analysis
+that took how many hours this took.
+
+411
+00:22:22,774 --> 00:22:28,113
+And this is not how black community
+and culture, the diaspora work.
+
+412
+00:22:28,313 --> 00:22:31,950
+And this is why also like doing the work
+with oral history,
+
+413
+00:22:32,150 --> 00:22:34,986
+because when the time changes.
+
+414
+00:22:35,954 --> 00:22:38,457
+They'll read it as opposition.
+
+415
+00:22:38,457 --> 00:22:42,194
+But later on,
+what I hope is that the entries
+
+416
+00:22:42,194 --> 00:22:46,164
+will actually give you a glimpse
+in the gaps that we should have seen.
+
+417
+00:22:47,332 --> 00:22:49,868
+So one of the
+
+418
+00:22:49,868 --> 00:22:51,603
+this I love.
+
+419
+00:22:51,603 --> 00:22:54,906
+So this I'm very proud of
+and I will always talk about this
+
+420
+00:22:55,173 --> 00:23:00,178
+I was able you all have old timey museums
+right where everything is like 1800s
+
+421
+00:23:00,312 --> 00:23:03,849
+and it's usually like a bunch of white
+people dressed up in gowns.
+
+422
+00:23:04,316 --> 00:23:04,916
+Right.
+
+423
+00:23:04,916 --> 00:23:07,519
+So actually didn't
+include my picture in there.
+
+424
+00:23:07,519 --> 00:23:12,124
+I should have, but I was dressed up
+in the 1800s garb at Upper Canada Village.
+
+425
+00:23:12,124 --> 00:23:14,493
+So in Toronto
+we call it Black Creek Pioneer Village.
+
+426
+00:23:14,493 --> 00:23:17,429
+I know there's some in Alberta,
+there's some everywhere.
+
+427
+00:23:17,429 --> 00:23:22,033
+So these show and paint a picture
+of a certain time frame that, you know,
+
+428
+00:23:22,033 --> 00:23:25,804
+when people talk about, let's go back
+to the good old days without plumbing. No.
+
+429
+00:23:25,804 --> 00:23:26,838
+I'm good.
+
+430
+00:23:26,838 --> 00:23:29,508
+I'm like,
+you know, when people were like, what?
+
+431
+00:23:29,508 --> 00:23:31,676
+A number of Michelle Obama
+at one point was asked this
+
+432
+00:23:31,676 --> 00:23:35,046
+by reporter who just was like,
+really not reading the room.
+
+433
+00:23:35,113 --> 00:23:37,916
+And he said, oh, you know,
+you could go back any time.
+
+434
+00:23:37,916 --> 00:23:39,718
+When would you go back?
+And she just looked at him
+
+435
+00:23:40,852 --> 00:23:43,522
+and we're all like, she black.
+
+436
+00:23:43,522 --> 00:23:44,356
+What are you talking about?
+
+437
+00:23:44,356 --> 00:23:45,791
+Go back to what time? Go to the future.
+
+438
+00:23:45,791 --> 00:23:47,692
+Maybe hope it's better.
+
+439
+00:23:47,692 --> 00:23:49,027
+So it was the same thing.
+
+440
+00:23:49,027 --> 00:23:51,163
+This person here is Helen.
+
+441
+00:23:51,163 --> 00:23:54,466
+And her son was going to field
+trip her Upper Canada village.
+
+442
+00:23:54,599 --> 00:23:55,934
+And this was in 2020.
+
+443
+00:23:55,934 --> 00:24:00,472
+And she wrote the museum and said, hey,
+where's the other representation?
+
+444
+00:24:00,505 --> 00:24:02,674
+Why is it only white history?
+
+445
+00:24:02,674 --> 00:24:04,409
+And they said, oh,
+you know, we've been thinking about this.
+
+446
+00:24:04,409 --> 00:24:04,709
+You're right.
+
+447
+00:24:04,709 --> 00:24:07,746
+We need to do it,
+but we want to do it with the community.
+
+448
+00:24:07,746 --> 00:24:09,815
+She's like, all right, but let's go.
+
+449
+00:24:09,815 --> 00:24:11,483
+2022 came around.
+
+450
+00:24:11,483 --> 00:24:13,885
+They still hadn't done much.
+
+451
+00:24:13,885 --> 00:24:17,456
+And then she wrote the school board
+and she wrote teachers
+
+452
+00:24:17,556 --> 00:24:21,393
+and she wrote and CC up to village
+and said, I do not want the school
+
+453
+00:24:21,426 --> 00:24:26,698
+going to this museum because I give them
+two years and there's been no change.
+
+454
+00:24:27,432 --> 00:24:30,402
+And that preceded
+
+455
+00:24:30,402 --> 00:24:33,638
+this work that came out that actually now
+
+456
+00:24:33,638 --> 00:24:37,843
+has black history permanently
+included at Upper Canada Village.
+
+457
+00:24:38,210 --> 00:24:39,678
+So since its founding,
+
+458
+00:24:40,912 --> 00:24:43,915
+they didn't
+have any history that was represented.
+
+459
+00:24:44,049 --> 00:24:47,586
+And this is one of the elders
+that came to our opening.
+
+460
+00:24:48,186 --> 00:24:50,989
+And she's there reading the history
+of everything we found.
+
+461
+00:24:50,989 --> 00:24:54,826
+And the historian who I curated,
+co-curated with, he said to me, he's like,
+
+462
+00:24:54,826 --> 00:24:58,029
+Keisha, you know, I don't
+I don't know if we're going to find a lot.
+
+463
+00:24:58,163 --> 00:25:01,766
+And I was like, 
+no, there's history there.
+
+464
+00:25:02,000 --> 00:25:05,003
+I said, it's not that it didn't exist.
+
+465
+00:25:05,003 --> 00:25:07,806
+It's at the willingness to look for
+it wasn't there.
+
+466
+00:25:07,806 --> 00:25:09,307
+That is the difference.
+
+467
+00:25:09,307 --> 00:25:12,177
+And this is what I find
+when I look through historical records.
+
+468
+00:25:12,177 --> 00:25:17,215
+When I look through archival data,
+it is looking for things that someone
+
+469
+00:25:17,215 --> 00:25:21,686
+from a different culture would overlook
+because they're not used to it.
+
+470
+00:25:21,887 --> 00:25:24,789
+And one of the things
+that happened with this exhibit two
+
+471
+00:25:24,789 --> 00:25:27,993
+is it's difficult to see here, but
+I have it on the other, the other parts
+
+472
+00:25:28,026 --> 00:25:31,029
+going along this section here,
+
+473
+00:25:31,129 --> 00:25:35,066
+they want it to have a grapevine
+or they wanted a rope.
+
+474
+00:25:35,634 --> 00:25:37,969
+And I was like, you want to rope
+in a black history museum?
+
+475
+00:25:39,037 --> 00:25:40,772
+I was like, are you what?
+
+476
+00:25:40,772 --> 00:25:43,708
+So I took I was like,
+
+477
+00:25:43,708 --> 00:25:45,644
+I stopped with it because
+
+478
+00:25:45,644 --> 00:25:49,014
+my mom always told me
+she's like, don't respond right away.
+
+479
+00:25:49,614 --> 00:25:52,484
+She's like, sit with something
+and then come back.
+
+480
+00:25:52,484 --> 00:25:57,355
+So I sat with that
+and I said, absolutely not.
+
+481
+00:25:57,389 --> 00:25:59,457
+I said, we're going to put hair in it.
+
+482
+00:25:59,457 --> 00:26:02,160
+So they were just like hair.
+
+483
+00:26:02,160 --> 00:26:04,396
+What do you what do you mean?
+Will you be able to get enough?
+
+484
+00:26:04,396 --> 00:26:06,231
+I was like, you're not black.
+
+485
+00:26:06,231 --> 00:26:08,233
+I was like, Will I be able to get black?
+
+486
+00:26:08,233 --> 00:26:11,236
+You have never not many hairstyles
+we have.
+
+487
+00:26:11,236 --> 00:26:13,905
+You have any idea what black women do?
+
+488
+00:26:13,905 --> 00:26:16,408
+So I actually bought together.
+
+489
+00:26:16,408 --> 00:26:17,909
+I fought for it.
+
+490
+00:26:17,909 --> 00:26:21,246
+And this was a kind of village. Was.
+
+491
+00:26:21,413 --> 00:26:24,349
+I must admit, Helen paved the way.
+
+492
+00:26:24,349 --> 00:26:28,119
+And since then
+they have been so welcoming.
+
+493
+00:26:28,186 --> 00:26:31,356
+And I honestly have to admit
+this was incredible to work with them.
+
+494
+00:26:31,456 --> 00:26:34,426
+So I got together
+a couple of women from the exhibit.
+
+495
+00:26:34,426 --> 00:26:37,329
+So everything I do is always in English
+and French myself on the phone.
+
+496
+00:26:37,329 --> 00:26:38,296
+My kids are French.
+
+497
+00:26:38,296 --> 00:26:41,333
+I go to school like so
+my books are always in both
+
+498
+00:26:41,366 --> 00:26:44,669
+because I think
+that makes it more accessible as well.
+
+499
+00:26:45,437 --> 00:26:50,508
+I believe that hair is body memory
+and it passes down knowledge, traditions
+
+500
+00:26:50,508 --> 00:26:54,212
+and the way of being,
+and we carry that with us.
+
+501
+00:26:54,479 --> 00:26:58,617
+And so we had we got together on one day
+and one of the women's salons,
+
+502
+00:26:58,617 --> 00:27:00,885
+and this is all the women
+just braiding the hair.
+
+503
+00:27:00,885 --> 00:27:04,756
+So we had different colors,
+different textures, and we included it.
+
+504
+00:27:04,789 --> 00:27:07,759
+And this you can't really read it,
+but it says liberty.
+
+505
+00:27:07,759 --> 00:27:10,895
+And all the women
+put our hands on the hair and took a photo
+
+506
+00:27:10,895 --> 00:27:13,598
+when we were finished, for
+it went up in the exhibit.
+
+507
+00:27:13,598 --> 00:27:15,433
+So you'll see sativa.
+
+508
+00:27:15,433 --> 00:27:18,470
+It's got thrive, it's got survive.
+
+509
+00:27:18,837 --> 00:27:21,573
+And these are all worked
+in throughout the exhibit.
+
+510
+00:27:21,573 --> 00:27:23,808
+And these are little kids
+reaching out and touching.
+
+511
+00:27:23,808 --> 00:27:25,276
+And this is the black here. You can touch
+
+512
+00:27:26,645 --> 00:27:28,113
+you can touch this here.
+
+513
+00:27:28,113 --> 00:27:29,147
+So this is okay.
+
+514
+00:27:29,147 --> 00:27:32,150
+This is where you can tell you're like,
+oh you want to go to the exhibit.
+
+515
+00:27:32,751 --> 00:27:34,319
+There you go. It's perfect.
+
+516
+00:27:34,319 --> 00:27:35,487
+There's your opening.
+
+517
+00:27:35,487 --> 00:27:38,289
+So throughout this exhibit,
+it ends in the 1960s.
+
+518
+00:27:38,289 --> 00:27:42,093
+It focused on,
+a certain group of individuals
+
+519
+00:27:42,093 --> 00:27:43,361
+that we were able to find history for.
+
+520
+00:27:43,361 --> 00:27:47,165
+But again, we found it
+because they were considered exceptional.
+
+521
+00:27:47,365 --> 00:27:49,601
+Right. And this is the problem.
+
+522
+00:27:49,601 --> 00:27:53,738
+We always look at black lives as black
+exceptionalism, this back excellence.
+
+523
+00:27:53,738 --> 00:27:57,876
+And it's now a trope and it's damaging
+to the community as well.
+
+524
+00:27:58,443 --> 00:28:01,613
+And there are people who talk about this
+very briefly.
+
+525
+00:28:01,613 --> 00:28:05,950
+This is the award that we won for
+the museum
+
+526
+00:28:06,151 --> 00:28:09,754
+saying that it was inclusive
+and it's representation of history.
+
+527
+00:28:09,854 --> 00:28:13,158
+So these are two people that I work
+with at the museum,
+
+528
+00:28:13,358 --> 00:28:16,494
+and we got this in October.
+
+529
+00:28:16,494 --> 00:28:18,797
+So just really just recently.
+
+530
+00:28:18,797 --> 00:28:21,733
+So Miss Evelyn here, you see here Mr.
+
+531
+00:28:21,733 --> 00:28:25,437
+and Mrs. Borden, they're from true. And
+
+532
+00:28:26,404 --> 00:28:27,906
+she welcomed us
+
+533
+00:28:27,906 --> 00:28:32,410
+when we went to the marsh
+to talk about their history.
+
+534
+00:28:32,577 --> 00:28:35,547
+And this is the knowledge
+that the institution doesn't have
+
+535
+00:28:35,714 --> 00:28:38,016
+and the community doesn't
+trust the institution
+
+536
+00:28:38,016 --> 00:28:40,685
+with because of all the extractive
+that's happened.
+
+537
+00:28:40,685 --> 00:28:44,456
+So we go into the communities,
+my nonprofit,
+
+538
+00:28:44,489 --> 00:28:47,492
+and we approach them
+and we talk about this history, and we try
+
+539
+00:28:47,525 --> 00:28:51,696
+to get this history out, digitize it,
+because we're losing so many elders,
+
+540
+00:28:51,696 --> 00:28:54,666
+and it's so important
+to share these stories.
+
+541
+00:28:55,800 --> 00:28:58,803
+One thing she had told us is that
+
+542
+00:28:59,370 --> 00:29:01,873
+she carries her histories
+with us, with her,
+
+543
+00:29:01,873 --> 00:29:04,242
+and she doesn't
+want it to keep to herself.
+
+544
+00:29:04,242 --> 00:29:06,845
+She wants to actually share it
+with people.
+
+545
+00:29:06,845 --> 00:29:11,649
+So I'm going to play
+hopefully this video, it's really short
+
+546
+00:29:11,716 --> 00:29:15,120
+and this will this is some of the members
+
+547
+00:29:15,120 --> 00:29:18,123
+of Nova Scotia that we interviewed
+when we were here last year.
+
+548
+00:29:18,123 --> 00:29:19,491
+I hope this isn't too loud.
+
+549
+00:29:19,491 --> 00:29:21,159
+Did I need to adjust the volume?
+
+550
+00:29:21,159 --> 00:29:22,961
+It was loud last time. Yeah.
+
+551
+00:29:25,497 --> 00:29:25,797
+Yeah.
+
+552
+00:29:25,797 --> 00:29:26,097
+Okay.
+
+553
+00:29:26,097 --> 00:29:30,034
+Play a
+lot of people who dropped out of school
+
+554
+00:29:30,335 --> 00:29:34,305
+back in my era,
+so I could have been done in back then.
+
+555
+00:29:36,608 --> 00:29:38,209
+When I was born.
+
+556
+00:29:38,209 --> 00:29:41,646
+It was hard to get the job
+of the loving voice.
+
+557
+00:29:42,447 --> 00:29:44,282
+Nine of us worked on the river.
+
+558
+00:29:44,282 --> 00:29:49,187
+One side of my family is really good
+planters who came in 1755,
+
+559
+00:29:49,287 --> 00:29:51,089
+and the other side of my family,
+
+560
+00:29:51,089 --> 00:29:54,626
+my father's side, were black lives
+and came in 1783.
+
+561
+00:29:54,893 --> 00:29:56,394
+So did.
+
+562
+00:29:56,394 --> 00:29:59,397
+Oh, okay.
+
+563
+00:30:00,665 --> 00:30:01,466
+Oh that's interesting.
+
+564
+00:30:01,466 --> 00:30:02,767
+Okay, so cut off a little bit.
+
+565
+00:30:02,767 --> 00:30:07,972
+So these are 
+the videos that we have in our voices
+
+566
+00:30:07,972 --> 00:30:11,109
+from the past, echoes of the future
+black history across Canada.
+
+567
+00:30:11,176 --> 00:30:14,946
+So my nonprofit recently received
+a grant in 2025
+
+568
+00:30:15,079 --> 00:30:19,017
+to travel to all ten provinces and three
+territories and record black history.
+
+569
+00:30:19,150 --> 00:30:23,154
+So we go into communities
+we don't want to get the quote unquote
+
+570
+00:30:23,154 --> 00:30:27,926
+popular stories like Viola Desmond, 
+the number two construction battalion.
+
+571
+00:30:27,959 --> 00:30:31,696
+We want to focus on the individuals
+who hold those stories.
+
+572
+00:30:31,763 --> 00:30:35,800
+We actually go in
+and we take photographs with community.
+
+573
+00:30:36,601 --> 00:30:39,003
+And let me just see if it's in here.
+
+574
+00:30:39,003 --> 00:30:41,306
+Yeah, we take photos with community.
+
+575
+00:30:41,306 --> 00:30:42,640
+And this is Mr.
+
+576
+00:30:42,640 --> 00:30:45,643
+Larry Mayes in Edmonton
+and our videographer,
+
+577
+00:30:45,777 --> 00:30:48,346
+so that we can actually document
+that history.
+
+578
+00:30:48,346 --> 00:30:49,948
+They have so many photographs.
+
+579
+00:30:49,948 --> 00:30:53,051
+They have so many archival,
+
+580
+00:30:53,051 --> 00:30:56,754
+material in their possession
+that can be lost.
+
+581
+00:30:56,988 --> 00:30:58,356
+They're not in fonds.
+
+582
+00:30:58,356 --> 00:31:00,158
+They're not in museums.
+
+583
+00:31:00,158 --> 00:31:04,362
+They're just in albums
+between Bible pages.
+
+584
+00:31:04,729 --> 00:31:08,199
+They are, 
+you know, in drawers, up in the cupboards.
+
+585
+00:31:08,199 --> 00:31:10,535
+Like, this is how we keep our material.
+
+586
+00:31:10,535 --> 00:31:15,640
+And so we're trying to document it online
+so that this has a repository
+
+587
+00:31:15,640 --> 00:31:16,274
+that can be kept.
+
+588
+00:31:16,274 --> 00:31:17,876
+It'll be open access for everyone.
+
+589
+00:31:17,876 --> 00:31:19,811
+There's no paywall whatsoever.
+
+590
+00:31:19,811 --> 00:31:23,081
+It's geared towards grades seven,
+eight and ten, because that was
+
+591
+00:31:23,081 --> 00:31:27,151
+what was mandated in Ontario
+for black history to be included in 2025.
+
+592
+00:31:27,385 --> 00:31:31,356
+And so that is basically the frame
+of how we've positioned it.
+
+593
+00:31:31,456 --> 00:31:33,925
+So I'm just going to go back a little bit.
+
+594
+00:31:33,925 --> 00:31:37,395
+So what this offer is in
+front of a practice.
+
+595
+00:31:37,395 --> 00:31:40,965
+The work that I do
+is letting the body in first.
+
+596
+00:31:40,965 --> 00:31:45,470
+So it is not an interpretive choice
+where you get to decide.
+
+597
+00:31:45,536 --> 00:31:47,372
+Oh, this included this included.
+
+598
+00:31:47,372 --> 00:31:51,242
+You're just letting yourself
+be there for us and then experiencing
+
+599
+00:31:51,242 --> 00:31:52,577
+what is there.
+
+600
+00:31:52,577 --> 00:31:56,314
+And you're not putting
+certain aspects of history
+
+601
+00:31:56,447 --> 00:31:58,716
+so that they change the narrative.
+
+602
+00:31:59,918 --> 00:32:01,185
+Access is also
+
+603
+00:32:01,185 --> 00:32:04,188
+one of the things that we have issues with
+
+604
+00:32:04,522 --> 00:32:06,891
+now in the 2026 budget.
+
+605
+00:32:06,891 --> 00:32:09,894
+They have stated that museums will be free
+
+606
+00:32:10,795 --> 00:32:14,399
+for 25 and under,
+so that hopefully will remove
+
+607
+00:32:14,432 --> 00:32:19,871
+a lot of issues for access for community,
+because when you're fighting between,
+
+608
+00:32:20,238 --> 00:32:21,773
+you know, buying groceries,
+
+609
+00:32:21,773 --> 00:32:25,109
+bus pass, paying for child care,
+a museum is not even on the list.
+
+610
+00:32:25,777 --> 00:32:26,110
+Okay?
+
+611
+00:32:26,110 --> 00:32:28,246
+And times are hard
+for everybody right now.
+
+612
+00:32:28,246 --> 00:32:30,415
+I know I have two children,
+two young children.
+
+613
+00:32:30,415 --> 00:32:31,549
+I'm so glad I'm out of daycare.
+
+614
+00:32:31,549 --> 00:32:33,751
+Oh my God. Almost bankrupted me.
+
+615
+00:32:33,751 --> 00:32:37,689
+But just being in school right
+now, just having lunches,
+
+616
+00:32:37,889 --> 00:32:41,159
+you know, after school program,
+forget about camps.
+
+617
+00:32:41,159 --> 00:32:43,194
+I'm like, oh, you fine, go play marbles.
+
+618
+00:32:43,194 --> 00:32:45,797
+I'm like, no, no cancer.
+
+619
+00:32:45,797 --> 00:32:48,399
+It's very cost is prohibitive right now.
+
+620
+00:32:48,399 --> 00:32:51,869
+And we know who are disproportionately
+affected by this.
+
+621
+00:32:52,370 --> 00:32:55,373
+So body memory needs a room that stays.
+
+622
+00:32:55,606 --> 00:32:59,610
+This rotation is constant in and out of
+this temporary space is not good enough.
+
+623
+00:32:59,777 --> 00:33:01,546
+We have Shelburne here.
+
+624
+00:33:01,546 --> 00:33:03,481
+We have African resume.
+
+625
+00:33:03,481 --> 00:33:04,649
+You have these places.
+
+626
+00:33:04,649 --> 00:33:06,150
+So we know that it can be done.
+
+627
+00:33:06,150 --> 00:33:09,253
+We have the Human Rights Museum
+where you've got a black curator,
+
+628
+00:33:09,387 --> 00:33:11,322
+you've got people who are doing this work.
+
+629
+00:33:11,322 --> 00:33:14,726
+Doctor Cooper, doctor Natasha Henry,
+you know,
+
+630
+00:33:15,560 --> 00:33:18,363
+maybe doctor Claudine Bonner,
+Professor Saini,
+
+631
+00:33:18,363 --> 00:33:21,366
+like you've got all of these people,
+Professor Eddie perfect.
+
+632
+00:33:21,399 --> 00:33:23,668
+You've got all these amazing minds
+
+633
+00:33:23,668 --> 00:33:27,505
+and you're seeing the next generation
+that is following them.
+
+634
+00:33:27,505 --> 00:33:30,208
+I'm quoting so many things in their books.
+
+635
+00:33:30,208 --> 00:33:33,211
+Youths who are coming after me
+or quoting so many things in their books.
+
+636
+00:33:33,277 --> 00:33:35,680
+They've paved the way for the work
+that we have,
+
+637
+00:33:35,680 --> 00:33:37,715
+and it's so important
+that we keep it going.
+
+638
+00:33:37,715 --> 00:33:39,717
+I mean, we all know this, right?
+
+639
+00:33:39,717 --> 00:33:42,286
+But I find oftentimes
+
+640
+00:33:42,286 --> 00:33:46,657
+we'll still take an easy
+path as opposed to the difficult one.
+
+641
+00:33:46,724 --> 00:33:49,794
+And I can't blame people for it
+because like I said, it's expensive to
+
+642
+00:33:49,827 --> 00:33:50,528
+breathe right now.
+
+643
+00:33:51,596 --> 00:33:54,432
+The Garrett has always had people in it.
+
+644
+00:33:54,432 --> 00:33:56,467
+The problem that we've always had is that
+
+645
+00:33:56,467 --> 00:34:00,204
+we felt that we needed permission,
+or we needed to have a table made for us.
+
+646
+00:34:00,238 --> 00:34:01,606
+We don't.
+
+647
+00:34:01,606 --> 00:34:04,609
+If there isn't one there,
+then we make our own.
+
+648
+00:34:04,709 --> 00:34:06,778
+You know,
+we don't need a table to be seated
+
+649
+00:34:06,778 --> 00:34:09,013
+if that's always going to have us
+excluded.
+
+650
+00:34:09,013 --> 00:34:11,716
+Create our own building.
+
+651
+00:34:11,716 --> 00:34:14,218
+So for Black Legacy Collective,
+which I just showed you
+
+652
+00:34:14,218 --> 00:34:17,955
+the video from, these are the leadership
+we have research and archives.
+
+653
+00:34:18,189 --> 00:34:21,959
+We're federally nonprofit,
+federally incorporated nonprofits.
+
+654
+00:34:22,293 --> 00:34:23,027
+We've gone through that.
+
+655
+00:34:23,027 --> 00:34:25,730
+And let me tell you,
+lawyers are not cheap.
+
+656
+00:34:25,730 --> 00:34:28,800
+We have our treasurer, our secretary
+and everyone on here
+
+657
+00:34:28,833 --> 00:34:30,034
+are from different provinces.
+
+658
+00:34:30,034 --> 00:34:32,737
+Most people are from different provinces.
+So Evelyn Bradley's and I,
+
+659
+00:34:35,039 --> 00:34:37,075
+Lucille, he is in Alberta.
+
+660
+00:34:37,075 --> 00:34:40,611
+So we have Gabriel's in Nova Scotia,
+Graham's in New Brunswick.
+
+661
+00:34:40,678 --> 00:34:43,681
+A lot of you know, Graham Nickerson
+
+662
+00:34:43,681 --> 00:34:45,650
+and we have the Black Heritage Caucus.
+
+663
+00:34:45,650 --> 00:34:49,720
+So this is when I went to Montreal
+and you gave us a wonderful tour
+
+664
+00:34:49,787 --> 00:34:50,721
+like Little Burgundy.
+
+665
+00:34:50,721 --> 00:34:57,128
+So we had the caucus in Montreal in 2025,
+and it was wonderful.
+
+666
+00:34:57,161 --> 00:35:00,098
+We got to go through and learn so much
+black history in Little Burgundy with you.
+
+667
+00:35:00,098 --> 00:35:02,333
+Thank you so much for that.
+It was amazing.
+
+668
+00:35:02,333 --> 00:35:05,870
+So this is a space, you know,
+we need a Peters, I guess a lot of you.
+
+669
+00:35:05,970 --> 00:35:07,638
+So this is a space she came
+
+670
+00:35:07,638 --> 00:35:11,042
+this was held in Windsor, Ontario
+just a few weeks ago.
+
+671
+00:35:11,476 --> 00:35:13,211
+I'm tired from all the conferences, y'all.
+
+672
+00:35:13,211 --> 00:35:14,245
+I'm tired.
+
+673
+00:35:14,245 --> 00:35:15,613
+But she was amazing.
+
+674
+00:35:15,613 --> 00:35:17,482
+She talked about Africville Museum.
+
+675
+00:35:17,482 --> 00:35:19,650
+We're going to see her tomorrow.
+
+676
+00:35:19,650 --> 00:35:23,154
+And this is Doctor
+Ruby edit in the middle and Shelly
+
+677
+00:35:23,254 --> 00:35:24,489
+Morrison on the left.
+
+678
+00:35:24,489 --> 00:35:28,359
+And we have a student who joined us last
+minute who heard about the conference.
+
+679
+00:35:28,359 --> 00:35:29,594
+And I was like, this is wonderful.
+
+680
+00:35:29,594 --> 00:35:34,098
+We went from 7 to 9 members in two years,
+19 members, sorry,
+
+681
+00:35:34,465 --> 00:35:38,136
+7 to 9, sorry, seven of the 19 in 2 years.
+
+682
+00:35:38,136 --> 00:35:42,373
+And it doesn't sound like, it might not
+sound like a lot, but for a heritage,
+
+683
+00:35:42,907 --> 00:35:44,642
+there's not a lot of people
+who work in heritage.
+
+684
+00:35:44,642 --> 00:35:46,277
+It's just like archivists.
+
+685
+00:35:46,277 --> 00:35:50,047
+There are only like
+there were less than 2% of black
+
+686
+00:35:50,047 --> 00:35:54,118
+archivists, people who identify
+as being an archivist in Canada.
+
+687
+00:35:54,352 --> 00:35:56,554
+That's a fact.
+
+688
+00:35:56,554 --> 00:35:58,089
+And it's incredible.
+
+689
+00:35:58,089 --> 00:35:58,890
+There's one
+
+690
+00:35:58,890 --> 00:36:02,793
+that I know of in Nova Scotia,
+and then I know Melissa Nelson in Ontario.
+
+691
+00:36:03,027 --> 00:36:05,163
+And this is how we strengthen
+the heritage work,
+
+692
+00:36:05,163 --> 00:36:08,432
+because a lot of the times
+we have intangible history, oral stories.
+
+693
+00:36:08,432 --> 00:36:11,235
+We have things that are shared through,
+
+694
+00:36:11,235 --> 00:36:14,005
+through just sharing those histories
+of the kitchen table
+
+695
+00:36:14,005 --> 00:36:18,242
+or sharing it with our elders or having it
+passed down, keeping it in our books.
+
+696
+00:36:18,242 --> 00:36:20,444
+But we don't necessarily
+have the buildings.
+
+697
+00:36:20,444 --> 00:36:25,950
+And one thing that Western culture loves
+is it loves its buildings.
+
+698
+00:36:26,017 --> 00:36:29,387
+And I personally am just like,
+I look at it and I think,
+
+699
+00:36:30,688 --> 00:36:31,889
+is this a little bit
+
+700
+00:36:31,889 --> 00:36:35,927
+of like just grandiose,
+like you just want to self affirm
+
+701
+00:36:35,927 --> 00:36:38,930
+because buildings are nice,
+but it's a people who matter.
+
+702
+00:36:39,997 --> 00:36:43,000
+And that's why
+I think we really need to focus on.
+
+703
+00:36:44,435 --> 00:36:48,439
+So this is the end of my presentation.
+
+704
+00:36:48,439 --> 00:36:49,907
+So I really want to thank Dottie.
+
+705
+00:36:49,907 --> 00:36:53,878
+Doctor Eddie Ferdinand, is it
+sermon Wright Sherman,
+
+706
+00:36:54,879 --> 00:36:58,115
+Doctor Claudine Bonner
+and Mascot University for having me.
+
+707
+00:36:58,349 --> 00:37:01,719
+Here are our links
+so you can stay connected.
+
+708
+00:37:01,719 --> 00:37:04,722
+And I welcome any questions
+if you have any.
+
+709
+00:37:11,128 --> 00:37:12,530
+Or do we go right into the next one
+
+710
+00:37:12,530 --> 00:37:15,533
+I don't know.
+
+711
+00:37:17,068 --> 00:37:19,870
+Yes. Should I I,
+
+712
+00:37:19,870 --> 00:37:23,975
+I wonder if you remember
+the name of the front of the Scotia.
+
+713
+00:37:24,308 --> 00:37:28,512
+I do, I have it, so I'll share it with you
+because I have it in my documents.
+
+714
+00:37:28,779 --> 00:37:30,514
+It's a it's a man.
+
+715
+00:37:31,515 --> 00:37:32,049
+I thought I'd
+
+716
+00:37:32,049 --> 00:37:35,052
+reached out to him,
+but I haven't been able to hear back.
+
+717
+00:37:35,152 --> 00:37:35,853
+But. Yeah, I'll reach.
+
+718
+00:37:35,853 --> 00:37:36,254
+I'll.
+
+719
+00:37:36,254 --> 00:37:39,257
+I'll send it to you. Okay.
+
+720
+00:37:39,790 --> 00:37:42,793
+I feel like I'm in class.
+
+721
+00:37:42,893 --> 00:37:44,862
+Are you guys absorbing?
+
+722
+00:37:44,862 --> 00:37:46,464
+Okay.
+
+723
+00:37:46,464 --> 00:37:46,864
+It is.
+
+724
+00:37:46,864 --> 00:37:49,867
+I try to it's a it's a lot I tried it,
+
+725
+00:37:50,434 --> 00:37:52,970
+I try to condense it, but,
+
+726
+00:37:52,970 --> 00:37:55,006
+I wanted to share
+
+727
+00:37:55,006 --> 00:37:58,209
+different aspects of, like, a living
+history museum, a national museum.
+
+728
+00:37:58,342 --> 00:38:03,581
+And, we're also doing black history
+and by town, so by town.
+
+729
+00:38:03,581 --> 00:38:04,515
+And I'll get to you in a second.
+
+730
+00:38:04,515 --> 00:38:07,518
+By town is
+does anyone know what Bytown is?
+
+731
+00:38:08,686 --> 00:38:09,887
+Ottawa. Exactly.
+
+732
+00:38:09,887 --> 00:38:12,890
+What's Ottawa? Yes.
+
+733
+00:38:13,491 --> 00:38:17,128
+So by town is founded 1826 to 1855.
+
+734
+00:38:17,128 --> 00:38:18,596
+Ottawa was founded in 1855.
+
+735
+00:38:18,596 --> 00:38:20,131
+So Bytown predates Ottawa.
+
+736
+00:38:20,131 --> 00:38:23,901
+And they renamed it
+because by town was apparently lawless.
+
+737
+00:38:24,302 --> 00:38:27,505
+And they were all shooting up in there
+and they didn't want the capital
+
+738
+00:38:27,538 --> 00:38:28,506
+to be associated with that.
+
+739
+00:38:28,506 --> 00:38:32,109
+So they changed the name to Ottawa,
+also with the indigenous languages.
+
+740
+00:38:32,276 --> 00:38:34,512
+That was also
+the reason that they were just like,
+
+741
+00:38:34,512 --> 00:38:36,947
+we're going to change the name
+and adapted.
+
+742
+00:38:36,947 --> 00:38:38,115
+And unlike, you know,
+
+743
+00:38:38,115 --> 00:38:43,020
+some people who think that we named it
+after the river or the they called Terrio.
+
+744
+00:38:44,622 --> 00:38:45,890
+The interesting thing is,
+
+745
+00:38:45,890 --> 00:38:48,893
+is that with by town, there were
+
+746
+00:38:49,060 --> 00:38:52,029
+there's no black history as well
+that's documented.
+
+747
+00:38:52,029 --> 00:38:54,765
+So we're looking into this
+and I'm doing some research
+
+748
+00:38:54,765 --> 00:38:58,169
+to find who were the black people
+who were there that were excluded as well.
+
+749
+00:38:58,169 --> 00:39:01,172
+So all of these different research
+that I'm doing,
+
+750
+00:39:01,172 --> 00:39:03,808
+they all come back to the same thing.
+
+751
+00:39:03,808 --> 00:39:05,376
+It's like we've been here.
+
+752
+00:39:05,376 --> 00:39:09,847
+We just need to show it
+so that the Western world will accept it.
+
+753
+00:39:10,247 --> 00:39:13,217
+Yes. No,
+
+754
+00:39:13,217 --> 00:39:15,219
+I just
+I want to thank you for your birthday.
+
+755
+00:39:15,219 --> 00:39:18,222
+So maybe you shared thank you
+
+756
+00:39:19,423 --> 00:39:22,526
+information and also the methodology
+
+757
+00:39:22,526 --> 00:39:25,529
+that you used to.
+
+758
+00:39:26,030 --> 00:39:28,032
+Sensitive and
+
+759
+00:39:28,032 --> 00:39:31,035
+to work through out the country as well.
+
+760
+00:39:31,168 --> 00:39:32,136
+Thanks. Yeah.
+
+761
+00:39:32,136 --> 00:39:37,808
+I really use something that historians
+don't really like auto ethnography. So
+
+762
+00:39:38,809 --> 00:39:40,077
+this is laughing.
+
+763
+00:39:40,077 --> 00:39:42,947
+It's really questioned as a methodology.
+
+764
+00:39:42,947 --> 00:39:46,217
+But I find because of the practice
+that I do,
+
+765
+00:39:46,450 --> 00:39:49,653
+it's really something
+that has worked with me and worked for me.
+
+766
+00:39:49,653 --> 00:39:53,657
+So I combine that with other types
+of research
+
+767
+00:39:53,858 --> 00:39:58,095
+methods, and that has been able
+to allow me to provide
+
+768
+00:39:58,095 --> 00:40:02,533
+rigorous scholarship that it can withstand
+the Academy scrutiny.
+
+769
+00:40:02,666 --> 00:40:05,469
+But, 
+I think it's something that's growing,
+
+770
+00:40:05,469 --> 00:40:07,772
+especially with oral histories
+that are out there.
+
+771
+00:40:07,772 --> 00:40:10,775
+And I think it's something
+that we need to continue to explore more.
+
+772
+00:40:11,609 --> 00:40:14,412
+Thank you so much.
+
+773
+00:40:14,412 --> 00:40:15,946
+Oh, yes.
+
+774
+00:40:15,946 --> 00:40:18,949
+Professor Cooper okay. Yes.
+
+775
+00:40:22,787 --> 00:40:24,655
+So, yeah.
+
+776
+00:40:24,655 --> 00:40:25,856
+Okay.
+
+777
+00:40:25,856 --> 00:40:27,491
+I'll get one last shot.
+
+778
+00:40:27,491 --> 00:40:28,459
+Yeah.
+
+779
+00:40:28,459 --> 00:40:31,462
+Sorry.
+
+780
+00:40:31,896 --> 00:40:32,930
+This can be a bit short.
+
+781
+00:40:32,930 --> 00:40:35,666
+Oh, thank you for the presentation.
+
+782
+00:40:35,666 --> 00:40:37,701
+Really, really enjoyed it. And,
+
+783
+00:40:38,669 --> 00:40:40,771
+just like, see the images.
+
+784
+00:40:40,771 --> 00:40:41,872
+Okay. Yeah.
+
+785
+00:40:41,872 --> 00:40:44,875
+Talking about black joy, black
+nature, the images.
+
+786
+00:40:47,178 --> 00:40:48,045
+Yeah.
+
+787
+00:40:48,045 --> 00:40:50,614
+They make you reflect.
+
+788
+00:40:50,614 --> 00:40:53,617
+I have,
+
+789
+00:40:53,918 --> 00:40:55,786
+I'm not sure if it's
+
+790
+00:40:55,786 --> 00:40:57,988
+more like a commentary.
+
+791
+00:40:57,988 --> 00:41:00,291
+As someone who's presenting this afternoon
+
+792
+00:41:00,291 --> 00:41:03,294
+and presenting on slavery,
+
+793
+00:41:03,727 --> 00:41:06,096
+I, your question,
+
+794
+00:41:06,096 --> 00:41:10,534
+your statement about it
+being an interruption, which I agree.
+
+795
+00:41:10,534 --> 00:41:13,237
+We've had
+
+796
+00:41:13,237 --> 00:41:17,608
+millennia of history
+and we have had 400 year results.
+
+797
+00:41:17,875 --> 00:41:20,144
+Nova Scotia history.
+
+798
+00:41:20,144 --> 00:41:22,246
+So you want to call it.
+
+799
+00:41:22,246 --> 00:41:25,983
+But it's also an important interruption.
+
+800
+00:41:25,983 --> 00:41:27,151
+And I agree with you.
+
+801
+00:41:27,151 --> 00:41:31,088
+When you didn't want to go
+with that curator to begin with that.
+
+802
+00:41:31,589 --> 00:41:34,358
+But within Canada,
+
+803
+00:41:34,358 --> 00:41:38,596
+within the large Americas,
+it's an important interruption.
+
+804
+00:41:38,629 --> 00:41:44,134
+And I don't think we can kind of glossed
+over the period of enslavement.
+
+805
+00:41:44,134 --> 00:41:47,705
+I'm not saying you
+you're doing that or to have,
+
+806
+00:41:49,340 --> 00:41:51,275
+feeling of discomfort.
+
+807
+00:41:51,275 --> 00:41:57,815
+My experience is that within Canada,
+whether it's the academy or other cultural
+
+808
+00:41:57,815 --> 00:42:02,620
+and heritage institutions, discomfort,
+even the illustration.
+
+809
+00:42:02,987 --> 00:42:03,954
+Yeah. Happy.
+
+810
+00:42:03,954 --> 00:42:06,957
+We're talking about
+the loyalist experience.
+
+811
+00:42:07,157 --> 00:42:11,529
+And we know we have said
+this opposing times about the black
+
+812
+00:42:12,329 --> 00:42:13,864
+Underground Railroad.
+
+813
+00:42:13,864 --> 00:42:19,069
+But loves to talk about
+not being turned on enslavement.
+
+814
+00:42:19,069 --> 00:42:22,072
+That happened during
+
+815
+00:42:22,072 --> 00:42:26,810
+so specially with kids
+there's a discomfort.
+
+816
+00:42:27,077 --> 00:42:30,180
+But he was also a way of dealing with it
+that
+
+817
+00:42:30,180 --> 00:42:33,817
+what is what they call
+transatlantic slavery.
+
+818
+00:42:34,518 --> 00:42:38,589
+Did all of the Americas
+and the rest of the world.
+
+819
+00:42:38,656 --> 00:42:39,657
+Right.
+
+820
+00:42:39,657 --> 00:42:41,492
+Is is that the.
+
+821
+00:42:41,492 --> 00:42:43,060
+It broke Africa.
+
+822
+00:42:43,060 --> 00:42:46,630
+It also broke Europe in different ways.
+
+823
+00:42:46,630 --> 00:42:49,633
+But that's the problem.
+
+824
+00:42:50,067 --> 00:42:52,670
+But it will out for now.
+
+825
+00:42:52,670 --> 00:42:56,473
+And it was what set what we have known
+
+826
+00:42:56,540 --> 00:43:02,513
+in all these Americas as whatever,
+you know, as current day culture.
+
+827
+00:43:02,713 --> 00:43:03,247
+So I,
+
+828
+00:43:04,648 --> 00:43:06,951
+I don't think we can dismiss it.
+
+829
+00:43:06,951 --> 00:43:07,751
+No we can't.
+
+830
+00:43:07,751 --> 00:43:11,889
+I just don't think that we should begin
+with it, and I agree.
+
+831
+00:43:11,956 --> 00:43:12,423
+Yeah.
+
+832
+00:43:12,423 --> 00:43:15,893
+But sometimes we have to begin with it,
+if that's what we're doing.
+
+833
+00:43:15,926 --> 00:43:17,094
+That's course. Yeah.
+
+834
+00:43:17,094 --> 00:43:20,264
+And that's the thing. Yeah. Exhibit 21.
+
+835
+00:43:20,264 --> 00:43:21,131
+Yeah.
+
+836
+00:43:21,131 --> 00:43:24,735
+One way
+
+837
+00:43:24,768 --> 00:43:28,205
+to kind of mitigate
+that about not beginning with it
+
+838
+00:43:28,339 --> 00:43:32,710
+is to look at the millennia of,
+
+839
+00:43:33,777 --> 00:43:35,980
+African history. Exactly. Yeah.
+
+840
+00:43:35,980 --> 00:43:41,719
+So when I go into classrooms,
+I taught African history in length
+
+841
+00:43:41,752 --> 00:43:44,788
+spring in, in Joyce in Kingston
+
+842
+00:43:44,989 --> 00:43:47,958
+and in women's prison in a year.
+
+843
+00:43:47,958 --> 00:43:50,928
+Correctional institution
+in Brampton, Ontario.
+
+844
+00:43:51,428 --> 00:43:53,097
+And that's all we did.
+
+845
+00:43:53,097 --> 00:43:56,133
+Kingdom. Of course. Nubia.
+
+846
+00:43:56,233 --> 00:43:58,836
+Axum in
+
+847
+00:43:58,836 --> 00:44:01,805
+all of that.
+
+848
+00:44:02,072 --> 00:44:04,675
+So one way to mitigate that,
+
+849
+00:44:04,675 --> 00:44:09,813
+not to begin with
+it is to go before what came before.
+
+850
+00:44:09,980 --> 00:44:11,815
+At the same time, sometimes
+
+851
+00:44:11,815 --> 00:44:15,386
+depending on the audience, you're
+just speaking, you're just straight in.
+
+852
+00:44:15,486 --> 00:44:17,855
+And definitely that's your
+if that's your focus for me.
+
+853
+00:44:17,855 --> 00:44:23,293
+I definitely I found especially because
+I really started this work five years ago.
+
+854
+00:44:23,894 --> 00:44:27,698
+So really three years ago
+because five years ago I started writing.
+
+855
+00:44:27,865 --> 00:44:32,136
+And so the image that I have here for
+you is part of the Upper Canada
+
+856
+00:44:32,136 --> 00:44:32,770
+Village exhibit.
+
+857
+00:44:32,770 --> 00:44:35,939
+So for me, I can't do slavery studies
+because I was going through
+
+858
+00:44:35,973 --> 00:44:37,675
+postpartum at the time, and I just can't.
+
+859
+00:44:37,675 --> 00:44:42,546
+And ever since then, I just can't do slave
+studies and look at my babies at night.
+
+860
+00:44:42,546 --> 00:44:43,547
+It's very, very difficult.
+
+861
+00:44:43,547 --> 00:44:48,152
+I feel like people can do it are
+incredibly, much, much stronger than I am.
+
+862
+00:44:49,453 --> 00:44:51,622
+Because
+some of the images I've seen, like, it's
+
+863
+00:44:51,622 --> 00:44:55,693
+just it just I cry and I'm just like, it's
+very important history.
+
+864
+00:44:55,726 --> 00:44:59,029
+But for me, I focus on different
+aspects of black history.
+
+865
+00:44:59,096 --> 00:45:02,132
+So in this exhibit,
+this portion we're showing during
+
+866
+00:45:02,132 --> 00:45:06,970
+the period 1760, 17 and nine
+where we talk about slave people.
+
+867
+00:45:06,970 --> 00:45:13,510
+Came from the west coast of Africa, and
+we actually have the African continent.
+
+868
+00:45:13,510 --> 00:45:17,147
+And what you don't see is on this section,
+I was trying to look for a picture
+
+869
+00:45:17,247 --> 00:45:18,115
+in this section here.
+
+870
+00:45:18,115 --> 00:45:22,886
+We actually recreated shackles,
+that were used.
+
+871
+00:45:22,953 --> 00:45:27,024
+And when the blacksmith made it,
+I put it on and it was so heavy.
+
+872
+00:45:27,057 --> 00:45:31,662
+And it wasn't just the weight, it was
+so heavy emotionally and spiritually.
+
+873
+00:45:31,729 --> 00:45:35,466
+And throughout the exhibit
+on this section,
+
+874
+00:45:35,466 --> 00:45:39,103
+when we start with, that history
+started on the continent of Africa,
+
+875
+00:45:39,103 --> 00:45:41,438
+and we talk about the traders,
+we talk about,
+
+876
+00:45:41,438 --> 00:45:45,309
+the women, the hair, 
+and we talk about culture.
+
+877
+00:45:45,375 --> 00:45:50,914
+Then when we move into the triangular,
+the slave trade, we have the.
+
+878
+00:45:53,150 --> 00:45:53,984
+Image that we
+
+879
+00:45:53,984 --> 00:45:58,055
+use actually is because a lot of people
+have this perception
+
+880
+00:45:58,188 --> 00:46:02,659
+that enslavement was only for the fit,
+the males, the fit women.
+
+881
+00:46:02,926 --> 00:46:06,463
+No, they took everybody
+the elderly, the children.
+
+882
+00:46:06,730 --> 00:46:09,032
+They took everyone
+because it was harvesting.
+
+883
+00:46:09,032 --> 00:46:10,067
+That's what they did.
+
+884
+00:46:10,067 --> 00:46:14,772
+And the image that we have is a child
+and it's, it's negative space.
+
+885
+00:46:14,772 --> 00:46:16,707
+So it's black and white
+
+886
+00:46:16,707 --> 00:46:21,979
+and a child with, shackles on their neck,
+their hands bound,
+
+887
+00:46:22,045 --> 00:46:24,314
+and then the adults around them
+also bound.
+
+888
+00:46:24,314 --> 00:46:27,451
+So that's also in here. But again,
+
+889
+00:46:27,518 --> 00:46:30,487
+it has to be included in the exhibit
+because it's a part of the story.
+
+890
+00:46:30,687 --> 00:46:33,056
+But you can see
+
+891
+00:46:33,056 --> 00:46:36,827
+why it's not the only part of the story
+and why you also go on to
+
+892
+00:46:36,860 --> 00:46:42,032
+and we finish in 1965, when Ontario's
+last segregated school closed.
+
+893
+00:46:43,033 --> 00:46:44,168
+So I do agree.
+
+894
+00:46:44,168 --> 00:46:49,339
+But for me, because this is what I focus
+on, that's that's my area history.
+
+895
+00:46:49,339 --> 00:46:52,776
+But we absolutely need slave studies
+like yours and Charmaine Nelson's.
+
+896
+00:46:54,912 --> 00:46:55,512
+Yeah.
+
+897
+00:46:55,512 --> 00:46:58,515
+Thank you. No, no. Definitely. Definitely.
+
+898
+00:46:58,849 --> 00:47:01,852
+And specifically, the,
+
+899
+00:47:02,186 --> 00:47:04,588
+artists are in so many different
+
+900
+00:47:04,588 --> 00:47:07,791
+opinions on the same question
+and sometimes
+
+901
+00:47:08,425 --> 00:47:11,595
+completely opposite
+view of the same story.
+
+902
+00:47:11,728 --> 00:47:14,731
+So I found that really interesting
+that you're
+
+903
+00:47:14,731 --> 00:47:17,534
+in some.
+
+904
+00:47:17,534 --> 00:47:18,435
+Different position.
+
+905
+00:47:18,435 --> 00:47:21,171
+So that's research by the way.
+
+906
+00:47:21,171 --> 00:47:22,673
+Sorry. There was one last one.
+
+907
+00:47:22,673 --> 00:47:25,142
+Yes, sir. Yeah.
+
+908
+00:47:25,142 --> 00:47:26,810
+Interesting presentation.
+
+909
+00:47:26,810 --> 00:47:27,878
+Thank you.
+
+910
+00:47:27,878 --> 00:47:32,616
+I'm still processing
+and trying to put my my thoughts together.
+
+911
+00:47:33,217 --> 00:47:36,854
+I like when you mentioned blackboard.
+
+912
+00:47:37,754 --> 00:47:41,992
+And then on artists like Derek Adams.
+
+913
+00:47:42,726 --> 00:47:45,195
+Oh there it is.
+
+914
+00:47:45,195 --> 00:47:45,729
+Yeah.
+
+915
+00:47:45,729 --> 00:47:48,732
+Just me just you know I'm just curious
+I would like to feel your pulse.
+
+916
+00:47:49,266 --> 00:47:52,135
+That's two. What do you think. Like
+
+917
+00:47:53,537 --> 00:47:56,540
+how can black figuration right.
+
+918
+00:47:57,708 --> 00:48:00,711
+Deserve stirring experiences are
+
+919
+00:48:01,378 --> 00:48:04,381
+often overlooked by archives.
+
+920
+00:48:04,448 --> 00:48:05,415
+Okay.
+
+921
+00:48:05,415 --> 00:48:09,820
+How can they work
+with traditional archives. How.
+
+922
+00:48:12,856 --> 00:48:15,859
+How can black figuration
+
+923
+00:48:16,293 --> 00:48:16,994
+preserve.
+
+924
+00:48:16,994 --> 00:48:18,495
+That's very experienced.
+
+925
+00:48:18,495 --> 00:48:21,198
+Cultural history is often.
+
+926
+00:48:21,198 --> 00:48:24,668
+Oh, well, I think so
+many people are doing that.
+
+927
+00:48:24,768 --> 00:48:27,871
+Does everyone know
+who Miss Canadiana is?
+
+928
+00:48:28,138 --> 00:48:29,072
+Yeah.
+
+929
+00:48:29,072 --> 00:48:30,707
+So what is her name?
+
+930
+00:48:30,707 --> 00:48:33,110
+I keep on cameo. Right?
+
+931
+00:48:33,110 --> 00:48:36,813
+So we have artists
+who are doing this kind of work.
+
+932
+00:48:36,813 --> 00:48:40,550
+The curator as well, who's at pier 21
+
+933
+00:48:40,584 --> 00:48:43,587
+that Professor Cooper spoke about.
+
+934
+00:48:44,421 --> 00:48:46,356
+They're doing this work where they're
+
+935
+00:48:46,356 --> 00:48:49,126
+the people who represent the histories
+
+936
+00:48:49,126 --> 00:48:52,095
+or whose ancestry
+represents the history of bringing it in.
+
+937
+00:48:52,095 --> 00:48:56,333
+And I think that's what needs
+to continue to happen, because just like
+
+938
+00:48:56,934 --> 00:49:00,470
+when you have indigenous history
+included, the museum's
+
+939
+00:49:01,138 --> 00:49:04,408
+a person who's not indigenous
+cannot put those in the museum
+
+940
+00:49:04,408 --> 00:49:05,809
+because they're not going to have that
+
+941
+00:49:05,809 --> 00:49:08,145
+life experience
+and that focus the same thing.
+
+942
+00:49:08,145 --> 00:49:10,814
+If you want African history
+and Caribbean history,
+
+943
+00:49:10,814 --> 00:49:13,016
+you have to have someone
+who is research that who.
