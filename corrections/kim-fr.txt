@@ -1,0 +1,80 @@
+@source=kim-fr.srt
+@sha1=8513cd217ec6481c2e7a4af974740d4c2dcc6a25
+@cues=267
+@output=corrected/kim-fr.srt
+3|ainsi, les termes descendance africaine|Ainsi, les expressions « d’ascendance africaine » et « Canadien noir » // étaient utilisées de façon interchangeable pour décrire mon // héritage lorsque j’ai grandi comme Noire à Toronto.
+1|drôle.|C’est drôle.
+2|et puis j'ai vu ce motif|Et puis j’ai vu ce motif et je l’ai relié au fait que j’ai grandi avec un fond noir, // parce que c’est ce à quoi je m’accrochais.
+4|ainsi, des étiquettes comme noir et blanc|Les étiquettes comme « noir » et « blanc » se sont développées comme une // construction sociale pendant la traite transatlantique des esclaves, pour // regrouper les gens selon leurs traits physiques et leurs origines, plutôt que // selon leur pays d’origine précis.
+6|donc, lorsque le terme africain de la nouvelle-écosse est|Donc, lorsque l’expression « Néo-Écossais d’origine africaine » est // apparue comme identifiant politique et culturel pour // distinguer la population noire autochtone établie de longue date // dans la province— je me souviens, j’étais à NSCAD à cette // époque, et un professeur m’a dit : « Kim, que penses-tu de l’expression // Néo-Écossais d’origine africaine? »
+2|et je voulais juste, tu sais|Et je— tu sais, je n’avais pas de // personnes avec qui en parler.
+2|et j'étais silencieux|Et je suis restée silencieuse; j’aurais aimé avoir une réponse, // mais je n’en avais pas à ce moment-là.
+4|il a donc été fondé en 1860|Elle a donc été fondée en 1826 par l’ancien // Washington Christian et 12 personnes anciennement // réduites en esclavage, vous savez, qui se sont enfuies par le // chemin de fer clandestin.
+1|vous pouvez aller voir en haut|Vous pouvez aller dans « Affichage », en haut.
+3|c'étaient des espaces|C’étaient des espaces, vous savez, où des gens de la Nouvelle-Écosse, // quand ils y allaient, voulaient se retrouver et, vous savez, se connecter // les uns aux autres.
+4|il y a eu un grand afflux|Il y a eu un grand afflux de gens dans les années 50 et 60 qui sont allés // à // Toronto pour avoir une vie meilleure ici, vous savez, on aurait dit que si vous // étiez une femme, vous nettoyiez des maisons.
+2|et mon père est allé à toronto|Et mon père est allé à Toronto dans les années 60 avec une scolarité de // troisième année.
+3|il travaillait pour le ministère|Il a travaillé pour le ministère de la Citoyenneté et de la Culture comme // chauffeur pour Rosemary Brown, ce qui était une grande source de fierté, vous // savez, Rosemary Brown.
+3|oui. paramount était aussi|Oui. Le Paramount était aussi un endroit où mes parents // allaient souvent, et ensuite, ils // allaient à ce qu’on appelait le club WIF.
+3|c'était la fédération des antilles|C’était la West Indian Federation, ouverte à l’angle de Brunswick et de College, à Toronto. // Et c’était un endroit où ils disaient : « Lâche-toi, danse, fais le boogie toute la nuit », // vous savez.
+2|ma grand-mère, elsie elms|Ma grand-mère, Elsie Elms, aurait enseigné // dans l’une de ces écoles à classe unique de Upper Air Monastery [nom de lieu incertain].
+2|et donc, elle était photographe|Et elle était photographe, ce que je trouvais incroyable. // Elle est née au début des années 1900, vous savez.
+1|c'était donc un de ces étudiants|Voici donc un de ces élèves.
+1|et les autres, tu sais, sont des gens|Et les autres, tu sais, sont des gens qui ont des liens ici.
+6|il y a paul ash et ces autres cendres|Il y a Paul Ash et ces autres Ash, vous savez, donc ils auraient // été liés à cette école, toute cette idée d’école à // classe unique, vous savez, et ces gamins, ils obtenaient leur diplôme // peu importe le nombre d’années qu’ils y avaient passées, mais ils // sortaient diplômés en tant qu’élèves // alphabétisés, vous voyez ce que je veux dire?
+4|i, afrofuturisme|L’afrofuturisme // était une des choses // auxquelles je me suis reliée en // tant qu’artiste : cet aspect spéculatif.
+3|et nita.|Et Nnedi. // Nnedi Okorafor // Merci.
+4|je suis futuriste africain|Je suis africanfuturiste, parce que l’africanfuturisme est // un mot distinct, écrit avec une majuscule, pour décrire la science-fiction, // qui est d’abord et avant tout enracinée dans le continent africain, // sa culture, son histoire et son point de vue.
+2|alors pourquoi suis-je|Alors pourquoi suis-je // néo-écossaise?
+1|donc je suis partant pour l'afro|Donc je suis partante pour l’afro, je suis partante pour l’afro.
+1|je suis partant pour l'afro.|Je suis partante pour l’afro.
+2|wanda, l'honorable wanda|Wanda, l’honorable Wanda // Thomas Bernard.
+1|elle était en elle, sur elle|Elle, dans sa… elle avait, sur Internet,
+1|ma compréhension de ce que signifie être canadien|Ma compréhension de ce que signifie être canadienne n’a jamais été simple,
+1|sadek ou facilement revendiqué|statique ou facile à revendiquer.
+3|elle a été façonnée par mon histoire|Elle a été façonnée par mon histoire, mon expérience personnelle, et les // réalités du racisme anti-Noirs, par les liens profonds qui ont soutenu // les communautés néo-écossaises d’origine africaine pendant des générations.
+5|bien que je puisse retracer|Bien que je puisse retracer mes origines en Nouvelle-Écosse sur huit // générations, et même si je vis à East Preston, sur des terres qui avaient // été initialement accordées aux loyalistes noirs en reconnaissance de // leur loyauté envers la Couronne britannique, je n’ai jamais pu tenir // mon appartenance pour acquise.
+2|mon identité de canadien|Mon identité de Canadienne a toujours été liée à la conscience // que l’histoire de mon peuple a été définie par—
+2|a été défini par l'accueil et|A été définie par l’accueil et l’exclusion, le // rejet et la résilience, la lutte et la survie.
+5|alors, wikipédia|Alors, Wikipédia // parle de Noir [terme incertain] comme // d’une intersection complexe entre les identités // noires, africaines et diasporiques, // afro-autochtones et noires natives.
+1|je voulais l'apporter ici|Je voulais passer à mon autre pote, George Elliott Clarke.
+2|donc, en déménageant ici|Donc, en déménageant ici, en Nouvelle-Écosse, // j’avais vécu la moitié de ma vie à Toronto.
+2|je suis né là-bas|Je suis née là-bas, j’y ai grandi, tu sais, j’ai fait l’école intermédiaire et l’école secondaire, // tout.
+1|j'ai déménagé ici à 25 ans|J’ai déménagé ici à 25 ans et je suis allée à NSCAD.
+1|et je suis ce film|Et ce film, One Heart Broken Into Song.
+4|eh bien, ce film que tu peux|Eh bien, ce film, tu peux, n’est jamais // sorti, mais tu peux le regarder sur YouTube // et il va te raconter un peu d’histoire sur // Africville, un beau film, One Heart Broken Into Song.
+3|il avait aussi ce roman|Il a aussi écrit ce roman, George & Rue, // un récit historique sur ces frères et // un crime qu’ils ont commis ici, en Nouvelle-Écosse.
+2|il a également écrit une pièce intitulée|Il a également écrit une pièce intitulée Beatrice // Chancy.
+1|oh, les plages. clancy|Oh, Beatrice Chancy.
+1|oui. plages. clancy|Oui. Beatrice Chancy.
+2|misha.|Measha // Brueggergosman.
+1|c'était un peu lui qui a été pour moi|Pour moi, c’est ce qui a un peu lancé sa carrière.
+3|mais il était très, très, important|Mais il est très, très important, vous // savez, pour la culture ici, en Nouvelle-Écosse, // en matière d’œuvres d’art.
+1|mon art a commencé|Mon art a commencé lorsque je suis venue ici, en Nouvelle-Écosse.
+3|cette première œuvre, en regardant|Cette première œuvre, Looking Back While Moving Forward, // aurait été une pièce que j’ai créée lors de ma // première année à NSCAD, et ce serait la première fois que j’exposais.
+3|j'ai exposé dans david woods|J’ai exposé dans l’exposition de David Woods [titre incertain], // et c’était une vraie occasion pour les artistes // noirs d’ici d’exposer des artistes qui ne se considéraient pas comme tels.
+2|tu sais, il est allé et a voyagé|Tu sais, il a parcouru la région et dépoussiéré, tu sais, // les œuvres.
+2|d'accord, c'était dans la biographie visuelle|D’accord, c’était— Visual Biography était une œuvre // qui a en quelque sorte conclu mon passage à NSCAD.
+4|c'était un|C’était // une peinture qui a en quelque sorte intégré les // deux côtés de ma famille dans une grande // série de six panneaux.
+2|après avoir obtenu mon diplôme|Après avoir obtenu mon diplôme, je suis devenue // professeure d’art, et je l’ai été pendant un certain temps.
+1|c'étaient les spéciaux d'art visuel|C’était un poste de spécialiste en arts visuels, axé sur l’expérience des Néo-Écossais d’origine africaine.
+2|et, vous savez, il a passé en revue|Et, vous savez, nous avons passé en revue tous les différents // symboles et ce qu’ils signifiaient, vous savez, et, vous savez, c’était génial.
+2|tu sais, j'ai fait ça souvent|Tu sais, j’ai fait ça souvent, tu sais, on ne savait pas qu’il y avait // eu de l’esclavage ici, au Canada, tu vois.
+2|mais, vous savez, je pense que c'était un travail|Mais, vous savez, je pense que c’était un travail très, // très important pour les élèves à qui j’enseignais.
+1|je me suis aussi intéressé à l'argile rouge|Je me suis aussi intéressée à l’argile rouge.
+3|nous avons fait beaucoup|Nous avons fait beaucoup, j’ai fait beaucoup de recherches // à propos de l’Afrique // et de l’art créé en Afrique.
+3|et encore une fois, vous savez, je pense|Et encore une fois, vous savez, je pense que c’était un // travail très, très important pour les élèves // à qui j’ai enseigné.
+2|j'ai aussi examiné les subtilités|J’ai aussi étudié les Adinkra comme moyen d’introduire // l’histoire et le folklore africains.
+2|c'était dans, je crois, dans|C’était, je crois, dans // une école [nom incertain].
+3|nous avons fait cette fresque|Nous avons fait cette murale, et les enfants // ont choisi leurs symboles adinkra et les ont peints // sur le mur, et je crois qu’elle est toujours là.
+1|la terre, surtout quand je descends à anna|la terre, surtout quand je descends à Anna [lieu incertain] et d’où vient
+2|je voulais, tu sais, enseigner|J’avais, tu sais, enseigné comme // spécialiste des arts visuels.
+3|et je pense que ce rôle m'a sorti|Et je pense que ce rôle m’a sortie de la salle de classe et // m’a amenée dans un milieu où je travaillais avec de jeunes // artistes, de jeunes artistes en devenir.
+1|la peste noire est la deuxième peinture|Black Death est la deuxième peinture.
+5|ça est issu d'une série|Elle est issue d’une série que j’avais commencée, // qui a un peu démarré avec une peinture que j’ai faite, qui // s’appelait Les Funérailles du mot en N. Et // puis il y a eu, tu sais, cette pièce suivante, // vers laquelle je suis passée.
+1|ma présentation s'appelle|Ma présentation s’intitule « The Black Default ».
+4|et moi|Et je // lutte avec la manière dont cette province a décidé // que toutes ces personnes issues de ces communautés // noires historiques sont simplement des Néo-Écossais d’origine africaine.
+1|ils nous ont déconnectés de notre terre|ils nous ont déconnectés de notre terre.
+1|de tout ce que vous savez|de tout, vous savez, mais je ressens vraiment
+1|et c'est pour ça que je me fais appeler noir|Et c’est pour ça que je me dis Noire.
+2|mon acronyme est ibc|Mon acronyme est IBC, pour « Indigenous Black Canadian » // (Canadienne noire autochtone), et non ANS.
