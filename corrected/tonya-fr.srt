@@ -1,0 +1,4595 @@
+﻿1
+00:00:07,941 --> 00:00:08,808
+Eh bien, bonjour.
+
+2
+00:00:08,808 --> 00:00:09,642
+Bonjour. Et.
+
+3
+00:00:09,642 --> 00:00:10,443
+Super.
+
+4
+00:00:10,443 --> 00:00:14,414
+En mi’kmaw, on utilise « kwe ». Cela
+
+5
+00:00:14,414 --> 00:00:17,484
+s’écrit K-W-E, mais le K se
+
+6
+00:00:17,484 --> 00:00:20,487
+prononce comme un G. [Passage incertain.]
+
+7
+00:00:20,754 --> 00:00:24,691
+Avant de commencer, je tiens simplement à
+reconnaître que nous sommes rassemblés
+
+8
+00:00:24,691 --> 00:00:27,694
+sur le territoire ancestral et non cédé du
+peuple mi’kmaq.
+
+9
+00:00:28,061 --> 00:00:32,032
+Cette terre porte des milliers d’années
+d’histoire, de connaissances, de
+
+10
+00:00:32,032 --> 00:00:35,869
+gouvernance et de relations autochtones qui
+existaient bien avant la création de
+
+11
+00:00:35,869 --> 00:00:37,771
+la Nouvelle-Écosse ou du Canada.
+
+12
+00:00:37,771 --> 00:00:40,440
+Je tiens aussi à saluer les générations de
+personnes noires dont
+
+13
+00:00:40,440 --> 00:00:41,741
+le travail,
+
+14
+00:00:41,741 --> 00:00:44,411
+la résistance, les familles et les communautés
+ont contribué à
+
+15
+00:00:44,411 --> 00:00:45,745
+façonner cette
+
+16
+00:00:45,745 --> 00:00:49,516
+province, même lorsque leurs contributions ont
+été délibérément exclues de notre histoire.
+
+17
+00:00:50,917 --> 00:00:54,888
+Aujourd’hui, je veux remettre en question
+quelque chose que beaucoup d’entre
+
+18
+00:00:54,888 --> 00:00:58,892
+nous ont appris à accepter comme vérité
+historique: l’histoire noire et
+
+19
+00:00:58,892 --> 00:01:02,896
+l’histoire autochtone en Nouvelle-Écosse sont
+deux histoires distinctes,
+
+20
+00:01:02,896 --> 00:01:07,367
+deux peuples distincts, deux luttes distinctes
+et deux identités distinctes.
+
+21
+00:01:07,767 --> 00:01:10,036
+Mais que se passe-t-il lorsque ces histoires
+se rencontrent au sein d’une
+
+22
+00:01:10,036 --> 00:01:11,171
+même famille?
+
+23
+00:01:12,005 --> 00:01:15,975
+Que se passe-t-il lorsqu’une personne dont les
+ancêtres sont
+
+24
+00:01:15,975 --> 00:01:19,546
+arrivés avec les migrations des loyalistes
+noirs possède aussi une ascendance
+
+25
+00:01:19,546 --> 00:01:21,314
+autochtone?
+
+26
+00:01:21,781 --> 00:01:25,752
+Que se passe-t-il lorsque les noms de famille,
+
+27
+00:01:25,752 --> 00:01:29,389
+les communautés, les terres et les histoires
+transmises
+
+28
+00:01:29,389 --> 00:01:32,392
+de génération en génération se recoupent?
+
+29
+00:01:32,392 --> 00:01:35,929
+Et qui a décidé, au départ, que nos histoires
+devaient
+
+30
+00:01:35,929 --> 00:01:37,697
+être séparées?
+
+31
+00:01:37,897 --> 00:01:39,833
+Amen.
+
+32
+00:01:39,833 --> 00:01:43,803
+Depuis des générations, nos histoires ont été
+organisées en différents chapitres,
+
+33
+00:01:43,803 --> 00:01:47,307
+différentes expositions muséales, différentes
+célébrations patrimoniales et
+
+34
+00:01:47,307 --> 00:01:49,075
+différentes catégories d’identité.
+
+35
+00:01:49,676 --> 00:01:53,079
+Mais nos ancêtres n’ont pas vécu leur vie
+selon les catégories
+
+36
+00:01:53,079 --> 00:01:56,082
+que les historiens allaient plus tard créer.
+
+37
+00:01:56,116 --> 00:01:57,450
+Ils vivaient en communautés.
+
+38
+00:01:57,450 --> 00:02:00,353
+Ils ont noué des relations. Nous avons élevé
+des enfants.
+
+39
+00:02:00,353 --> 00:02:02,989
+Nous travaillions, échangeions, nous
+protégeions mutuellement et parfois
+
+40
+00:02:02,989 --> 00:02:04,324
+fondions des familles
+
+41
+00:02:04,324 --> 00:02:07,594
+au-delà des frontières raciales et culturelles
+qui nous étaient imposées.
+
+42
+00:02:08,094 --> 00:02:10,497
+Nos histoires sont distinctes, distinctes.
+
+43
+00:02:10,497 --> 00:02:12,832
+Pardon, mais elles ne sont pas toujours
+séparées.
+
+44
+00:02:12,832 --> 00:02:15,702
+Et pour ceux d’entre nous dont les familles
+portent à la fois des
+
+45
+00:02:15,702 --> 00:02:18,605
+ascendances noires et autochtones, cette
+distinction compte.
+
+46
+00:02:18,605 --> 00:02:21,274
+Et je me tiens ici aujourd’hui non pas
+simplement pour discuter des
+
+47
+00:02:21,274 --> 00:02:22,575
+intersections
+
+48
+00:02:22,575 --> 00:02:26,346
+des histoires noires et autochtones, mais en
+tant que personne ayant vécu ces deux
+
+49
+00:02:26,346 --> 00:02:28,248
+intersections.
+
+50
+00:02:33,253 --> 00:02:36,556
+Je m’appelle Tonya Paris, aussi connue comme
+[nom incertain] the Artist.
+
+51
+00:02:36,856 --> 00:02:38,558
+Je suis une Néo-Écossaise noire.
+
+52
+00:02:38,558 --> 00:02:41,561
+Je suis aussi crie et
+
+53
+00:02:41,861 --> 00:02:45,231
+mi’kmaw. Je suis artiste interdisciplinaire,
+conteuse, cinéaste et militante
+
+54
+00:02:45,231 --> 00:02:46,933
+communautaire.
+
+55
+00:02:46,933 --> 00:02:50,003
+Mes racines sont à Foundry Hill, en
+Nouvelle-Écosse.
+
+56
+00:02:50,236 --> 00:02:53,806
+La famille de mon père vient de North Preston,
+l’une des communautés noires
+
+57
+00:02:53,806 --> 00:02:55,608
+historiques de la province.
+
+58
+00:02:55,608 --> 00:02:59,712
+Mon ascendance autochtone me relie à la fois
+aux Mi’kmaq et aux Cris.
+
+59
+00:03:00,180 --> 00:03:03,283
+Ma mère vient de Wabasca, en Alberta. Nous
+sommes donc
+
+60
+00:03:03,283 --> 00:03:04,851
+des Cris
+
+61
+00:03:05,118 --> 00:03:08,988
+de Bigstone. Elle est aussi mi’kmaw, de Pictou
+Landing. Nous
+
+62
+00:03:08,988 --> 00:03:10,957
+sommes donc également mi’kmaw.
+
+63
+00:03:11,024 --> 00:03:14,127
+L’histoire de ma famille n’est pas un ensemble
+d’identités séparées en
+
+64
+00:03:14,127 --> 00:03:15,695
+compétition pour la reconnaissance.
+
+65
+00:03:15,695 --> 00:03:19,432
+C’est une histoire familiale façonnée par
+différents parcours ancestraux.
+
+66
+00:03:19,566 --> 00:03:22,168
+Et c’est là que je veux que notre conversation
+commence.
+
+67
+00:03:23,503 --> 00:03:25,572
+Les 52 communautés noires historiques.
+
+68
+00:03:25,572 --> 00:03:29,976
+Et, comme l’a dit Wendi, il y en avait
+davantage. C’est une histoire inscrite dans le
+territoire.
+
+69
+00:03:30,176 --> 00:03:32,779
+Et lorsque nous parlons de l’histoire noire en
+Nouvelle-Écosse, nous commençons
+
+70
+00:03:32,779 --> 00:03:34,080
+souvent
+
+71
+00:03:34,080 --> 00:03:37,083
+par Africville, North Preston, ou peut-être
+les Black Loyalists.
+
+72
+00:03:37,417 --> 00:03:40,386
+Ces histoires sont essentielles, mais elles ne
+sont qu’une partie d’un récit
+
+73
+00:03:40,386 --> 00:03:41,888
+bien plus vaste.
+
+74
+00:03:42,288 --> 00:03:44,924
+La Nouvelle-Écosse reconnaît 52 communautés
+noires représentant des
+
+75
+00:03:44,924 --> 00:03:46,259
+générations
+
+76
+00:03:46,259 --> 00:03:49,629
+d’établissement, de survie, de développement
+communautaire et
+
+77
+00:03:49,629 --> 00:03:51,331
+de continuité culturelle.
+
+78
+00:03:52,131 --> 00:03:56,102
+Réfléchissez un instant à ce chiffre. 52, pas
+simplement
+
+79
+00:03:56,102 --> 00:04:00,106
+52 lieux sur une carte, mais 52 familles comme
+des communautés
+
+80
+00:04:00,106 --> 00:04:04,110
+avec des familles, des églises, des
+cimetières, des écoles,
+
+81
+00:04:04,110 --> 00:04:08,114
+des traditions culturelles, des leaders
+communautaires
+
+82
+00:04:08,114 --> 00:04:12,452
+et des histoires qui méritaient d’être
+rappelées.
+
+83
+00:04:12,852 --> 00:04:16,823
+De North Preston, East Preston, Cherry Brook,
+Hammonds Plains et
+
+84
+00:04:16,823 --> 00:04:20,827
+Beechville à Lucasville, Truro, Shelburne,
+Bridgetown, au comté de
+
+85
+00:04:20,827 --> 00:04:24,364
+Guysborough et aux communautés du Cap-Breton,
+l’histoire noire
+
+86
+00:04:24,364 --> 00:04:27,367
+de la Nouvelle-Écosse s’étend à toute la
+province.
+
+87
+00:04:27,567 --> 00:04:31,070
+Ces communautés ne sont pas apparues
+isolément.
+
+88
+00:04:31,371 --> 00:04:34,040
+Leurs histoires reflètent différentes façons
+de peupler des établissements
+
+89
+00:04:34,040 --> 00:04:35,341
+d’origine noire,
+
+90
+00:04:35,341 --> 00:04:37,810
+y compris des personnes réduites en esclavage
+dans la Nouvelle-Écosse
+
+91
+00:04:37,810 --> 00:04:39,045
+coloniale.
+
+92
+00:04:39,379 --> 00:04:42,649
+Loyalistes noirs arrivant après la Révolution
+américaine.
+
+93
+00:04:42,815 --> 00:04:46,019
+Des marrons jamaïcains amenés en
+Nouvelle-Écosse en 1796.
+
+94
+00:04:46,319 --> 00:04:50,290
+Les réfugiés noirs suivirent après la guerre
+de 1812 et les générations
+
+95
+00:04:50,290 --> 00:04:53,926
+suivantes qui y fondèrent des familles et des
+institutions.
+
+96
+00:04:54,193 --> 00:04:56,996
+Toutes les communautés ne partagent pas la
+même histoire de fondation.
+
+97
+00:04:56,996 --> 00:04:59,966
+Et toutes les familles ne sont pas arrivées
+par la même migration.
+
+98
+00:04:59,966 --> 00:05:02,335
+Et nous étions en train d’avoir cette
+conversation tout à l’heure.
+
+99
+00:05:02,335 --> 00:05:06,306
+Je ne suis pas apparentée à Wendi, mais nous
+avons
+
+100
+00:05:06,306 --> 00:05:10,310
+des proches en commun. Je ne suis pas
+apparentée à
+
+101
+00:05:10,310 --> 00:05:14,180
+Kim, mais nous avons aussi des proches en
+commun.
+
+102
+00:05:14,314 --> 00:05:16,983
+Si vous nous dites à l’un d’entre nous ici
+votre nom de famille, si vous venez
+
+103
+00:05:16,983 --> 00:05:18,284
+de la Nouvelle-Écosse
+
+104
+00:05:18,284 --> 00:05:20,987
+et que vous nous dites votre nom de famille,
+nous pouvons vous dire qui vous
+
+105
+00:05:20,987 --> 00:05:23,656
+êtes, d’où vous venez, qui sont vos proches.
+
+106
+00:05:23,656 --> 00:05:26,893
+On ne te connaît peut-être pas, mais on
+connaît ta mère, ta sœur, ta cousine, ta
+
+107
+00:05:26,893 --> 00:05:28,528
+tante. Quelqu’un plus loin sur la route.
+
+108
+00:05:28,528 --> 00:05:29,929
+Quelqu’un au coin de la rue.
+
+109
+00:05:29,929 --> 00:05:33,433
+Nos communautés sont vraiment, vraiment
+connectées de cette manière.
+
+110
+00:05:33,833 --> 00:05:37,804
+Je connais ces deux dames depuis très
+longtemps.
+
+111
+00:05:37,804 --> 00:05:41,941
+Et aussi la sœur de Kim derrière elle, Cindy.
+
+112
+00:05:42,008 --> 00:05:44,644
+Et comme nous le disions, nous avons des
+conversations différentes et notre
+
+113
+00:05:44,644 --> 00:05:45,978
+langage
+
+114
+00:05:45,978 --> 00:05:49,415
+ainsi que notre façon de parler et de nous
+exprimer changeront en fonction
+
+115
+00:05:49,415 --> 00:05:52,418
+de la communauté dans laquelle vous vous
+trouvez, n’est-ce pas?
+
+116
+00:05:52,452 --> 00:05:54,954
+Si vous voulez, je viens du nord d’Halifax.
+
+117
+00:05:54,954 --> 00:05:57,357
+J’ai un argot différent de celui de Wendi, et
+j’aurai un argot différent de
+
+118
+00:05:57,357 --> 00:05:58,558
+celui de Kim.
+
+119
+00:05:58,658 --> 00:06:02,295
+Mais si nous sommes dans la communauté de
+North Preston, nous nous comprenons tous
+
+120
+00:06:02,295 --> 00:06:04,130
+et cela devient.
+
+121
+00:06:04,364 --> 00:06:06,499
+C’est ce qu’on disait. Ça arrive tout
+simplement.
+
+122
+00:06:06,499 --> 00:06:09,535
+Donc c’est juste quelque chose que nous savons
+déjà.
+
+123
+00:06:09,535 --> 00:06:12,872
+Donc s’ils disent quelque chose, nous
+répondrons de la même façon qu’ils
+
+124
+00:06:12,872 --> 00:06:14,540
+demandent, d’accord.
+
+125
+00:06:14,574 --> 00:06:17,777
+Donc, selon la communauté, ça dépendra de ta
+façon de répondre à cause de la façon
+
+126
+00:06:17,777 --> 00:06:19,412
+dont ils te parlent.
+
+127
+00:06:19,879 --> 00:06:23,549
+Mais ensemble, nos communautés révèlent
+quelque chose d’important.
+
+128
+00:06:23,583 --> 00:06:26,119
+L’histoire noire de la Nouvelle-Écosse n’est
+pas une simple note de bas de page
+
+129
+00:06:26,119 --> 00:06:27,420
+dans l’histoire de cette province.
+
+130
+00:06:27,487 --> 00:06:29,722
+Cela fait partie de sa véritable fondation.
+
+131
+00:06:29,722 --> 00:06:31,958
+Et pourtant, même lorsque nous reconnaissons
+ces communautés, il existe
+
+132
+00:06:31,958 --> 00:06:33,092
+une autre
+
+133
+00:06:33,092 --> 00:06:36,095
+couche d’histoire qui mérite une attention
+encore plus approfondie.
+
+134
+00:06:36,329 --> 00:06:39,499
+Les relations entre les familles noires et les
+peuples autochtones.
+
+135
+00:06:39,499 --> 00:06:42,301
+Et si je dis « autochtone », c’est parce que
+les Mi’kmaq
+
+136
+00:06:42,301 --> 00:06:45,138
+ne sont pas le seul peuple autochtone en
+Nouvelle-Écosse.
+
+137
+00:06:45,171 --> 00:06:47,840
+Ils n’ont jamais été les seuls autochtones en
+Nouvelle-Écosse.
+
+138
+00:06:47,840 --> 00:06:52,345
+Il existe également deux autres tribus
+complètes en Nouvelle-Écosse.
+
+139
+00:06:52,378 --> 00:06:56,349
+On n’entend parler que des Mi’kmaq, mais les
+
+140
+00:06:56,349 --> 00:07:01,220
+Malécites sont aussi très présents ici, ainsi
+que [nom incertain].
+
+141
+00:07:01,220 --> 00:07:05,191
+Et [nom incertain], on les voit surtout
+maintenant au Nouveau-Brunswick.
+
+142
+00:07:05,191 --> 00:07:07,193
+Ils ont été repoussés.
+
+143
+00:07:07,493 --> 00:07:09,095
+Mais il y a beaucoup plus d’histoire.
+
+144
+00:07:09,095 --> 00:07:13,065
+Beaucoup de nos recherches ont montré que
+beaucoup de personnes
+
+145
+00:07:13,065 --> 00:07:17,804
+qui le sont aujourd’hui ne l’étaient pas avant
+cela, n’est-ce pas.
+
+146
+00:07:17,804 --> 00:07:20,473
+Si une femme venait de la réserve de [nom
+incertain], de
+
+147
+00:07:20,473 --> 00:07:21,774
+la nation
+
+148
+00:07:21,774 --> 00:07:25,611
+mohawk, et qu’elle venait ici épouser un homme
+mi’kmaw, elle était
+
+149
+00:07:25,611 --> 00:07:27,513
+alors considérée comme mi’kmaw. Elle perdait
+
+150
+00:07:27,513 --> 00:07:31,083
+donc son appartenance à sa tribu pour faire
+partie de cette
+
+151
+00:07:31,117 --> 00:07:32,452
+autre tribu. Mais techniquement, elle n’avait
+
+152
+00:07:32,452 --> 00:07:34,954
+pas l’ascendance du peuple mi’kmaq.
+
+153
+00:07:34,954 --> 00:07:36,656
+Voilà donc l’autre point aussi.
+
+154
+00:07:36,656 --> 00:07:40,359
+Et l’autre, l’un des plus grands aspects
+d’être noir et
+
+155
+00:07:40,359 --> 00:07:43,362
+autochtone, c’est le niveau d’acceptation.
+
+156
+00:07:43,596 --> 00:07:44,197
+D’accord.
+
+157
+00:07:44,197 --> 00:07:47,767
+Je n’ai jamais été trop autochtone pour être
+noire, mais je suis toujours trop noire
+
+158
+00:07:47,767 --> 00:07:49,569
+pour être autochtone.
+
+159
+00:07:51,604 --> 00:07:52,205
+D’accord.
+
+160
+00:07:52,205 --> 00:07:53,005
+C’est intéressant.
+
+161
+00:07:53,005 --> 00:07:56,542
+Tu le sais. Oui. Donc, et c’est une évidence.
+
+162
+00:07:56,542 --> 00:07:59,145
+Nous, dans la communauté noire, comprenons
+tous nos mélanges et acceptons
+
+163
+00:07:59,145 --> 00:08:01,781
+dès que nous savons que vous êtes noir, vous
+êtes à nous.
+
+164
+00:08:01,781 --> 00:08:03,449
+Il n’y a même pas de question.
+
+165
+00:08:03,449 --> 00:08:06,152
+Mais ce n’est pas pareil dans la communauté
+autochtone.
+
+166
+00:08:06,152 --> 00:08:08,354
+Ils diront que c’est pareil, n’est-ce pas?
+
+167
+00:08:08,354 --> 00:08:10,089
+Ils vont argumenter que oui.
+
+168
+00:08:10,089 --> 00:08:11,691
+Mais ce n’est pas le cas.
+
+169
+00:08:11,691 --> 00:08:13,693
+Ce n’est certainement pas le cas.
+
+170
+00:08:13,693 --> 00:08:17,597
+Le frère de ma grand-mère a été chef à [nom du
+
+171
+00:08:17,597 --> 00:08:20,600
+lac incertain], en Alberta, pendant 48 ans.
+
+172
+00:08:20,766 --> 00:08:23,069
+Et quand il est venu ici en visite et que je
+l’ai emmené au Centre d’amitié, il a
+
+173
+00:08:23,069 --> 00:08:24,237
+regardé
+
+174
+00:08:24,237 --> 00:08:27,240
+Il m’a dit : « Pas étonnant que tu te croies
+seulement noire. »
+
+175
+00:08:27,240 --> 00:08:28,241
+Et j’ai demandé, pourquoi?
+
+176
+00:08:28,241 --> 00:08:31,244
+Il a dit que tous ces autochtones sont blancs.
+
+177
+00:08:31,277 --> 00:08:33,212
+Et je ne pouvais pas comprendre ça au début.
+
+178
+00:08:33,212 --> 00:08:34,413
+Puis j’ai commencé à
+
+179
+00:08:34,413 --> 00:08:38,384
+regarder. Et une chose que nous savons ici,
+c’est
+
+180
+00:08:38,384 --> 00:08:41,687
+que la Nouvelle-Écosse a été colonisée la
+première, point final. Avant
+
+181
+00:08:41,687 --> 00:08:43,356
+l’Amérique.
+
+182
+00:08:43,489 --> 00:08:47,293
+Ils ont utilisé le chef Membertou, qui était
+un homme métis,
+
+183
+00:08:47,293 --> 00:08:50,296
+pas un homme mi’kmaw : un homme métis. Il
+
+184
+00:08:50,997 --> 00:08:52,899
+était métis.
+
+185
+00:08:52,899 --> 00:08:56,269
+Et ils se sont servis de lui pour amener les
+autres chefs à signer tous les
+
+186
+00:08:56,269 --> 00:08:57,970
+traités que vous voyez.
+
+187
+00:08:58,037 --> 00:09:00,273
+Celui qui a eu la conversation avec Champlain.
+Oui.
+
+188
+00:09:00,273 --> 00:09:03,409
+Oh, il était, il était Métis. Et voici une
+autre chose que la plupart des gens
+
+189
+00:09:03,409 --> 00:09:05,011
+ignorent.
+
+190
+00:09:05,011 --> 00:09:06,646
+Matthew de Costa aussi.
+
+191
+00:09:06,646 --> 00:09:10,249
+Mais parce que Matthew de Costa était un homme
+noir, il n’était qu’un homme noir.
+
+192
+00:09:10,283 --> 00:09:14,086
+Mais comment peut-il parler 19 dialectes
+autochtones en étant uniquement
+
+193
+00:09:14,086 --> 00:09:17,089
+un homme noir, s’il n’avait pas été ici avant
+1604?
+
+194
+00:09:17,323 --> 00:09:18,991
+Exactement.
+
+195
+00:09:18,991 --> 00:09:22,328
+Et nous avons donc poursuivi mes recherches.
+
+196
+00:09:22,328 --> 00:09:25,331
+Et ce que je fais, c’est commencer à les
+croiser.
+
+197
+00:09:25,565 --> 00:09:28,434
+Matthew DeCosta a été enterré à [lieu
+incertain]. Pourquoi? Pourquoi
+
+198
+00:09:29,602 --> 00:09:33,172
+serait-il enterré à [lieu incertain] s’il
+n’était pas d’ici, ou
+
+199
+00:09:33,940 --> 00:09:36,943
+s’il n’avait aucun lien ni aucune attache ici?
+
+200
+00:09:37,510 --> 00:09:38,210
+D’accord.
+
+201
+00:09:38,210 --> 00:09:41,213
+Donc quand je, quand j’en parle.
+
+202
+00:09:41,280 --> 00:09:42,214
+Oui.
+
+203
+00:09:42,214 --> 00:09:45,151
+Je crois que nous avions bien le chemin de fer
+clandestin.
+
+204
+00:09:45,151 --> 00:09:49,655
+Je crois en effet aux Loyalistes noirs, aux
+marrons jamaïcains et tout ça.
+
+205
+00:09:49,655 --> 00:09:52,758
+Mais je crois aussi qu’il y avait déjà
+beaucoup d’entre nous ici.
+
+206
+00:09:53,092 --> 00:09:57,063
+Et le fait est que, quand on regarde nos
+communautés et les communautés
+
+207
+00:09:57,063 --> 00:10:01,067
+autochtones, il y a 52 communautés noires,
+historiquement noires,
+
+208
+00:10:01,067 --> 00:10:04,370
+seulement 16 réserves, aucune d’entre elles
+n’étant
+
+209
+00:10:04,370 --> 00:10:07,373
+plus ancienne que le canton de North Preston.
+
+210
+00:10:07,873 --> 00:10:10,142
+Juste pour le dire là-dessus, je ne sais pas
+trop comment.
+
+211
+00:10:10,142 --> 00:10:14,113
+Le canton de Preston est plus ancien que les
+16 réserves que nous avons
+
+212
+00:10:14,113 --> 00:10:17,717
+en Nouvelle-Écosse si ce sont les Premières
+Nations, non?
+
+213
+00:10:17,717 --> 00:10:20,519
+Donc ce que nous ne savons pas, ce que j’ai
+appris ici, c’est ma deuxième
+
+214
+00:10:20,519 --> 00:10:21,921
+tentative.
+
+215
+00:10:21,921 --> 00:10:24,557
+J’ai rencontré Eddy parce que je suis arrivée
+comme artiste en résidence
+
+216
+00:10:24,557 --> 00:10:25,891
+à
+
+217
+00:10:25,891 --> 00:10:29,061
+NSCAD, à l’Institute for the Study of Canadian
+Slavery.
+
+218
+00:10:29,061 --> 00:10:31,764
+J’ai donc travaillé avec la docteure Charmaine
+Nelson lorsque nous avons lancé
+
+219
+00:10:31,764 --> 00:10:33,132
+ce programme.
+
+220
+00:10:33,132 --> 00:10:37,103
+Mais j’ai aussi travaillé avec un programme
+plus vaste que celui appelé
+
+221
+00:10:37,103 --> 00:10:40,806
+Proclaiming Our Roots, qui documente les
+histoires des peuples autochtones noirs
+
+222
+00:10:40,806 --> 00:10:42,642
+ici au Canada.
+
+223
+00:10:43,209 --> 00:10:47,179
+Ce que nous avons découvert, c’est que la
+
+224
+00:10:47,179 --> 00:10:51,183
+Loi sur les Indiens et le Negro Act sont
+
+225
+00:10:51,183 --> 00:10:56,322
+les deux seules lois visant des peuples en
+Amérique du Nord.
+
+226
+00:10:56,422 --> 00:10:59,458
+Alors pourquoi seulement noirs
+
+227
+00:10:59,458 --> 00:11:02,461
+et autochtones, non? Pourquoi?
+
+228
+00:11:02,695 --> 00:11:04,764
+Pourquoi adopter une loi pour des gens que
+vous avez fait venir de l’extérieur
+
+229
+00:11:04,764 --> 00:11:05,831
+de votre pays?
+
+230
+00:11:05,898 --> 00:11:08,167
+Ça n’a pas de sens, non?
+
+231
+00:11:08,167 --> 00:11:12,138
+Donc en partie, c’est parce que c’est basé sur
+la terre, comme Wendi le
+
+232
+00:11:12,138 --> 00:11:16,242
+mentionne, que pousser le récit revient à nous
+tenir loin de notre terre.
+
+233
+00:11:16,342 --> 00:11:17,376
+La plupart des gens de
+
+234
+00:11:17,376 --> 00:11:19,111
+nos communautés ici, en Nouvelle-Écosse, ont
+reçu beaucoup de terres.
+
+235
+00:11:19,111 --> 00:11:23,082
+Beaucoup de terres n’étaient données qu’aux
+Autochtones : qu’on
+
+236
+00:11:23,082 --> 00:11:28,688
+soit loyaliste noir ou autre, il y avait un
+lien avec l’autochtonie. C’est pourquoi
+
+237
+00:11:28,888 --> 00:11:31,791
+aucun titre de propriété n’a été remis.
+
+238
+00:11:31,791 --> 00:11:33,726
+Si vous regardez les réserves, il n’y a pas
+d’actes de propriété donnés, n’est-ce
+
+239
+00:11:33,726 --> 00:11:34,727
+pas?
+
+240
+00:11:34,727 --> 00:11:36,896
+Le gouvernement possède la terre. Les gens
+vivent sur la terre.
+
+241
+00:11:36,896 --> 00:11:39,498
+Tu es propriétaire de tout ce qui se trouve
+sur la terre sauf la terre.
+
+242
+00:11:39,498 --> 00:11:41,767
+C’est ce qu’ils ont essayé de faire avec les
+communautés noires.
+
+243
+00:11:41,767 --> 00:11:45,204
+Mais les communautés noires savaient qu’elles
+voulaient posséder leurs terres.
+
+244
+00:11:45,237 --> 00:11:47,973
+Alors ils se sont battus.
+
+245
+00:11:47,973 --> 00:11:48,541
+N’est-ce pas?
+
+246
+00:11:48,541 --> 00:11:51,210
+Mais c’est tout le système. C’est systémique.
+
+247
+00:11:51,210 --> 00:11:54,113
+Et c’était organisé de cette façon pour que
+nous ne puissions rien réclamer.
+
+248
+00:11:54,113 --> 00:11:58,084
+Et puis, en nous plaçant ailleurs que la
+Nouvelle-Écosse, nous n’avons pas
+
+249
+00:11:58,084 --> 00:12:02,088
+accès à ce que nous considérons comme notre
+foyer, n’est-ce pas, notre
+
+250
+00:12:02,088 --> 00:12:04,957
+terre, parce que nous ne sommes plus
+considérés comme autochtones de cette
+
+251
+00:12:04,957 --> 00:12:06,392
+terre.
+
+252
+00:12:06,392 --> 00:12:08,961
+Et encore une fois, nous sommes tous amis.
+
+253
+00:12:08,961 --> 00:12:11,530
+Nous avons tous grandi un peu ensemble.
+
+254
+00:12:11,530 --> 00:12:15,501
+Kim est arrivée un peu plus tard, mais
+j’utilise un
+
+255
+00:12:15,501 --> 00:12:18,938
+terme identitaire différent de ces deux dames,
+n’est-ce pas?
+
+256
+00:12:18,971 --> 00:12:23,676
+Et aucun d’entre nous n’a tort, mais en
+réalité, nous avons tous raison.
+
+257
+00:12:23,743 --> 00:12:25,111
+Tout dépend de qui c’est.
+
+258
+00:12:25,111 --> 00:12:29,081
+Je me définis comme une Indienne noire, parce
+que ma
+
+259
+00:12:29,081 --> 00:12:33,452
+mère est autochtone et mon père est noir. Ma
+mère vient
+
+260
+00:12:33,619 --> 00:12:36,255
+de la réserve. J’ai le statut d’Indienne : je
+peux donc faire
+
+261
+00:12:36,255 --> 00:12:37,590
+des
+
+262
+00:12:37,590 --> 00:12:40,259
+choses pour les communautés noires que
+d’autres ne peuvent pas forcément faire,
+
+263
+00:12:40,259 --> 00:12:41,594
+qu’il
+
+264
+00:12:41,594 --> 00:12:44,463
+s’agisse de posséder des terres ou d’obtenir
+des terres de la Couronne
+
+265
+00:12:44,463 --> 00:12:47,366
+pour certains projets au titre de
+l’autochtonie.
+
+266
+00:12:47,666 --> 00:12:52,404
+J’ai obtenu ma certification de dresseuse de
+chevaux en mai. Je
+
+267
+00:12:52,471 --> 00:12:56,075
+souhaite maintenant créer une ferme équestre
+pour faire sortir nos enfants
+
+268
+00:12:56,075 --> 00:12:59,078
+noirs et autochtones de leurs communautés et
+les accueillir là-bas.
+
+269
+00:12:59,111 --> 00:13:02,114
+Pour ajouter à quelques autres choses que nous
+faisons.
+
+270
+00:13:02,114 --> 00:13:05,684
+Mais je vais revenir à ça parce que je vais
+déraper.
+
+271
+00:13:07,353 --> 00:13:11,323
+Mais il y a aussi des endroits où, encore une
+fois, nous croisons tout cela
+
+272
+00:13:11,323 --> 00:13:14,527
+dans chaque communauté noire, au sein de
+chaque communauté noire en
+
+273
+00:13:14,527 --> 00:13:16,128
+Nouvelle-Écosse.
+
+274
+00:13:16,128 --> 00:13:19,131
+Il y a une réserve dans les 30 minutes.
+
+275
+00:13:20,599 --> 00:13:24,570
+Chaque communauté noire, si on regarde ça, est
+placée le long des grands
+
+276
+00:13:24,570 --> 00:13:28,574
+cours d’eau, des espaces ouverts et tout ce
+que l’on pourrait amener pour
+
+277
+00:13:28,574 --> 00:13:33,379
+les gens, la nourriture, les fournitures,
+c’est là que nous sommes positionnés.
+
+278
+00:13:33,479 --> 00:13:37,449
+Si vous regardez la carte des réserves
+autochtones
+
+279
+00:13:37,449 --> 00:13:41,620
+à l’intérieur des terres, il y a une raison à
+cela.
+
+280
+00:13:41,620 --> 00:13:44,557
+La plupart des réserves, la plupart des
+
+281
+00:13:44,557 --> 00:13:47,293
+Mi’kmaq ont
+
+282
+00:13:47,293 --> 00:13:48,661
+combattu aux côtés des Français.
+
+283
+00:13:48,661 --> 00:13:50,129
+Quand les Britanniques sont arrivés, ils
+
+284
+00:13:50,129 --> 00:13:52,698
+ont combattu aux côtés des Noirs et des
+Malécites.
+
+285
+00:13:52,698 --> 00:13:53,032
+Vous
+
+286
+00:13:53,032 --> 00:13:55,234
+verrez donc les Noirs le long du littoral,
+parce que les Britanniques ont gagné,
+
+287
+00:13:55,234 --> 00:13:56,335
+bien
+
+288
+00:13:56,335 --> 00:13:58,170
+sûr. Vous nous verrez le long des côtes.
+
+289
+00:13:58,170 --> 00:14:00,840
+Et les autres ont été repoussés vers
+l’intérieur des terres.
+
+290
+00:14:00,840 --> 00:14:03,843
+C’est juste une tactique de guerre en soi.
+
+291
+00:14:04,210 --> 00:14:07,913
+Mais pour comprendre ces intersections, nous
+devons commencer par reconnaître
+
+292
+00:14:07,913 --> 00:14:09,782
+quelque chose de fondamental.
+
+293
+00:14:09,782 --> 00:14:12,451
+Avant que la Nouvelle-Écosse n’ait les 52
+communautés noires, avant l’arrivée des
+
+294
+00:14:12,451 --> 00:14:13,752
+colons
+
+295
+00:14:13,752 --> 00:14:16,655
+européens, et avant que les gouvernements
+coloniaux ne commencent à tracer des
+
+296
+00:14:16,655 --> 00:14:19,558
+limites et à attribuer des classifications
+raciales.
+
+297
+00:14:19,692 --> 00:14:21,994
+Tout ce territoire était le Mi’kma’ki.
+
+298
+00:14:21,994 --> 00:14:24,630
+Oui. Le peuple mi’kmaq avait établi des
+communautés, un gouvernement, une gouvernance,
+
+299
+00:14:24,630 --> 00:14:25,965
+des traditions
+
+300
+00:14:25,965 --> 00:14:28,634
+spirituelles, des systèmes de parenté, des
+réseaux commerciaux et des responsabilités
+envers
+
+301
+00:14:28,634 --> 00:14:29,969
+la
+
+302
+00:14:29,969 --> 00:14:32,705
+terre et les eaux depuis des milliers
+d’années. Mais il en
+
+303
+00:14:32,705 --> 00:14:35,474
+va de même pour les communautés noires.
+
+304
+00:14:35,641 --> 00:14:37,843
+Cette histoire ne peut pas être considérée
+simplement comme un autre
+
+305
+00:14:37,843 --> 00:14:40,045
+chapitre de l’histoire de la colonisation.
+
+306
+00:14:40,045 --> 00:14:42,815
+C’est le fondement de l’histoire de cette
+terre.
+
+307
+00:14:43,849 --> 00:14:46,285
+Lorsque des personnes d’ascendance africaine
+sont arrivées en
+
+308
+00:14:46,285 --> 00:14:47,519
+Nouvelle-Écosse par
+
+309
+00:14:47,519 --> 00:14:49,521
+l’esclavage, le service militaire, la
+migration et le
+
+310
+00:14:49,521 --> 00:14:50,522
+déplacement,
+
+311
+00:14:50,656 --> 00:14:54,093
+Ils sont entrés dans un territoire qui
+comptait déjà des peuples autochtones qui
+
+312
+00:14:54,093 --> 00:14:57,096
+nous ressemblaient, avec des lois, des
+relations et des histoires.
+
+313
+00:14:57,196 --> 00:14:59,932
+Et certaines de ces rencontres ont mené à la
+coopération, à l’échange et à la
+
+314
+00:14:59,932 --> 00:15:01,300
+fraternité.
+
+315
+00:15:01,634 --> 00:15:02,501
+Autre.
+
+316
+00:15:02,501 --> 00:15:05,271
+D’autres se sont déroulées au sein de systèmes
+coloniaux inégaux qui exercent
+
+317
+00:15:05,271 --> 00:15:08,040
+des pressions différentes sur les deux
+peuples.
+
+318
+00:15:08,040 --> 00:15:11,644
+Et nous devons veiller à ne pas idéaliser
+chaque rencontre ni supposer
+
+319
+00:15:11,644 --> 00:15:14,647
+que chaque communauté partageait la même
+relation.
+
+320
+00:15:14,847 --> 00:15:18,884
+Mais nous devons aussi veiller à ne pas
+effacer les relations qui existaient.
+
+321
+00:15:19,418 --> 00:15:23,389
+Le système colonial cherchait à contrôler la
+terre, le travail, les déplacements,
+
+322
+00:15:23,389 --> 00:15:27,393
+l’identité et l’appartenance. Les communautés
+autochtones ont subi des violations des
+
+323
+00:15:27,393 --> 00:15:30,729
+traités, la dépossession de leurs terres, des
+restrictions dans les réserves et des
+
+324
+00:15:30,729 --> 00:15:32,398
+politiques d’assimilation.
+
+325
+00:15:32,631 --> 00:15:35,267
+Les communautés noires ont connu l’esclavage,
+la ségrégation, la
+
+326
+00:15:35,267 --> 00:15:36,602
+discrimination dans
+
+327
+00:15:36,602 --> 00:15:39,271
+les pratiques foncières, des inégalités en
+éducation et l’exclusion
+
+328
+00:15:39,271 --> 00:15:40,606
+systémique.
+
+329
+00:15:40,606 --> 00:15:44,610
+Dans la communauté noire, nous pouvions nous
+déplacer plus librement,
+
+330
+00:15:44,610 --> 00:15:47,713
+malgré le racisme omniprésent. Les Mi’kmaq ne
+pouvaient pas quitter
+
+331
+00:15:47,713 --> 00:15:49,281
+la réserve sans
+
+332
+00:15:49,281 --> 00:15:51,917
+un bout de papier, tout comme les personnes
+réduites en
+
+333
+00:15:51,917 --> 00:15:53,252
+esclavage ne
+
+334
+00:15:53,252 --> 00:15:55,788
+pouvaient pas quitter une plantation sans ce
+bout de papier,
+
+335
+00:15:55,788 --> 00:15:57,056
+n’est-ce pas?
+
+336
+00:15:57,122 --> 00:15:59,758
+Donc, même s’ils étaient sur leurs propres
+terres, ils étaient toujours
+
+337
+00:15:59,758 --> 00:16:01,093
+esclaves
+
+338
+00:16:01,093 --> 00:16:03,762
+sur leur terre, ce qui montre qu’ils
+asservissent des gens sur leur propre
+
+339
+00:16:03,762 --> 00:16:05,097
+terre,
+
+340
+00:16:05,097 --> 00:16:08,200
+ce qui a tout à fait du sens pour expliquer
+pourquoi nous disons que nous
+
+341
+00:16:08,200 --> 00:16:09,768
+sommes aussi autochtones.
+
+342
+00:16:10,135 --> 00:16:13,605
+Étant ici depuis plus de 500 ans, il n’y a
+aucune chance que nos
+
+343
+00:16:13,605 --> 00:16:16,608
+familles ne se mêlent pas aux gens qui étaient
+déjà ici.
+
+344
+00:16:16,608 --> 00:16:18,911
+C’est juste du savoir commun, non?
+
+345
+00:16:18,911 --> 00:16:21,714
+Et la plupart d’entre nous ici en
+Nouvelle-Écosse, et je parle fermement de
+
+346
+00:16:21,714 --> 00:16:24,550
+la Nouvelle-Écosse, parce que c’est d’ici que
+je viens.
+
+347
+00:16:24,550 --> 00:16:26,085
+C’est à ça que je suis lié.
+
+348
+00:16:26,085 --> 00:16:30,055
+Et je connais cette histoire, la plupart
+d’entre nous, je dirais que 85 à 90%
+
+349
+00:16:30,055 --> 00:16:33,292
+des familles noires fondatrices de la
+Nouvelle-Écosse sont également autochtones.
+
+350
+00:16:33,292 --> 00:16:34,927
+Pour la
+
+351
+00:16:35,060 --> 00:16:39,031
+plupart, il suffit de remonter à nos
+grands-parents, non?
+
+352
+00:16:39,031 --> 00:16:41,667
+Et ce que j’ai découvert au cours de mes
+recherches, et parce que j’ai la chance
+
+353
+00:16:41,667 --> 00:16:43,002
+de pouvoir
+
+354
+00:16:43,002 --> 00:16:45,671
+travailler à la fois dans la communauté
+autochtone et dans la communauté noire,
+
+355
+00:16:45,671 --> 00:16:47,006
+c’est
+
+356
+00:16:47,006 --> 00:16:50,542
+que la plupart des Autochtones ont aussi un
+grand-parent noir.
+
+357
+00:16:51,443 --> 00:16:54,079
+Ils ne le reconnaissent pas tout le temps,
+mais ils l’ont pour eux et la
+
+358
+00:16:54,079 --> 00:16:55,414
+plupart
+
+359
+00:16:55,414 --> 00:16:58,550
+viennent des mêmes endroits d’où nous sommes
+tous originaires, soit le comté de
+
+360
+00:16:58,550 --> 00:17:00,119
+Guysborough.
+
+361
+00:17:00,119 --> 00:17:04,089
+Presque chacun d’entre nous peut retracer ses
+
+362
+00:17:04,089 --> 00:17:07,292
+origines à Guysborough et à Tracadie.
+
+363
+00:17:07,659 --> 00:17:10,162
+D’accord. Et puis on s’est un peu dispersés.
+
+364
+00:17:10,162 --> 00:17:14,133
+Pour ma famille, je crois que c’est en
+
+365
+00:17:14,133 --> 00:17:18,604
+1845 que nous remontons à Tracadie et au comté
+de
+
+366
+00:17:18,604 --> 00:17:22,374
+Guysborough. Ensuite, ils ont déménagé à Truro
+et ont fondé une autre
+
+367
+00:17:22,374 --> 00:17:25,377
+communauté noire, à Foundry Hill. Tout est
+parti de là.
+
+368
+00:17:25,477 --> 00:17:28,414
+Et nous avons, comme mon arrière-grand-père,
+eu un frère ou une
+
+369
+00:17:28,414 --> 00:17:29,915
+sœur.
+
+370
+00:17:29,915 --> 00:17:32,551
+Donc c’était vraiment facile pour nous de
+faire un peu le retour en arrière sur
+
+371
+00:17:32,551 --> 00:17:33,886
+tout ça, parce que
+
+372
+00:17:33,886 --> 00:17:36,688
+c’était seulement mon arrière-grand-père, qui
+est David et son frère Noble, donc
+
+373
+00:17:36,688 --> 00:17:39,458
+c’était très facile pour nous de suivre tout
+ça.
+
+374
+00:17:39,458 --> 00:17:43,429
+On trouve aussi des membres de la famille
+Paris
+
+375
+00:17:43,429 --> 00:17:47,566
+à Africville, à Windsor et au Cap-Breton.
+
+376
+00:17:47,733 --> 00:17:50,402
+Sommes-nous tous la même famille? Oui,
+finalement.
+
+377
+00:17:50,402 --> 00:17:52,771
+Sommes-nous tous la même famille dès
+maintenant? Non.
+
+378
+00:17:55,741 --> 00:17:57,743
+Donc Foundry Hill est à Truro.
+
+379
+00:17:57,743 --> 00:18:00,079
+D’accord. Et introduction.
+
+380
+00:18:00,079 --> 00:18:04,616
+Il y a trois grandes communautés noires rien
+que dans la petite ville de Truro.
+
+381
+00:18:04,817 --> 00:18:07,753
+Il y a Foundry Hill, que l’on appelle en haut
+de la colline.
+
+382
+00:18:07,753 --> 00:18:10,756
+Nous avons ce que nous appelons l’île, et
+ensuite nous avons le marais.
+
+383
+00:18:11,323 --> 00:18:15,294
+Et donc, même si nous nous chevauchons et que
+nous sommes tous mariés au sein
+
+384
+00:18:15,294 --> 00:18:18,363
+de ces communautés, encore une fois, si
+quelqu’un me demandait, eh bien, qui
+
+385
+00:18:18,363 --> 00:18:19,898
+êtes-vous?
+
+386
+00:18:19,898 --> 00:18:23,402
+Si je dis : « Je suis Tonya Paris », on me
+demande : « Avec un R ou deux R? »
+
+387
+00:18:23,702 --> 00:18:27,406
+Et cela compte, et cela compte à cause de
+l’endroit où se trouvent les colonies.
+
+388
+00:18:28,607 --> 00:18:31,176
+D’accord.
+
+389
+00:18:31,176 --> 00:18:34,179
+Le nombre de
+
+390
+00:18:34,646 --> 00:18:35,481
+Numéro ou.
+
+391
+00:18:35,481 --> 00:18:38,717
+Non. Si vous cherchez chacun d’eux, ça
+commence
+
+392
+00:18:38,717 --> 00:18:41,720
+par « comment » en termes de développement.
+
+393
+00:18:41,820 --> 00:18:45,757
+Non, je pense que c’est juste la façon dont
+c’est configuré.
+
+394
+00:18:45,757 --> 00:18:48,760
+Mais peut-être que ça l’est. Est-ce?
+
+395
+00:18:48,794 --> 00:18:50,729
+C’est juste aléatoire. Oui, je pense que c’est
+aléatoire.
+
+396
+00:18:50,729 --> 00:18:54,900
+Je ne vois pas ça comme une mise en place dès
+le début.
+
+397
+00:18:54,933 --> 00:18:57,703
+Le premier a été préparé jusqu’au dernier.
+Oui.
+
+398
+00:18:57,703 --> 00:19:01,673
+Parce que Gibson Woods ne serait pas au numéro
+18
+
+399
+00:19:01,673 --> 00:19:05,677
+: Weymouth Falls est moins ancien que Gibson
+Woods.
+
+400
+00:19:05,677 --> 00:19:08,013
+Donc c’est un peu oui, comme ça.
+
+401
+00:19:09,815 --> 00:19:10,849
+Attendez.
+
+402
+00:19:10,849 --> 00:19:13,619
+Laisse-moi retrouver ma place.
+
+403
+00:19:13,619 --> 00:19:15,754
+D’accord. Alors
+
+404
+00:19:15,754 --> 00:19:17,890
+Je comprends que l’un des rôles les plus
+importants de la conversation est la
+
+405
+00:19:17,890 --> 00:19:18,957
+famille.
+
+406
+00:19:18,957 --> 00:19:21,960
+Parce que l’histoire ne se trouve pas
+seulement dans la législation, les
+
+407
+00:19:21,960 --> 00:19:24,963
+archives, les rapports gouvernementaux ou les
+collections muséales.
+
+408
+00:19:25,197 --> 00:19:27,833
+Parfois, l’histoire est assise à la table de
+ta grand-mère.
+
+409
+00:19:27,833 --> 00:19:30,736
+Parfois, c’est sur une photo avec des noms
+écrits au verso.
+
+410
+00:19:30,736 --> 00:19:34,139
+Parfois, c’est une histoire de famille qui se
+répète depuis des générations.
+
+411
+00:19:34,206 --> 00:19:37,609
+Même lorsqu’aucun document officiel ne permet
+
+412
+00:19:37,609 --> 00:19:40,612
+d’en confirmer tous les détails.
+
+413
+00:19:40,612 --> 00:19:43,949
+Et parfois, on le retrouve dans la question
+qu’un enfant posera: d’où
+
+414
+00:19:43,949 --> 00:19:45,651
+venons-nous?
+
+415
+00:19:45,851 --> 00:19:48,487
+À travers la Nouvelle-Écosse, certaines
+familles noires et autochtones partagent
+
+416
+00:19:48,487 --> 00:19:49,821
+des
+
+417
+00:19:49,821 --> 00:19:53,559
+générations d’ascendance à travers le mariage,
+les partenariats, les enfants,
+
+418
+00:19:53,559 --> 00:19:56,562
+les réseaux de parenté élargis et les
+relations communautaires.
+
+419
+00:19:56,895 --> 00:19:59,531
+Certaines de ces connexions peuvent être
+difficiles à retracer, mais les archives
+
+420
+00:19:59,531 --> 00:20:00,866
+historiques
+
+421
+00:20:00,866 --> 00:20:03,535
+sont souvent créées par des institutions
+coloniales qui classaient les personnes
+
+422
+00:20:03,535 --> 00:20:04,870
+selon
+
+423
+00:20:04,870 --> 00:20:07,105
+une catégorie conçue pour l’administration et
+le contrôle, plutôt
+
+424
+00:20:07,105 --> 00:20:08,207
+que selon
+
+425
+00:20:08,207 --> 00:20:11,210
+la manière dont les gens comprenaient leur
+propre identité.
+
+426
+00:20:11,843 --> 00:20:14,580
+Par exemple, nous avons trouvé les registres
+du recensement de la maison de
+
+427
+00:20:14,580 --> 00:20:17,316
+mes arrière-grands-parents et ils avaient 12
+enfants.
+
+428
+00:20:17,583 --> 00:20:20,252
+Mes grands-parents, mes arrière-grands-parents
+plutôt, sont inscrits comme « Indiens », mais
+la moitié de leurs
+
+429
+00:20:20,252 --> 00:20:21,553
+enfants
+
+430
+00:20:21,553 --> 00:20:24,189
+sont inscrits comme « Negro », et les autres
+comme « Indiens ». Comment deux
+
+431
+00:20:24,189 --> 00:20:25,490
+personnes
+
+432
+00:20:25,757 --> 00:20:28,126
+« indiennes » ont-elles eu un enfant classé «
+Negro »?
+
+433
+00:20:30,062 --> 00:20:30,696
+D’accord.
+
+434
+00:20:30,696 --> 00:20:34,666
+Ainsi, la reclassification en fouillant dans
+nos familles
+
+435
+00:20:34,666 --> 00:20:38,670
+a été très marquée en Nouvelle-Écosse, dans la
+mesure où
+
+436
+00:20:38,670 --> 00:20:42,674
+l’on avait la peau brune et que l’on gravitait
+plus, je dis,
+
+437
+00:20:42,674 --> 00:20:46,078
+vers les loyalistes, les Marrons ou les
+Haïtiens.
+
+438
+00:20:46,845 --> 00:20:49,414
+Ils te considéraient automatiquement comme
+noir.
+
+439
+00:20:49,414 --> 00:20:51,817
+Si tu l’étais si tu épousais un homme noir, tu
+étais désormais considéré comme
+
+440
+00:20:51,817 --> 00:20:53,051
+noir, non?
+
+441
+00:20:53,085 --> 00:20:55,220
+Peu importe comment tu te voyais.
+
+442
+00:20:55,220 --> 00:20:57,823
+Et ils le font encore aujourd’hui.
+
+443
+00:20:57,823 --> 00:21:00,192
+Ils décident d’essayer de me dire qui je suis.
+
+444
+00:21:00,192 --> 00:21:03,495
+Ce n’est pas la communauté noire, mais la
+communauté autochtone qui m’a
+
+445
+00:21:03,528 --> 00:21:06,732
+dit que je devais
+
+446
+00:21:06,798 --> 00:21:11,970
+choisir. C’est comme me demander d’aimer soit
+ma mère, soit mon
+
+447
+00:21:12,070 --> 00:21:15,440
+père. La communauté noire a toujours été
+accueillante et
+
+448
+00:21:15,440 --> 00:21:18,443
+m’a toujours acceptée comme une personne à
+part entière.
+
+449
+00:21:18,644 --> 00:21:22,614
+Mais la communauté autochtone, et elle le fait
+aussi avec un mélange
+
+450
+00:21:22,614 --> 00:21:27,019
+blanc, moins verbalement à l’extérieur, mais à
+l’intérieur de la communauté.
+
+451
+00:21:27,052 --> 00:21:27,719
+Oui, ils le font.
+
+452
+00:21:28,887 --> 00:21:29,855
+Ils te font choisir.
+
+453
+00:21:29,855 --> 00:21:31,089
+Ils ont essayé de te faire choisir.
+
+454
+00:21:31,089 --> 00:21:33,058
+Je suis Taureau, et on ne fait pas ça.
+
+455
+00:21:33,058 --> 00:21:35,494
+Je fais ce que je veux, non?
+
+456
+00:21:35,494 --> 00:21:38,764
+Donc, mais oui, ils essaient vraiment de faire
+un choix.
+
+457
+00:21:38,764 --> 00:21:41,867
+Et on m’a dit il y a à peine
+
+458
+00:21:41,867 --> 00:21:44,870
+six mois de choisir.
+
+459
+00:21:44,870 --> 00:21:46,838
+Oui, oui.
+
+460
+00:21:46,838 --> 00:21:48,340
+Vous vous battez pour les droits des Noirs?
+Oui.
+
+461
+00:21:48,340 --> 00:21:49,608
+Vous vous battez pour les droits des
+autochtones.
+
+462
+00:21:49,608 --> 00:21:52,477
+Oui. Eh bien, tu devrais choisir ou choisir,
+comme il faut être ton peuple.
+
+463
+00:21:52,477 --> 00:21:53,979
+Que veux-tu dire?
+
+464
+00:21:53,979 --> 00:21:56,315
+C’est comme dire que je ne peux pas me battre
+pour les droits des hommes parce
+
+465
+00:21:56,315 --> 00:21:57,482
+que je suis une femme.
+
+466
+00:21:57,783 --> 00:22:00,085
+Oui, ça n’a aucun sens.
+
+467
+00:22:00,085 --> 00:22:02,688
+Je me bats pour ce pour quoi mon cœur me dit
+de me battre.
+
+468
+00:22:02,688 --> 00:22:05,390
+Et ça ne me dérangerait pas de la couleur, de
+la culture, de l’origine, du
+
+469
+00:22:05,390 --> 00:22:08,093
+genre, de l’orientation sexuelle. Rien de tout
+ça.
+
+470
+00:22:08,093 --> 00:22:10,996
+Si c’est ça qui m’attire, alors c’est là que
+se trouve mon combat.
+
+471
+00:22:10,996 --> 00:22:15,100
+Et pour moi, parce que je porte cette identité
+chaque jour.
+
+472
+00:22:16,535 --> 00:22:19,171
+C’est pour ça que je me bats, parce que c’est
+ce que je sais.
+
+473
+00:22:19,171 --> 00:22:21,006
+N’est-ce pas? Et exactement.
+
+474
+00:22:21,006 --> 00:22:24,976
+Et moi-même, ma mère et mes deux fils aînés,
+nous
+
+475
+00:22:24,976 --> 00:22:30,315
+travaillons tous dans le cadre d’un réseau de
+soutien communautaire.
+
+476
+00:22:30,415 --> 00:22:33,418
+Je suis intervenante de proximité à la YWCA,
+et je travaille avec les
+
+477
+00:22:33,418 --> 00:22:34,953
+refuges sécurisés. Ma mère
+
+478
+00:22:35,020 --> 00:22:38,490
+accompagne des personnes aux prises avec la
+toxicomanie et des survivantes de la
+
+479
+00:22:38,490 --> 00:22:40,258
+traite des personnes.
+
+480
+00:22:40,359 --> 00:22:44,896
+Mon fils travaille avec des victimes de
+toxicomanies et de violences domestiques.
+
+481
+00:22:44,963 --> 00:22:47,699
+Alors nous,
+
+482
+00:22:47,699 --> 00:22:51,670
+Parce que nous sommes sur le terrain,
+impliqués dans la communauté, les deux
+
+483
+00:22:51,670 --> 00:22:54,272
+communautés nous voient alors pour ce que nous
+sommes. Par exemple, j’ai
+
+484
+00:22:54,272 --> 00:22:55,574
+fait
+
+485
+00:22:55,807 --> 00:22:58,844
+quelque chose mercredi dernier pour mon
+programme
+
+486
+00:22:58,844 --> 00:23:01,847
+[nom incertain] à Diamond Bailey. C’est une
+maison de
+
+487
+00:23:01,980 --> 00:23:05,550
+transition autochtone. Là-bas, on me voit
+
+488
+00:23:05,684 --> 00:23:09,154
+comme autochtone. Mais quand je rentre chez
+moi, je
+
+489
+00:23:09,154 --> 00:23:12,157
+suis simplement la fille de Big David.
+
+490
+00:23:12,591 --> 00:23:16,161
+On me voit comme noire, sans me remettre en
+question. Ils
+
+491
+00:23:16,161 --> 00:23:18,330
+savent que ma mère est autochtone, mais ça ne
+dérange personne.
+
+492
+00:23:19,564 --> 00:23:20,999
+N’est-ce pas?
+
+493
+00:23:20,999 --> 00:23:23,301
+La plupart d’entre nous, on s’en fiche. On le
+sait un peu.
+
+494
+00:23:23,301 --> 00:23:26,371
+Les autres semblent s’en soucier plus que
+nous, si ça a du sens.
+
+495
+00:23:27,439 --> 00:23:28,206
+N’est-ce pas?
+
+496
+00:23:28,206 --> 00:23:32,177
+Un ancêtre peut apparaître dans un registre
+sous une description
+
+497
+00:23:32,177 --> 00:23:36,181
+raciale, et dans un autre sous une autre
+classification, ou sans
+
+498
+00:23:36,181 --> 00:23:39,718
+aucune reconnaissance d’ascendance autochtone.
+
+499
+00:23:40,719 --> 00:23:41,086
+D’accord.
+
+500
+00:23:41,086 --> 00:23:43,955
+Mon grand-père disait qu’il était cubain parce
+que c’était plus sûr que d’être
+
+501
+00:23:43,955 --> 00:23:45,390
+noir ou autochtone.
+
+502
+00:23:45,390 --> 00:23:46,958
+D’accord? D’accord.
+
+503
+00:23:46,958 --> 00:23:48,326
+Et il avait de beaux cheveux.
+
+504
+00:23:48,326 --> 00:23:50,796
+C’est donc comme ça qu’ils voyaient les
+choses.
+
+505
+00:23:50,796 --> 00:23:54,633
+Et l’ascendance d’une femme peut disparaître
+d’un registre familial
+
+506
+00:23:54,633 --> 00:23:57,636
+simplement parce que son identité n’a pas été
+documentée.
+
+507
+00:23:57,636 --> 00:24:00,372
+Lorsqu’elle était mariée, seule celle de son
+mari aurait été documentée.
+
+508
+00:24:00,372 --> 00:24:04,342
+L’enfant hérite donc d’une identité noire ou
+mi’kmaw,
+
+509
+00:24:04,342 --> 00:24:08,480
+tandis que l’autre part de son ascendance
+n’est pas reconnue.
+
+510
+00:24:08,713 --> 00:24:09,080
+N’est-ce pas?
+
+511
+00:24:09,080 --> 00:24:11,716
+Générations plus tard, les descendants se
+retrouvent à essayer de reconstruire des
+
+512
+00:24:11,716 --> 00:24:13,051
+histoires qui n’ont
+
+513
+00:24:13,051 --> 00:24:15,220
+jamais été entièrement écrites, ce qui
+explique pourquoi la généalogie est
+
+514
+00:24:15,220 --> 00:24:16,321
+importante.
+
+515
+00:24:16,321 --> 00:24:20,192
+Mais la généalogie doit aussi être abordée
+avec prudence, non?
+
+516
+00:24:20,192 --> 00:24:24,162
+Donc nous, ma génération, je suis de la
+génération X, donc heureusement pour ma
+
+517
+00:24:24,162 --> 00:24:28,166
+génération, nos grands-parents étaient assis à
+cette table pour nous dire qui
+
+518
+00:24:28,166 --> 00:24:31,937
+nous étions, pas seulement avec des mots, mais
+avec la nourriture, avec le...
+
+519
+00:24:31,970 --> 00:24:35,040
+Donc apprendre à coudre, en rassemblant nos
+communautés.
+
+520
+00:24:35,207 --> 00:24:39,177
+Je sais pour moi-même que je n’ai perdu mes
+arrière-grands-parents qu’à 16
+
+521
+00:24:39,177 --> 00:24:42,514
+ans, mais un arrière-grand-parent à 16 ans,
+l’autre à 17 ans.
+
+522
+00:24:42,514 --> 00:24:46,952
+Ma grand-mère est décédée il y a deux ans.
+Elle avait 94 ans.
+
+523
+00:24:47,085 --> 00:24:48,353
+Oui, oui.
+
+524
+00:24:48,353 --> 00:24:50,889
+Nous avons donc ces communications, nous avons
+ces discussions, nous avons ces
+
+525
+00:24:50,889 --> 00:24:53,458
+personnes vers qui nous pouvons nous adresser.
+
+526
+00:24:53,458 --> 00:24:57,429
+Je trouve que la jeune génération, pour une
+raison ou une autre,
+
+527
+00:24:57,429 --> 00:25:01,433
+ne semble pas avoir cette même stabilité ni la
+possibilité
+
+528
+00:25:01,433 --> 00:25:06,204
+d’avoir ces conversations. Je les ai avec mes
+fils, car je trouve cela important.
+
+529
+00:25:06,204 --> 00:25:10,175
+Je pense qu’il est important que les sept
+prochaines générations comprennent
+
+530
+00:25:10,175 --> 00:25:13,278
+qui nous sommes, afin qu’elles puissent
+comprendre qui
+
+531
+00:25:13,278 --> 00:25:16,281
+elles sont et pouvoir dire à leurs enfants qui
+ils sont.
+
+532
+00:25:16,281 --> 00:25:17,048
+D’accord.
+
+533
+00:25:17,048 --> 00:25:19,918
+Et pour moi, c’est une partie de mes
+enseignements sur l’indigénéité: les
+
+534
+00:25:19,918 --> 00:25:21,353
+sept générations.
+
+535
+00:25:21,453 --> 00:25:24,155
+Ma grand-mère est une survivante d’un
+pensionnat.
+
+536
+00:25:24,155 --> 00:25:27,192
+Elle a fréquenté le pensionnat de [nom
+incertain] de 5
+
+537
+00:25:27,325 --> 00:25:30,695
+à 14 ans. Il était donc très important pour
+elle de nous
+
+538
+00:25:30,695 --> 00:25:33,698
+transmettre notre identité, de nous apprendre
+qui nous sommes.
+
+539
+00:25:34,366 --> 00:25:37,502
+Mais je veux rapprocher cette histoire de chez
+moi.
+
+540
+00:25:37,769 --> 00:25:41,640
+Quand je parle de Foundry Hill à Truro et de
+North Preston, je ne parle pas de
+
+541
+00:25:41,640 --> 00:25:44,643
+lieux que j’ai découverts grâce à la recherche
+académique.
+
+542
+00:25:44,643 --> 00:25:47,479
+Je parle de lieux liés à qui je suis.
+
+543
+00:25:47,479 --> 00:25:50,015
+North Preston est bien plus qu’une communauté
+noire historique.
+
+544
+00:25:50,015 --> 00:25:52,684
+C’est un lieu où des générations de familles
+ont construit des vies, protégé
+
+545
+00:25:52,684 --> 00:25:53,985
+leurs
+
+546
+00:25:53,985 --> 00:25:56,755
+traditions, créé des institutions et maintenu
+un puissant sentiment
+
+547
+00:25:56,755 --> 00:25:58,123
+d’appartenance.
+
+548
+00:25:58,123 --> 00:25:59,925
+Truro est plus qu’une ville sur une carte.
+
+549
+00:25:59,925 --> 00:26:02,594
+Cela fait partie de l’histoire de ma famille,
+et il se situe dans une région
+
+550
+00:26:02,594 --> 00:26:03,895
+où les
+
+551
+00:26:03,895 --> 00:26:06,932
+histoires noires et autochtones existent
+depuis longtemps dans les amitiés et les
+
+552
+00:26:06,932 --> 00:26:08,433
+relations.
+
+553
+00:26:08,600 --> 00:26:11,703
+Pour moi, ces liens soulèvent des questions
+qui méritent une attention historique
+
+554
+00:26:11,703 --> 00:26:13,271
+plus sérieuse.
+
+555
+00:26:13,438 --> 00:26:16,508
+Combien de familles dans notre communauté
+portent à la fois des ascendances noires
+
+556
+00:26:16,508 --> 00:26:18,076
+et autochtones?
+
+557
+00:26:18,143 --> 00:26:22,113
+Combien de liens familiaux ont été oubliés
+parce qu’un
+
+558
+00:26:22,113 --> 00:26:24,749
+côté de l’histoire ancestrale a été documenté,
+mais pas
+
+559
+00:26:24,749 --> 00:26:26,051
+l’autre?
+
+560
+00:26:26,318 --> 00:26:30,288
+Combien de personnes ont grandi en entendant
+qu’elles avaient des ancêtres
+
+561
+00:26:30,288 --> 00:26:34,292
+autochtones, ou des ancêtres noirs, auraient
+jamais eu l’occasion
+
+562
+00:26:34,292 --> 00:26:37,929
+d’explorer pleinement ces histoires, et bien
+souvent avec honte.
+
+563
+00:26:38,263 --> 00:26:39,731
+J’ai un ami à moi.
+
+564
+00:26:39,731 --> 00:26:41,600
+Elle s’appelle Michelle. Je ne donnerai pas de
+noms de famille, mais elle
+
+565
+00:26:41,600 --> 00:26:42,534
+l’est...
+
+566
+00:26:42,534 --> 00:26:45,837
+Elle s’appelle Michelle et elle a été élevée
+entièrement comme [passage
+
+567
+00:26:46,137 --> 00:26:48,907
+incertain]. L’année dernière, elle a découvert
+que cette femme à la
+
+568
+00:26:48,907 --> 00:26:51,710
+peau foncée qu’elle pensait être sa grand-mère
+venait de Guysborough. C’est
+
+569
+00:26:51,710 --> 00:26:54,179
+une Johnson, et elle est noire.
+
+570
+00:26:55,246 --> 00:26:56,114
+D’accord.
+
+571
+00:26:56,114 --> 00:26:59,985
+Et devine qui ne lui achète plus ses
+marchandises à cause de cette grand-mère
+
+572
+00:26:59,985 --> 00:27:01,953
+?
+
+573
+00:27:02,487 --> 00:27:06,157
+Et parce que les peuples autochtones peuvent
+être tout aussi
+
+574
+00:27:06,157 --> 00:27:09,160
+systématiquement racistes que les Blancs,
+n’est-ce pas?
+
+575
+00:27:09,194 --> 00:27:11,963
+La colonisation te fera ça. Alors.
+
+576
+00:27:11,963 --> 00:27:13,932
+oui. D’accord. oui.
+
+577
+00:27:13,932 --> 00:27:17,168
+J’entends constamment dire : « Les Indiens
+noirs, ça n’existe pas.
+
+578
+00:27:17,302 --> 00:27:21,272
+» Eh bien, sans doute, sauf que je suis là… Et
+on
+
+579
+00:27:21,272 --> 00:27:24,843
+me demande : « Pourquoi dire que tu es noire
+avant d’être indienne?
+
+580
+00:27:24,843 --> 00:27:26,645
+»
+
+581
+00:27:28,713 --> 00:27:31,282
+Je veux dire, tu sais, ça parle de soi.
+
+582
+00:27:31,282 --> 00:27:33,918
+Bien que, quand j’étais petite, l’une des
+choses les plus importantes que nous
+
+583
+00:27:33,918 --> 00:27:35,253
+avons faites ici en
+
+584
+00:27:35,253 --> 00:27:37,922
+Nouvelle-Écosse était d’aller au musée
+d’histoire de la Nouvelle-Écosse, l’une
+
+585
+00:27:37,922 --> 00:27:39,257
+des plus grandes
+
+586
+00:27:39,257 --> 00:27:41,726
+expositions qu’ils avaient au musée d’histoire
+de la Nouvelle-Écosse était
+
+587
+00:27:41,726 --> 00:27:42,994
+[nom de l’exposition incertain].
+
+588
+00:27:43,762 --> 00:27:46,364
+Comment appelez-vous l’exposition qu’ils
+avaient?
+
+589
+00:27:46,364 --> 00:27:49,634
+Donc je suis là, je regarde ces gens, et leur
+teint de peau est le même que
+
+590
+00:27:49,634 --> 00:27:52,637
+le mien, et la texture de leurs cheveux est la
+même que la mienne.
+
+591
+00:27:52,637 --> 00:27:55,874
+Et ils ne ressemblent à aucun de ces Indiens
+qui disent qu’ils sont indiens.
+
+592
+00:27:55,874 --> 00:27:59,844
+Mais je ne suis pas indien, mais je leur
+ressemble et eux non.
+
+593
+00:28:00,078 --> 00:28:03,314
+Ce sont donc des questions que nous posions
+régulièrement.
+
+594
+00:28:03,581 --> 00:28:05,250
+Ce sont des questions que nous nous posons
+encore.
+
+595
+00:28:05,250 --> 00:28:09,220
+Et au lieu de répondre à ces questions, ils
+ont supprimé
+
+596
+00:28:09,220 --> 00:28:14,793
+l’affichage pour que nos jeunes générations ne
+posent pas ces questions.
+
+597
+00:28:15,527 --> 00:28:16,094
+D’accord.
+
+598
+00:28:16,094 --> 00:28:19,164
+La Nouvelle-Écosse est historiquement raciste.
+
+599
+00:28:19,631 --> 00:28:24,335
+Nos institutions, nos écoles, nos communautés.
+La plupart des gens ignorent
+
+600
+00:28:24,536 --> 00:28:28,206
+que nous avons encore ce que le Sud appelle
+des « sundown towns
+
+601
+00:28:28,206 --> 00:28:31,209
+», des villes d’exclusion raciale, où l’on
+trouve des cordes de pendaison.
+
+602
+00:28:32,243 --> 00:28:32,577
+Oui.
+
+603
+00:28:32,577 --> 00:28:35,847
+Nous l’avons rencontré à Bridgewater il y a
+quelques années, et ça s’est transformé
+
+604
+00:28:35,847 --> 00:28:37,482
+en un événement énorme.
+
+605
+00:28:37,649 --> 00:28:41,653
+Mais la Nouvelle-Écosse sert le racisme par un
+sourire et une poignée de main.
+
+606
+00:28:43,154 --> 00:28:46,558
+Nous sommes donc très prudents parce que nous
+devons l’être.
+
+607
+00:28:46,891 --> 00:28:49,861
+Parce qu’on ne sait pas.
+
+608
+00:28:49,861 --> 00:28:50,662
+Parce que nous le faisons.
+
+609
+00:28:50,662 --> 00:28:54,632
+On pourrait partager le pain, et demain tu es
+en colère,
+
+610
+00:28:54,632 --> 00:28:58,336
+et maintenant tu fais quelque chose que, tu
+sais,
+
+611
+00:28:58,336 --> 00:29:01,339
+et on l’a vu encore et encore et encore.
+
+612
+00:29:01,673 --> 00:29:02,040
+D’accord.
+
+613
+00:29:02,040 --> 00:29:06,778
+Ou ils essaieront de t’embarrasser en public
+puis s’excuseront en privé.
+
+614
+00:29:07,779 --> 00:29:09,714
+Ils aiment bien celle-là, hein.
+
+615
+00:29:09,714 --> 00:29:10,682
+Oui.
+
+616
+00:29:10,682 --> 00:29:12,717
+Encore une fois, je suis Taureau, donc on ne
+fait pas ça,
+
+617
+00:29:12,717 --> 00:29:13,752
+n’est-ce pas?
+
+618
+00:29:13,885 --> 00:29:14,652
+Nous ne faisons pas ça.
+
+619
+00:29:14,652 --> 00:29:18,289
+Présente tes excuses aussi publiquement que tu
+as exprimé ton [mot incertain]
+
+620
+00:29:18,289 --> 00:29:20,125
+envers moi.
+
+621
+00:29:20,191 --> 00:29:22,494
+Je vais juste dire ça.
+
+622
+00:29:22,494 --> 00:29:25,997
+Combien de ces liens restent cachés parce que
+
+623
+00:29:25,997 --> 00:29:27,766
+nos
+
+624
+00:29:27,766 --> 00:29:31,369
+institutions ont traditionnellement étudié ces
+populations séparément?
+
+625
+00:29:31,836 --> 00:29:35,173
+Il existe des recherches qui nous aident à
+commencer à répondre à certaines de ces
+
+626
+00:29:35,173 --> 00:29:36,875
+questions.
+
+627
+00:29:36,875 --> 00:29:39,544
+Des travaux sur l’identité noire et autochtone
+en Nouvelle-Écosse ont
+
+628
+00:29:39,544 --> 00:29:40,845
+documenté des
+
+629
+00:29:40,845 --> 00:29:44,849
+témoignages oraux de mariages mixtes, de
+relations familiales, y compris des liens
+
+630
+00:29:44,849 --> 00:29:48,419
+dans les régions de [lieu incertain], ainsi
+que dans toute la municipalité régionale
+d’Halifax.
+
+631
+00:29:48,419 --> 00:29:50,221
+D’autres recherches historiques et
+architecturales…
+
+632
+00:29:50,455 --> 00:29:53,258
+Archéologique.
+
+633
+00:29:53,258 --> 00:29:57,228
+Les premières recherches archéologiques ont
+enregistré les souvenirs
+
+634
+00:29:57,228 --> 00:30:01,232
+communautaires des relations entre les
+résidents noirs et les
+
+635
+00:30:01,232 --> 00:30:04,435
+communautés autochtones voisines, y compris
+nos enfants,
+
+636
+00:30:04,435 --> 00:30:07,438
+le jeu ensemble, les liens sociaux de longue
+date.
+
+637
+00:30:07,806 --> 00:30:11,776
+Il y a plus de gens aujourd’hui qui en
+parlent, mais quand j’ai commencé
+
+638
+00:30:11,776 --> 00:30:14,445
+à en parler il y a environ 20 ans, on me
+prenait pour une folle. On me disait
+
+639
+00:30:14,445 --> 00:30:15,780
+que
+
+640
+00:30:15,780 --> 00:30:19,117
+tout cela ne pouvait pas être vrai et qu’il
+n’y avait pas de croisement.
+
+641
+00:30:19,117 --> 00:30:21,019
+Et voilà qui tu es.
+
+642
+00:30:21,019 --> 00:30:22,153
+Personne ne nous a demandé qui nous étions.
+
+643
+00:30:22,153 --> 00:30:23,221
+Ils nous ont dit qui nous étions.
+
+644
+00:30:23,221 --> 00:30:25,390
+Et c’est là le problème, non?
+
+645
+00:30:25,390 --> 00:30:27,792
+J’aime encore une fois qu’aucun de nous n’a
+tort et qu’aucun d’entre nous n’a
+
+646
+00:30:27,792 --> 00:30:28,993
+plus raison
+
+647
+00:30:28,993 --> 00:30:31,996
+que l’autre, mais que nous nous identifions
+tous très différemment.
+
+648
+00:30:32,497 --> 00:30:36,167
+Et nous sommes quand même tous considérés
+comme des Néo-Écossais noirs, non?
+
+649
+00:30:36,401 --> 00:30:39,404
+Je crois qu’il reste encore beaucoup à faire.
+
+650
+00:30:39,437 --> 00:30:42,073
+Nous devons examiner ensemble les arbres
+généalogiques, les registres de l’église,
+
+651
+00:30:42,073 --> 00:30:43,408
+l’histoire
+
+652
+00:30:43,408 --> 00:30:45,710
+communautaire, les recensements, les lieux
+d’inhumation et les traditions
+
+653
+00:30:45,710 --> 00:30:46,845
+orales.
+
+654
+00:30:47,245 --> 00:30:49,881
+Nous devons écouter les aînés qui se
+souviennent de liens familiaux jamais
+
+655
+00:30:49,881 --> 00:30:51,216
+documentés, et nous
+
+656
+00:30:51,216 --> 00:30:53,885
+devons laisser de la place aux descendants
+pour raconter leurs propres
+
+657
+00:30:53,885 --> 00:30:55,220
+histoires, non pas pour
+
+658
+00:30:55,220 --> 00:30:57,889
+forcer les gens à adopter une identité
+particulière, mais pour s’assurer que
+
+659
+00:30:57,889 --> 00:30:59,224
+leurs histoires ne
+
+660
+00:30:59,224 --> 00:31:02,193
+soient pas effacées simplement parce qu’elles
+ne pourraient pas entrer dans
+
+661
+00:31:02,193 --> 00:31:03,695
+une petite boîte bien ordonnée.
+
+662
+00:31:03,895 --> 00:31:04,896
+N’est-ce pas?
+
+663
+00:31:04,896 --> 00:31:08,867
+Un autre lien important entre nos histoires
+
+664
+00:31:08,867 --> 00:31:12,937
+et celles des communautés de Nouvelle-Écosse,
+c’est la
+
+665
+00:31:13,238 --> 00:31:15,907
+terre. Pour les Mi’kmaq, elle est
+indissociable de leur souveraineté,
+
+666
+00:31:15,907 --> 00:31:17,208
+des relations découlant des
+
+667
+00:31:17,208 --> 00:31:19,544
+traités, de leur identité, de leurs pratiques
+culturelles et des
+
+668
+00:31:19,544 --> 00:31:20,712
+responsabilités
+
+669
+00:31:20,712 --> 00:31:23,715
+transmises de génération en génération. Pour
+les communautés noires historiques,
+
+670
+00:31:23,815 --> 00:31:26,484
+La terre a également été centrale pour la
+survie familiale, l’indépendance, la
+
+671
+00:31:26,484 --> 00:31:27,785
+construction communautaire
+
+672
+00:31:27,785 --> 00:31:30,255
+et la capacité de transmettre quelque chose de
+significatif aux générations
+
+673
+00:31:30,255 --> 00:31:31,489
+futures.
+
+674
+00:31:31,522 --> 00:31:34,692
+Mais les histoires juridiques sont très
+différentes, et
+
+675
+00:31:34,692 --> 00:31:37,695
+ces différences doivent également être
+respectées.
+
+676
+00:31:39,597 --> 00:31:42,133
+Les loyalistes noirs s’étaient vu promettre
+des terres et la liberté, mais
+
+677
+00:31:42,133 --> 00:31:43,401
+beaucoup ont reçu des terres
+
+678
+00:31:43,401 --> 00:31:46,404
+de moindre qualité, subi de longs retards ou
+n’en ont reçu aucune.
+
+679
+00:31:46,738 --> 00:31:49,374
+À cause des colons blancs.
+
+680
+00:31:49,374 --> 00:31:53,344
+La communauté a connu une colonisation sur son
+territoire ancestral, des
+
+681
+00:31:53,344 --> 00:31:56,514
+restrictions d’accès aux terres
+traditionnelles et des politiques qui ont
+
+682
+00:31:56,514 --> 00:31:58,082
+tenté d’en faire.
+
+683
+00:31:58,116 --> 00:31:59,417
+Mais voilà le truc.
+
+684
+00:31:59,417 --> 00:32:03,388
+Quand ils ont commencé à faire des fouilles
+archéologiques dans
+
+685
+00:32:03,388 --> 00:32:07,392
+les cantons de Preston, nous avons trouvé des
+tonnes de choses
+
+686
+00:32:07,392 --> 00:32:10,895
+autochtones construites directement dans nos
+communautés.
+
+687
+00:32:10,929 --> 00:32:14,899
+Donc ça devrait parler d’autre chose, car
+l’une des
+
+688
+00:32:14,899 --> 00:32:18,903
+autres choses que les colons noirs ont
+construites,
+
+689
+00:32:18,903 --> 00:32:22,540
+c’étaient des maisons semi-enterrées. Ces
+maisons
+
+690
+00:32:23,141 --> 00:32:26,778
+renvoient aux anciennes façons dont les
+peuples autochtones construisaient
+
+691
+00:32:26,778 --> 00:32:28,613
+leurs habitations.
+
+692
+00:32:28,680 --> 00:32:30,648
+Tu vois, la plupart des gens pensent
+automatiquement.
+
+693
+00:32:30,648 --> 00:32:33,051
+Ils voient des tipis et ils se disent: oh, les
+Indiens vivaient dans des tipi
+
+694
+00:32:33,051 --> 00:32:34,252
+(teepees).
+
+695
+00:32:34,519 --> 00:32:37,255
+Eh bien, les tipi étaient les camping-cars des
+peuples autochtones, non
+
+696
+00:32:37,255 --> 00:32:38,623
+?
+
+697
+00:32:38,656 --> 00:32:39,958
+Ce n’étaient pas leurs maisons.
+
+698
+00:32:39,958 --> 00:32:42,694
+C’était ce qu’ils utilisaient quand ils
+étaient en mouvement.
+
+699
+00:32:42,694 --> 00:32:45,029
+Il était plus facile de trouver quelques
+arbres, de les abattre, de les assembler
+
+700
+00:32:45,029 --> 00:32:46,230
+et
+
+701
+00:32:46,230 --> 00:32:49,233
+de les recouvrir de peaux que de bâtir une
+maison longue ou un wigwam.
+
+702
+00:32:49,367 --> 00:32:51,903
+Alors c’est ce qu’ils ont fait, non?
+
+703
+00:32:51,903 --> 00:32:55,373
+Et ce n’était pas un lieu de vie permanent.
+
+704
+00:32:55,406 --> 00:32:56,674
+Ma grand-mère est crie. Les
+
+705
+00:32:56,674 --> 00:32:58,209
+Cris sont connus pour leurs tipis.
+
+706
+00:32:58,209 --> 00:33:00,378
+Elle n’a jamais vécu dans
+
+707
+00:33:00,378 --> 00:33:03,581
+un tipi. Elle est née en 1929, donc elle en
+aurait habité un si
+
+708
+00:33:03,581 --> 00:33:05,216
+c’était leur
+
+709
+00:33:05,216 --> 00:33:09,187
+façon de vivre. Mais ce n’était pas le cas.
+Encore une
+
+710
+00:33:09,187 --> 00:33:14,892
+fois, nous avons notre histoire racontée par
+les Blancs, et notre histoire racontée par
+nous-mêmes.
+
+711
+00:33:16,361 --> 00:33:19,497
+J’essaie de sauter partout pour ne pas refaire
+certaines choses.
+
+712
+00:33:19,931 --> 00:33:21,199
+D’accord.
+
+713
+00:33:21,199 --> 00:33:22,166
+Ça va.
+
+714
+00:33:22,166 --> 00:33:25,003
+Nous les voyons donc dans les litiges sur la
+propriété foncière, et nous les voyons
+
+715
+00:33:25,003 --> 00:33:26,437
+dans les situations difficiles.
+
+716
+00:33:26,437 --> 00:33:28,239
+Les difficultés auxquelles certaines familles
+sont confrontées.
+
+717
+00:33:28,239 --> 00:33:31,909
+Donc, par exemple, Africville n’était pas
+simplement un ensemble de maisons qui ont
+
+718
+00:33:31,909 --> 00:33:33,778
+disparu, n’est-ce pas?
+
+719
+00:33:33,878 --> 00:33:37,548
+C’était toute une communauté noire avec des
+familles, des églises, des relations
+
+720
+00:33:37,548 --> 00:33:39,417
+et une histoire d’appartenance.
+
+721
+00:33:39,417 --> 00:33:43,388
+Et ils l’ont prise parce qu’ils voulaient le
+front de mer et
+
+722
+00:33:43,388 --> 00:33:47,392
+juste en face d’Africville, que beaucoup de
+gens ignorent
+
+723
+00:33:47,392 --> 00:33:50,528
+comme étant Turtle Cove, une communauté
+autochtone.
+
+724
+00:33:50,528 --> 00:33:55,700
+Et beaucoup de gens d’Africville sont aussi
+liés à Turtle Cove.
+
+725
+00:33:56,801 --> 00:33:57,201
+D’accord.
+
+726
+00:33:57,201 --> 00:34:01,172
+Tu traverses avec ton petit bateau, tu vends
+tes produits, et tu dois passer.
+
+727
+00:34:01,172 --> 00:34:04,242
+Et, vous savez, les femmes ont toujours aimé
+leurs hommes.
+
+728
+00:34:04,375 --> 00:34:05,843
+Ils aiment toujours nos hommes.
+
+729
+00:34:05,843 --> 00:34:07,445
+Alors dehors, les femmes le sont.
+
+730
+00:34:07,445 --> 00:34:08,713
+Non. C’est vrai.
+
+731
+00:34:08,713 --> 00:34:11,449
+Écoute, écoute. Le réel reste juste le réel.
+
+732
+00:34:11,449 --> 00:34:14,752
+On a un certain swag en tant que peuple, non?
+
+733
+00:34:14,886 --> 00:34:16,888
+Et d’autres personnes sont attirées.
+
+734
+00:34:16,888 --> 00:34:19,957
+Alors crois-moi, ces femmes autochtones
+venaient en masse quand ces gars
+
+735
+00:34:19,957 --> 00:34:21,526
+arrivaient.
+
+736
+00:34:21,559 --> 00:34:23,327
+Ma grand-mère parlait des [mot incertain]
+qu’ils avaient. Mais
+
+737
+00:34:23,327 --> 00:34:25,196
+là n’est pas la question.
+
+738
+00:34:25,196 --> 00:34:27,832
+Lorsque les habitants ont été déplacés et les
+bâtiments
+
+739
+00:34:27,832 --> 00:34:29,167
+démolis
+
+740
+00:34:29,167 --> 00:34:33,237
+dans les années 1960, la perte n’était pas
+seulement matérielle.
+
+741
+00:34:33,237 --> 00:34:37,208
+Cela a perturbé la capacité de la communauté à
+rester connectée
+
+742
+00:34:37,208 --> 00:34:42,080
+à ses terres et à transmettre cet endroit aux
+générations futures.
+
+743
+00:34:42,213 --> 00:34:44,982
+Oui, nous faisons des retrouvailles
+d’Africville chaque année.
+
+744
+00:34:44,982 --> 00:34:48,352
+Et oui, il y a des centaines de personnes qui
+viennent de tout le Canada
+
+745
+00:34:48,352 --> 00:34:51,355
+et des États-Unis, mais ce n’est pas pareil.
+Ce n’est pas pareil.
+
+746
+00:34:51,355 --> 00:34:52,757
+Ce ne sera plus jamais pareil.
+
+747
+00:34:52,757 --> 00:34:56,427
+Il s’est passé trop de choses pour que tout
+puisse redevenir comme avant, même
+
+748
+00:34:56,427 --> 00:34:58,262
+si on leur rendait les
+
+749
+00:34:58,262 --> 00:35:00,698
+terres. Ce ne sera plus jamais pareil.
+
+750
+00:35:02,400 --> 00:35:05,803
+Trop d’effacement de l’histoire, trop de
+souffrance et trop de pertes
+
+751
+00:35:05,803 --> 00:35:08,806
+imposées à ces familles, qui se sont
+retrouvées en difficulté.
+
+752
+00:35:08,806 --> 00:35:11,442
+Certaines de ces familles prospéraient, et
+d’autres ne sont finalement plus
+
+753
+00:35:11,442 --> 00:35:12,777
+prospères parce
+
+754
+00:35:12,777 --> 00:35:15,880
+qu’elles ont été éloignées de ce qui leur
+faisait gagner de l’argent et de prendre
+
+755
+00:35:15,880 --> 00:35:17,415
+soin de leur famille.
+
+756
+00:35:17,448 --> 00:35:18,249
+D’accord.
+
+757
+00:35:18,249 --> 00:35:22,420
+Je veux donc que nous réfléchissions à ce qui
+se passe lorsque le terrain est pris.
+
+758
+00:35:22,520 --> 00:35:25,156
+Quand des communautés sont déplacées et que
+l’histoire de la famille est devenue
+
+759
+00:35:25,156 --> 00:35:26,491
+déconnectée,
+
+760
+00:35:26,491 --> 00:35:28,826
+car la perte de ces terres peut aussi
+signifier la perte de l’accès à votre
+
+761
+00:35:28,826 --> 00:35:29,994
+mémoire.
+
+762
+00:35:30,394 --> 00:35:33,297
+Une maison a disparu, une route est renommée,
+un cimetière est négligé, et
+
+763
+00:35:33,297 --> 00:35:36,234
+une communauté est laissée hors de la carte.
+
+764
+00:35:36,234 --> 00:35:37,635
+C’est pourquoi nous disons 52.
+
+765
+00:35:37,635 --> 00:35:42,140
+Mais si tu regardes ça, la carte
+d’aujourd’hui, il n’y en a que 48, non?
+
+766
+00:35:42,140 --> 00:35:45,676
+Ce n’est pas qu’elles ont disparu : on ne les
+considère plus comme
+
+767
+00:35:45,676 --> 00:35:47,478
+des communautés distinctes.
+
+768
+00:35:47,478 --> 00:35:49,480
+On les intègre à une autre communauté.
+
+769
+00:35:49,480 --> 00:35:52,350
+C’est ce qu’on a fait
+
+770
+00:35:52,350 --> 00:35:54,952
+avec Westphal. On a étendu Westphal jusqu’aux
+secteurs de Preston.
+
+771
+00:35:54,952 --> 00:35:56,754
+Westphal ne s’étendait pas aussi loin.
+
+772
+00:35:56,754 --> 00:36:00,124
+Mais les Blancs ne veulent pas appartenir aux
+quartiers de Preston, donc ils
+
+773
+00:36:00,124 --> 00:36:03,127
+doivent retirer la communauté blanche et la
+faire croire comme telle.
+
+774
+00:36:03,127 --> 00:36:07,098
+Ils se gentrifient même en essayant de pousser
+la pression, car le
+
+775
+00:36:07,098 --> 00:36:11,102
+canton de Preston a en fait commencé tout le
+long d’Alderney Landing.
+
+776
+00:36:11,135 --> 00:36:14,539
+Donc c’est juste de l’autre côté du pont,
+jusqu’à Shubenacadie, qui est presque
+
+777
+00:36:14,539 --> 00:36:16,274
+Truro.
+
+778
+00:36:16,274 --> 00:36:21,913
+C’était une seule grande réserve, qui faisait
+partie des cantons de Preston.
+
+779
+00:36:21,979 --> 00:36:23,481
+Il y avait l’avenue.
+
+780
+00:36:23,481 --> 00:36:26,117
+Je ne sais pas si l’un d’entre vous avait
+entendu dire que la communauté noire,
+
+781
+00:36:26,117 --> 00:36:27,451
+l’avenue,
+
+782
+00:36:27,451 --> 00:36:29,854
+qui est juste, était juste derrière Alderney
+Landing et que c’était un trou
+
+783
+00:36:29,854 --> 00:36:31,055
+et...
+
+784
+00:36:31,088 --> 00:36:31,422
+Oui.
+
+785
+00:36:31,422 --> 00:36:35,393
+Et c’était toute une rangée de maisons énormes
+et chères, la communauté
+
+786
+00:36:35,393 --> 00:36:38,896
+elle-même, on ne verrait plus rien de tout ça
+aujourd’hui.
+
+787
+00:36:39,363 --> 00:36:41,599
+Ils ne l’admettraient même pas si nous ne le
+faisions pas.
+
+788
+00:36:43,234 --> 00:36:43,601
+Ils le feraient.
+
+789
+00:36:43,601 --> 00:36:45,836
+Absolument. Ils diraient que North Preston a
+commencé là où il est.
+
+790
+00:36:45,836 --> 00:36:48,739
+Non, ça ne s’est pas arrêté là où ça s’est
+arrêté.
+
+791
+00:36:48,739 --> 00:36:51,175
+Et maintenant, c’est plus loin en arrière.
+
+792
+00:36:51,175 --> 00:36:55,146
+Et si vous regardez les communautés au nord
+lorsque le canton
+
+793
+00:36:55,146 --> 00:37:00,484
+de Preston a été créé, il y avait aussi 27
+familles autochtones présentes.
+
+794
+00:37:00,685 --> 00:37:05,022
+Ces familles ont été déplacées à Eskasoni et à
+Shubenacadie. Si
+
+795
+00:37:05,456 --> 00:37:09,427
+vous regardez Eskasoni, Shubie et les noms de
+famille de
+
+796
+00:37:09,427 --> 00:37:13,431
+ces gens, ce sont les mêmes qu’à East Preston,
+North Preston,
+
+797
+00:37:13,431 --> 00:37:17,435
+Cherry Brook et Lake Loon : Johnson, Bernard,
+Brooks,
+
+798
+00:37:17,435 --> 00:37:21,205
+Julian, [nom incertain] et Downey. Mais ils
+l’écrivent
+
+799
+00:37:21,205 --> 00:37:23,574
+avec un I plutôt qu’un Y. Kelsey
+
+800
+00:37:23,574 --> 00:37:25,810
+avec un Y plutôt qu’un I.
+
+801
+00:37:27,078 --> 00:37:28,312
+Et des choses comme ça.
+
+802
+00:37:28,312 --> 00:37:32,283
+Et donc, en partie, le fait que notre peuple
+se serait séparé de la noirceur
+
+803
+00:37:32,283 --> 00:37:35,353
+de ce qu’ils étaient, parce que cela
+signifiait des
+
+804
+00:37:35,353 --> 00:37:38,356
+emplois, une meilleure terre et signifiait
+être reconnu.
+
+805
+00:37:38,356 --> 00:37:41,359
+Encore une fois, même mon nom, Paris, avec
+deux R ou un R,
+
+806
+00:37:41,359 --> 00:37:42,860
+n’est-ce
+
+807
+00:37:42,893 --> 00:37:45,796
+pas? À l’origine, la famille noire l’écrivait
+avec deux R. Pour une raison
+
+808
+00:37:45,796 --> 00:37:48,399
+ou une autre, un frère s’est fâché contre
+l’autre et a retiré un
+
+809
+00:37:48,399 --> 00:37:49,700
+R
+
+810
+00:37:49,700 --> 00:37:52,703
+du nom, parce qu’il ne voulait plus être
+associé à eux.
+
+811
+00:37:52,737 --> 00:37:56,207
+On a maintenant toute une branche familiale
+avec un seul R, mais
+
+812
+00:37:56,207 --> 00:37:57,942
+il s’agit de la même famille.
+
+813
+00:37:58,009 --> 00:38:01,979
+Dans notre famille, on trouve des personnes à
+la peau claire, aux cheveux
+
+814
+00:38:01,979 --> 00:38:05,049
+roux et aux yeux verts, comme des personnes à
+
+815
+00:38:05,049 --> 00:38:08,052
+la peau très foncée et aux cheveux très noirs.
+
+816
+00:38:08,052 --> 00:38:09,754
+Et je me situe un peu au milieu.
+
+817
+00:38:09,754 --> 00:38:10,621
+J’ai trois fils.
+
+818
+00:38:10,621 --> 00:38:13,658
+J’en ai deux qui sont plus foncés que moi, et
+un qui est plus clair que moi, et
+
+819
+00:38:13,658 --> 00:38:15,192
+leur père est plus foncé que moi.
+
+820
+00:38:15,293 --> 00:38:17,561
+Tout le monde demande : « Comment as-tu eu un
+fils à la peau claire? »
+
+821
+00:38:17,561 --> 00:38:19,363
+Eh bien, ma mère, tu sais ce que je veux dire.
+
+822
+00:38:19,363 --> 00:38:21,499
+Génétique. D’accord. Alors.
+
+823
+00:38:21,499 --> 00:38:24,568
+Mais encore une fois, on nous dit de choisir,
+non?
+
+824
+00:38:24,635 --> 00:38:27,638
+Bien que mon fils soit perçu comme autochtone,
+croyez-le ou non, celui à la
+
+825
+00:38:27,638 --> 00:38:29,173
+peau claire est considéré comme autochtone.
+
+826
+00:38:29,173 --> 00:38:31,575
+Les deux plus foncés sont perçus comme noirs.
+
+827
+00:38:31,575 --> 00:38:34,011
+C’est comme ça que la communauté les voit,
+non?
+
+828
+00:38:34,011 --> 00:38:35,079
+Et ils décident.
+
+829
+00:38:35,079 --> 00:38:37,515
+Ils semblent toujours décider ça pour nous.
+
+830
+00:38:37,515 --> 00:38:42,753
+Mais finalement, quelqu’un demandera si ces
+personnes ont même existé.
+
+831
+00:38:42,820 --> 00:38:45,656
+L’effacement ne commence pas toujours par la
+destruction de la communauté.
+
+832
+00:38:45,656 --> 00:38:48,459
+Parfois, il commence simplement quand on cesse
+
+833
+00:38:48,459 --> 00:38:51,395
+de reconnaître les gens pour ce qu’ils sont.
+
+834
+00:38:51,395 --> 00:38:53,197
+Mon grand-père est décédé.
+
+835
+00:38:53,197 --> 00:38:55,099
+Il avait 107 ans.
+
+836
+00:38:55,099 --> 00:38:58,302
+Il était l’une des personnes les plus âgées
+vivantes à North Preston.
+
+837
+00:38:59,236 --> 00:39:03,207
+Avant de mourir, il m’a dit qu’il était né «
+Indien » et
+
+838
+00:39:03,207 --> 00:39:06,444
+allait mourir « Negro », et qu’il fallait
+corriger cela.
+
+839
+00:39:07,578 --> 00:39:08,145
+D’accord.
+
+840
+00:39:08,145 --> 00:39:11,482
+La grand-mère de ma sœur, Charlotte, encore
+une fois, ne
+
+841
+00:39:11,482 --> 00:39:14,485
+nous a jamais rien dit sur le fait d’être
+africaine.
+
+842
+00:39:14,485 --> 00:39:18,222
+Elle nous disait pourtant tous les jours
+qu’elle était [mot incertain].
+
+843
+00:39:18,222 --> 00:39:22,193
+Même les choses que nous avons apprises sur
+d’autres communautés,
+
+844
+00:39:22,193 --> 00:39:26,197
+par exemple, on nous a tous dit de faire
+attention en allant à East
+
+845
+00:39:26,197 --> 00:39:29,633
+Preston parce que Preston avait des sorcières
+et qu’on
+
+846
+00:39:29,633 --> 00:39:32,636
+ne pouvait pas être à East Preston à cause de
+ça.
+
+847
+00:39:32,636 --> 00:39:35,272
+Et partir avant la tombée de la nuit, la
+raison pour laquelle elles étaient
+
+848
+00:39:35,272 --> 00:39:36,607
+considérées comme des sorcières,
+
+849
+00:39:36,607 --> 00:39:39,643
+c’est parce qu’elles pratiquaient la médecine
+holistique. Et comme elles
+
+850
+00:39:39,643 --> 00:39:42,646
+ne faisaient pas vivre l’industrie
+pharmaceutique à l’époque, on les traitait
+
+851
+00:39:42,646 --> 00:39:44,181
+de sorcières.
+
+852
+00:39:44,181 --> 00:39:45,182
+Alors, qu’est-ce que cela ferait?
+
+853
+00:39:45,182 --> 00:39:47,218
+Cela empêcherait la personne moyenne de leur
+demander de faire quelque chose pour
+
+854
+00:39:47,218 --> 00:39:48,252
+elle.
+
+855
+00:39:48,285 --> 00:39:51,689
+Elles finiraient donc par cesser leurs
+activités et ne plus fabriquer leurs
+
+856
+00:39:51,689 --> 00:39:53,391
+teintures et leurs autres remèdes. Mais
+
+857
+00:39:53,491 --> 00:39:57,461
+il y a un groupe parmi nous… [nom incertain]
+s’est
+
+858
+00:39:57,461 --> 00:40:01,465
+replongée dans cette histoire et a recommencé
+à fabriquer les teintures
+
+859
+00:40:01,465 --> 00:40:05,536
+et le reste, à partir du livre de sa
+grand-mère.
+
+860
+00:40:05,536 --> 00:40:08,839
+Il reste donc de l’histoire, et elle est
+disponible.
+
+861
+00:40:08,839 --> 00:40:12,810
+Mais la plupart d’entre nous sont censés
+garder ça secret jusqu’à ce
+
+862
+00:40:12,810 --> 00:40:16,814
+qu’on commence à avoir de simples
+communications courtes, puis on
+
+863
+00:40:16,814 --> 00:40:20,351
+commence à échanger des notes et à réaliser à
+quel point nos
+
+864
+00:40:20,351 --> 00:40:23,354
+familles sont reliées et reliées entre elles.
+N’est-ce pas?
+
+865
+00:40:23,354 --> 00:40:26,357
+Et ce que nous savons réellement et ce que
+nous ne savons pas.
+
+866
+00:40:26,624 --> 00:40:29,593
+Et l’importance des 52 communautés
+aujourd’hui.
+
+867
+00:40:29,593 --> 00:40:33,564
+Je veux revenir au nombre 52, car il a
+
+868
+00:40:33,564 --> 00:40:36,233
+une importance particulière aujourd’hui. La
+reconnaissance des 52
+
+869
+00:40:36,233 --> 00:40:37,568
+communautés
+
+870
+00:40:37,568 --> 00:40:40,671
+noires historiques par la Nouvelle-Écosse
+compte.
+
+871
+00:40:40,871 --> 00:40:44,408
+Elle reconnaît que les communautés noires ne
+sont pas accessoires à l’identité de
+
+872
+00:40:44,408 --> 00:40:46,177
+la Nouvelle-Écosse.
+
+873
+00:40:46,177 --> 00:40:49,046
+Elles en sont un élément
+
+874
+00:40:49,046 --> 00:40:52,049
+fondateur. Mais je nous invite à voir au-delà
+de
+
+875
+00:40:52,082 --> 00:40:56,654
+ces panneaux. Un panneau peut indiquer où une
+communauté a
+
+876
+00:40:56,720 --> 00:41:00,958
+existé. Il ne peut pas, à lui seul, tout nous
+dire
+
+877
+00:41:02,593 --> 00:41:05,029
+des personnes qui y vivaient. Nous avons
+
+878
+00:41:05,029 --> 00:41:09,767
+beaucoup de panneaux, mais nous devons avoir
+ces conversations. Nous
+
+879
+00:41:09,834 --> 00:41:12,503
+étions à Tracadie il y a quelques mois pour en
+parler,
+
+880
+00:41:12,503 --> 00:41:13,804
+et nous n’arrivions
+
+881
+00:41:13,804 --> 00:41:17,508
+pas à croire à toutes les, encore une fois,
+les liens familiaux qui existaient.
+
+882
+00:41:17,608 --> 00:41:19,877
+Tu es lié à ça? Oh, je suis lié à celui-ci.
+
+883
+00:41:19,877 --> 00:41:22,913
+Et nous sommes à des heures l’un de l’autre.
+
+884
+00:41:23,080 --> 00:41:25,282
+D’accord. Juste en conduisant.
+
+885
+00:41:25,282 --> 00:41:27,918
+Je ne peux pas expliquer chaque relation
+familiale, chaque lien avec les
+
+886
+00:41:27,918 --> 00:41:29,253
+communautés
+
+887
+00:41:29,253 --> 00:41:33,357
+autochtones voisines ni chaque histoire qui a
+disparu des archives écrites.
+
+888
+00:41:33,524 --> 00:41:37,495
+Et si la reconnaissance de ces 52 communautés
+devenait le début d’un effort
+
+889
+00:41:37,495 --> 00:41:41,499
+plus vaste pour documenter les relations entre
+les peuples noirs et
+
+890
+00:41:41,499 --> 00:41:45,503
+autochtones, recueillir des histoires orales
+avec la permission et le
+
+891
+00:41:45,503 --> 00:41:49,507
+leadership des communautés concernées,
+explorer les généalogies
+
+892
+00:41:49,507 --> 00:41:52,910
+familiales tout en respectant notre
+citoyenneté autochtone, nos protocoles de
+
+893
+00:41:52,910 --> 00:41:54,612
+parenté et culturels?
+
+894
+00:41:54,745 --> 00:41:56,347
+Parce que cela est important aussi.
+
+895
+00:41:56,347 --> 00:41:59,350
+Les Autochtones sont très, très attachés aux
+protocoles.
+
+896
+00:42:00,117 --> 00:42:02,653
+Oui, et ça peut m’empêcher de faire beaucoup
+de choses.
+
+897
+00:42:02,653 --> 00:42:05,656
+Et je pense que cela fait aussi partie du
+système.
+
+898
+00:42:06,056 --> 00:42:09,527
+Mais identifier les liens historiques par la
+recherche menée par la communauté
+
+899
+00:42:09,527 --> 00:42:12,530
+plutôt que de se fier uniquement aux archives
+coloniales.
+
+900
+00:42:12,830 --> 00:42:14,932
+En tant qu’artiste, je crois que certaines des
+histoires les plus
+
+901
+00:42:14,932 --> 00:42:17,067
+importantes ne peuvent pas être communiquées
+uniquement par des documents
+
+902
+00:42:17,067 --> 00:42:18,135
+écrits.
+
+903
+00:42:18,269 --> 00:42:21,772
+Et mon art me permet d’aborder ma mémoire
+différemment.
+
+904
+00:42:22,172 --> 00:42:23,841
+Une peinture peut vous amener à
+
+905
+00:42:23,841 --> 00:42:27,244
+remettre en question ce qu’on nous a appris.
+Une
+
+906
+00:42:27,311 --> 00:42:30,247
+photographie peut préserver un visage
+longtemps après qu’un nom a
+
+907
+00:42:30,247 --> 00:42:31,749
+disparu
+
+908
+00:42:31,749 --> 00:42:34,351
+des registres publics. Une installation peut
+rendre visible l’absence d’une
+
+909
+00:42:34,351 --> 00:42:35,686
+communauté.
+
+910
+00:42:35,786 --> 00:42:39,089
+Et un film peut permettre à la voix des aînés
+d’atteindre des générations
+
+911
+00:42:39,089 --> 00:42:42,092
+qui n’ont peut-être jamais eu l’occasion de
+s’asseoir avec eux.
+
+912
+00:42:43,594 --> 00:42:47,331
+Et la narration peut redonner l’humanité à des
+personnes souvent réduites à des
+
+913
+00:42:47,331 --> 00:42:49,233
+statistiques historiques.
+
+914
+00:42:49,733 --> 00:42:53,704
+Ma pratique artistique existe dans cet espace
+à travers la peinture, les
+
+915
+00:42:53,704 --> 00:42:57,007
+techniques mixtes, l’installation, le cinéma
+et la narration.
+
+916
+00:42:57,041 --> 00:42:59,710
+J’explore les relations entre l’ascendance,
+l’identité, le déplacement,
+
+917
+00:42:59,710 --> 00:43:01,011
+le
+
+918
+00:43:01,011 --> 00:43:04,515
+traumatisme historique, la récupération
+culturelle et la guérison.
+
+919
+00:43:04,882 --> 00:43:08,485
+Je m’intéresse à ce qui se passe lorsque l’art
+devient plus qu’un simple objet
+
+920
+00:43:08,485 --> 00:43:10,321
+exposé sur un mur.
+
+921
+00:43:10,521 --> 00:43:13,190
+Que se passe-t-il quand il devient une
+conversation, une trace, une
+
+922
+00:43:13,190 --> 00:43:14,491
+question, une
+
+923
+00:43:14,491 --> 00:43:17,328
+forme de résistance ou une occasion pour
+quelqu’un de reconnaître sa propre
+
+924
+00:43:17,328 --> 00:43:18,762
+histoire?
+
+925
+00:43:18,762 --> 00:43:21,532
+Dans mon travail, je reviens souvent à l’idée
+que la mémoire n’est pas toujours
+
+926
+00:43:21,532 --> 00:43:22,933
+linéaire.
+
+927
+00:43:23,000 --> 00:43:25,536
+Elle se déplace entre les générations.
+
+928
+00:43:25,536 --> 00:43:28,105
+Elle apparaît dans les histoires, les rêves,
+les photographies, les traditions
+
+929
+00:43:28,105 --> 00:43:29,406
+et les
+
+930
+00:43:29,406 --> 00:43:32,409
+relations que nous entretenons avec les
+personnes qui nous ont précédés.
+
+931
+00:43:32,910 --> 00:43:36,013
+Cela est particulièrement important lorsqu’on
+explore les expériences
+
+932
+00:43:36,013 --> 00:43:39,016
+d’une communauté dont les histoires ont été
+marginalisées.
+
+933
+00:43:39,083 --> 00:43:42,720
+Pour de nombreuses familles noires et
+autochtones, l’art, l’histoire orale et
+
+934
+00:43:42,720 --> 00:43:45,723
+la narration ont toujours été les moyens de
+préserver notre savoir.
+
+935
+00:43:45,856 --> 00:43:49,393
+Quand les institutions formelles refusent de
+le faire, et je dis refuser
+
+936
+00:43:49,393 --> 00:43:52,396
+parce qu’elles refusent catégoriquement de le
+faire.
+
+937
+00:43:53,464 --> 00:43:58,369
+J’ai 54 ans, et je me souviens de l’époque où
+l’histoire des Noirs n’avait pas un mois.
+
+938
+00:43:58,535 --> 00:44:03,407
+C’était une journée et j’étais à l’école
+secondaire et David Wood a commencé ça.
+
+939
+00:44:03,641 --> 00:44:06,176
+C’était la Journée de l’Histoire des Noirs,
+puis c’est devenu la Semaine de
+
+940
+00:44:06,176 --> 00:44:07,444
+l’Histoire des Noirs.
+
+941
+00:44:08,012 --> 00:44:09,146
+Pas de semaine.
+
+942
+00:44:09,146 --> 00:44:10,314
+Oui, on n’a qu’une semaine.
+
+943
+00:44:10,314 --> 00:44:12,082
+Nous devions mériter ce mois.
+
+944
+00:44:12,082 --> 00:44:13,984
+Et ainsi commença la journée.
+
+945
+00:44:13,984 --> 00:44:16,587
+Et en fait, je crois que Wendi en faisait
+partie aussi.
+
+946
+00:44:16,587 --> 00:44:19,390
+Je peux me tromper, mais je suis presque sûr
+que vous l’aviez aussi.
+
+947
+00:44:19,390 --> 00:44:21,592
+Ça a commencé comme la Journée de l’Histoire
+des Noirs, puis on a eu une
+
+948
+00:44:21,592 --> 00:44:22,693
+semaine.
+
+949
+00:44:22,826 --> 00:44:26,497
+Ce sont les étudiants qui ont réellement
+commencé et poussé cela.
+
+950
+00:44:26,530 --> 00:44:28,232
+Et maintenant, c’est de l’histoire noire.
+
+951
+00:44:28,232 --> 00:44:29,933
+Eh bien, maintenant c’est le Mois du
+patrimoine africain.
+
+952
+00:44:29,933 --> 00:44:31,735
+Je pense que c’est comme ça maintenant. Pour
+moi, c’est toujours le Mois de
+
+953
+00:44:31,735 --> 00:44:32,670
+l’Histoire des Noirs.
+
+954
+00:44:34,004 --> 00:44:35,472
+Ce sera toujours le Mois de l’Histoire des
+Noirs.
+
+955
+00:44:35,472 --> 00:44:39,710
+Mais je crois que j’avais 15, 16 ans quand
+nous avons commencé.
+
+956
+00:44:39,810 --> 00:44:43,681
+L’autre chose aussi, c’est que quand nous
+étions à l’école secondaire, nous l’étions.
+
+957
+00:44:43,914 --> 00:44:46,817
+Et c’est là que je parle du décalage entre les
+communautés autochtones et
+
+958
+00:44:46,817 --> 00:44:48,285
+noires.
+
+959
+00:44:48,719 --> 00:44:51,355
+On nous donnait un fonds, si vous vous
+souvenez, appelé le Negro Fund, et si
+
+960
+00:44:51,355 --> 00:44:52,690
+vous étiez
+
+961
+00:44:52,690 --> 00:44:56,226
+à l’école, on nous donnait le Negro Fund pour
+vos livres, vos vêtements,
+
+962
+00:44:56,226 --> 00:44:59,229
+et pour tout ce dont vous pourriez avoir
+besoin pour l’école secondaire.
+
+963
+00:45:00,164 --> 00:45:02,499
+Aujourd’hui, ils diront que ce fonds n’a
+jamais existé.
+
+964
+00:45:02,499 --> 00:45:05,202
+Oui. C’était oui, oui.
+
+965
+00:45:05,202 --> 00:45:07,004
+Donc c’est une constante.
+
+966
+00:45:07,004 --> 00:45:08,072
+C’est une constante.
+
+967
+00:45:08,072 --> 00:45:11,141
+Mais la communauté autochtone recevait aussi
+ces fonds.
+
+968
+00:45:11,442 --> 00:45:14,878
+Donc tout ce qu’ils nous ont donné, qui était
+le reflet de ce qu’ils leur ont
+
+969
+00:45:14,878 --> 00:45:16,613
+donné, ils l’ont retiré.
+
+970
+00:45:17,381 --> 00:45:20,017
+Si vous regardez bien, si vous regardez à
+nouveau l’histoire, même avec la loi sur
+
+971
+00:45:20,017 --> 00:45:21,351
+les Indiens
+
+972
+00:45:21,351 --> 00:45:24,188
+et la Negro Act, nous sommes les deux seuls
+groupes de personnes à avoir
+
+973
+00:45:24,188 --> 00:45:26,990
+une loi entière construite autour de notre
+culture.
+
+974
+00:45:29,126 --> 00:45:32,196
+Toute notre culture, comme tout, ce que nous
+pouvons faire, ce que nous ne
+
+975
+00:45:32,196 --> 00:45:33,731
+pouvons pas faire, où nous pouvons aller.
+
+976
+00:45:33,797 --> 00:45:35,599
+Tout a été construit autour de ça. D’accord.
+
+977
+00:45:35,599 --> 00:45:38,235
+Beaucoup de personnes à la peau brune, ou de
+femmes autochtones
+
+978
+00:45:38,235 --> 00:45:39,570
+qui épousaient
+
+979
+00:45:39,570 --> 00:45:42,239
+des personnes à la peau brune, relevaient du
+Negro Act, plus
+
+980
+00:45:42,239 --> 00:45:43,574
+restrictif encore que
+
+981
+00:45:43,574 --> 00:45:46,610
+la Loi sur les Indiens, qui est déjà très
+restrictive.
+
+982
+00:45:48,979 --> 00:45:49,446
+N’est-ce pas?
+
+983
+00:45:49,446 --> 00:45:53,417
+Donc, quand vous regardez les registres de
+recensement,
+
+984
+00:45:53,417 --> 00:45:57,421
+quand vous regardez l’histoire, puis les lois
+en place,
+
+985
+00:45:57,421 --> 00:46:00,691
+Certains d’entre nous ont une
+
+986
+00:46:00,691 --> 00:46:03,694
+ascendance majoritairement autochtone.
+D’autres
+
+987
+00:46:03,727 --> 00:46:07,731
+avaient aussi cette ascendance, puis ont été
+reclassés.
+
+988
+00:46:09,600 --> 00:46:10,100
+Oui.
+
+989
+00:46:10,100 --> 00:46:11,702
+D’accord.
+
+990
+00:46:11,702 --> 00:46:16,940
+Et bien sûr, Jesse va se fâcher : nous allons
+conclure.
+
+991
+00:46:19,777 --> 00:46:22,346
+Je vais donc conclure en disant que, dans
+certaines de nos
+
+992
+00:46:22,346 --> 00:46:24,948
+familles, ces histoires ne sont pas
+
+993
+00:46:25,115 --> 00:46:26,884
+simplement liées. Elles
+
+994
+00:46:26,884 --> 00:46:29,419
+sont inséparables. Les rivières peuvent
+prendre leur source à différents
+
+995
+00:46:29,419 --> 00:46:30,721
+endroits, mais là
+
+996
+00:46:30,721 --> 00:46:33,724
+où elles se rencontrent, elles font partie
+d’une histoire plus vaste.
+
+997
+00:46:33,891 --> 00:46:36,460
+Et cette histoire mérite d’être racontée.
+
+998
+00:46:36,460 --> 00:46:38,529
+Nous allons donc nous arrêter là. [Passage
+incertain.]
+
+999
+00:46:38,529 --> 00:46:39,096
+Merci.
