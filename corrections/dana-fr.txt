@@ -1,0 +1,83 @@
+@source=dana-fr.srt
+@sha1=247177e18044ad1bef81e50c5eb4150fd195ec97
+@cues=453
+@output=corrected/dana-fr.srt
+~|Je n’ai jamais fait du DJ devant des gens auparavant. => Je n’avais encore jamais fait de DJ devant des gens.
+~|Yet Leave Traces remix in the diaspora. => Yet Leave Traces: Remix in the Diaspora.
+~|Ça continue. => Ça marche.
+3|donc cette chanson est tellement cool|Donc cette chanson est tellement cool de Manu Dibango // est sortie en 1972, et je crois que j’avais environ 5 ou 6 ans ou quelque // chose comme ça.
+~|Donnez-moi votre avis, ma sœur s’en souvient ou pas. => Je ne suis pas sûre que ma sœur s’en souvienne.
+4|et finalement, j’ai trouvé un nom|Et finalement, j’ai trouvé un nom pour la danse que je faisais : elle s’appelait « shake », // et je n’ai jamais vraiment compris pourquoi j’avais eu cette idée, mais je // me // souviens que j’avais l’habitude de [expression incertaine] Lily.
+~|au centre de mouches => au [lieu incertain]
+~|On avait un Emax allumé et tout le but, c’était le disque, écouter la musique. => On avait [passage incertain] allumé, et tout le but, c’était [passage incertain] : écouter la musique.
+~|mon jeune oreille => ma jeune oreille
+2|et j’ai trouvé ça vraiment intéressant|Et j’ai trouvé ça vraiment intéressant, premièrement, // d’avoir choisi de nommer la danse et de me
+~|pour toi => pour vous
+~|Notre père était « Je suis désolé, je dis notre père parce que tu es là. » => Notre père était— je suis désolée, je dis « notre père » parce que tu es là.
+~|Mais le Texas, c’est mon père. => Mais, techniquement, c’est mon père.
+2|et une gamme allant de son james brown|Et il y en avait de toutes sortes, de son préféré, James Brown, à Stevie // Wonder, et à mon préféré, les Jackson 5.
+~|au-dessus du Jackson à 100 %. => au sujet des Jackson 5 — à 100 %.
+~|donc ce que je disais tenait bon. => donc ce que je disais— attends.
+3|et nous passions nos samedis|Et nous passions nos samedis après-midis après American Bandstand à // regarder « le voyage le plus branché d’Amérique », Soul Train, pendant qu’ils faisaient la // ligne de danse du Soul Train.
+~|créée et hébergée par Don => créée et animée par Don
+~|Je suis devenu musicien => Je suis devenue musicienne
+~|de redevenir musicien => de redevenir musicienne
+~|en DJING, => en faisant du DJ,
+2|donc je vais juste dire un peu plus la|Donc je vais juste jouer un peu plus de // musique avant de préparer la suite.
+~|Ça avait un peu de dedans, => [Extrait d’entrevue; transcription peu fiable] Ça avait un peu de dedans,
+~|et c’était Melia Dolly, qui n’était pas sa fille, Mary. => et c’était Amelia Dawley— c’est sa fille, Mary.
+4|à un moment donné, turner|À un moment donné, Turner, qui était professeur, a fait écouter // l’enregistrement dans sa classe, et l’un de ses étudiants, // qui venait de Sierra Leone, l’a reconnu et a dit : « Oh, c’est la langue // maternelle, le mende. »
+~|cherché autour de Leon => cherché partout en Sierra Leone
+~|Et ils ont essayé de ne trouver personne jusqu’à ce qu’ils => Et ils ont essayé, sans trouver personne, jusqu’à ce qu’ils
+~|cette femme qui l’a reconnu. => cette femme qui l’a reconnue.
+~|c’est un enterrement pour lui. => c’est un hymne funèbre.
+~|mon truc avec Soul McCoy => mon truc avec « Soul Makossa »
+~|Ça s’appelle et c’est un rythme trois, => Ça s’appelle [nom incertain] et c’est un rythme trois,
+~|Je vais ralentir? => Je vais trop lentement?
+~|j’aime utiliser l’échantillonnage de mots. => j’aime utiliser le mot « échantillonnage ».
+~|on frappe dans le. => on arrive dans le…
+~|El Mama a dit de te mettre KO. => « Mama Said Knock You Out », de LL.
+4|et c’était clyde double field|Et c’était Clyde Stubblefield qui était le batteur dessus, et ce // gars-là disait— je trouve que l’échantillonnage relève de l’archivage, // et je soupçonne, je ne sais pas, beaucoup de choses ne sont pas écrites, mais je crois que // l’archivage est venu—
+~|Clyde Stover Field => Clyde Stubblefield
+~|j’ai une issue. => j’ai un problème.
+~|Désolé. C’est ma tête? => Désolée. C’est ma tête?
+2|oui. alors continuons juste à jouer|Oui. Alors continuons juste à jouer « Funky Drummer », si // je peux.
+~|c’est un Kurtis Blow qui est => c’est— Kurtis Blow est
+~|Mais le backtest parle toujours du prélèvement. => Mais pour revenir à— je parle toujours de l’échantillonnage.
+~|Pourquoi j’ai montré ça Je => Pourquoi j’ai montré ça ? Je
+~|les B-Boys new-yorkais, les filles B. => les B-boys et B-girls de New York.
+~|ça s’appelle North Rejoice. => ça s’appelle North Rejoice [titre incertain].
+2|et il s’agit de l’autonomie du nord du nigeria|Et il s’agit du Nord du Nigeria, autonome— de l’accession // à l’autonomie gouvernementale.
+2|et c’est simplement la façon dont le|Et c’est simplement le cipher, le cercle, // qui est toujours la façon dont ils interagissent et réagissent.
+3|la réponse à l’appel vient de la diaspora|L’appel et la réponse— ça vient de la diaspora, et du // fait que le danseur est bas, près du sol, et fait des // mouvements vraiment acrobatiques.
+4|et j’ai découvert ce truc|Et j’ai découvert ce truc, // issu de la philosophie yoruba, // et ça s’appelle la « fraîcheur mystique » (mystical coolness), c’est // l’itutu, et c’est une question de calme et de sang-froid sous pression.
+~|Et beaucoup de défaillances, quand ils font ça, => Et beaucoup de breakdanseurs, quand ils font ça,
+~|Et ainsi l’histoire tourne autour de la house => Et voici ce qu’on raconte sur la house
+~|Est-ce que, => C’est que,
+~|le travail venait d’un club => le mot venait d’un club
+~|où Frankie Knuckles jouait un résident, => où Frankie Knuckles était DJ résident,
+~|Et beaucoup de clients de club => Et beaucoup de clubbeurs
+~|ils l’ont raccourci en maison. => ils l’ont raccourci en « house ».
+~|Donc ça ne vient pas de A, => Donc ça ne vient pas d’un—
+~|Donc ils exposent à la maison, hein. => Donc ils l’ont raccourci en « house », hein.
+~|et alors, comment la musique est-elle née => et alors, comment la house music est-elle née
+~|Ils ont créé une salle de bal, => Ils ont créé le ballroom,
+~|une mère au foyer, un père au foyer. => une « house mother » (mère de la maison) et un « house father » (père de la maison).
+2|des maisons, ils vivaient soit dans la|des maisons, ils vivaient soit dans la rue, soit chez eux, où on // ne les acceptait pas dans leur mode de vie.
+~|c’était un modèle d’expression. => c’était un mode d’expression.
+~|la fraîcheur Euro Europa avec l’E2, => l’itutu, cette fraîcheur,
+~|se disputaient la vérité, pour imiter. => se disputaient le « realness », à qui imiterait le mieux.
+~|la vérité, peu importe. => le « realness », peu importe.
+~|Donc je veux juste que cette pièce, un peu plus longue. => Donc je veux juste jouer ce morceau un peu plus longtemps.
+~|Ils ont presque fini, les gars. => J’ai presque fini, les gars.
+~|Bon, donc le maquillage était un chant => Bon, donc « Makossa » était— ce chant
+2|et cette chanson voulait lancer quelque|Et cette chanson, « Wanna Be Startin’ Somethin’ », sur Thriller, avec Quincy Jones comme // producteur.
+~|je suis déçu que => je suis déçue que
+~|est bouilli, qui possède la trace. => est [passage incertain], qui possède la trace.
+3|eh bien, j’ai échantillonné du textile|Eh bien, j’ai échantillonné du textile dans ce projet où j’ai pris // un tas de— la qualité n’est pas la meilleure, mais c’est bien mieux en // petit format.
+2|y a-t-il environ un par un pouce|Elles mesurent environ un pouce sur un pouce. Là, ça fait environ deux pouces— 20 // pouces de large.
+~|Et je les ai tous revendus ensemble pour créer une boule à => Et je les ai tous cousus ensemble pour créer une boule à
+~|une boule à disquettes miroir qui disperse des => une boule disco à miroirs qui disperse des
+~|La mine se ramasse => La mienne rassemble
+~|Des fragments de vie vécue. Alors. => des fragments de vie vécue. Alors.
+~|au moins je suis sorti. => au moins je suis sortie.
