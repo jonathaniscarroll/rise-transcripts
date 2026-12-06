@@ -1,0 +1,3442 @@
+﻿1
+00:00:08,541 --> 00:00:10,543
+I had
+every intention to have a presentation,
+
+2
+00:00:10,543 --> 00:00:15,715
+but actually, not having a presentation
+is a good exercise because it's
+
+3
+00:00:15,715 --> 00:00:18,852
+going to make it a conversation
+more conversational, at least.
+
+4
+00:00:18,852 --> 00:00:20,620
+Which is exactly my goal.
+
+5
+00:00:20,620 --> 00:00:26,226
+I usually hate the settings of of being,
+like, the holder of knowledge
+
+6
+00:00:26,226 --> 00:00:30,463
+who talks to the audience
+was passively receiving knowledge.
+
+7
+00:00:30,730 --> 00:00:34,134
+So we're going to break the rules
+a little bit,
+
+8
+00:00:34,134 --> 00:00:37,670
+and I would like to make it a conversation
+as much as possible.
+
+9
+00:00:37,670 --> 00:00:40,740
+So don't hesitate to share questions
+
+10
+00:00:40,740 --> 00:00:43,743
+experiences if that resonates with you.
+
+11
+00:00:44,477 --> 00:00:47,547
+So I submitted an article
+
+12
+00:00:47,614 --> 00:00:52,652
+for this edition of that,
+and I'm going to quickly talk about it,
+
+13
+00:00:52,652 --> 00:00:55,688
+but actually
+I'm going to hijack my own presentation
+
+14
+00:00:56,089 --> 00:00:59,793
+to not so much talk about the article,
+but much about the context
+
+15
+00:00:59,826 --> 00:01:04,030
+that led to the way I wrote the article,
+the way it was written,
+
+16
+00:01:04,130 --> 00:01:08,735
+and that connects to the work
+and the thought process that I'm actually
+
+17
+00:01:08,735 --> 00:01:14,140
+in the middle of, which is the concept of
+the decolonial encryption.
+
+18
+00:01:14,707 --> 00:01:17,911
+But I will get into more details about it
+later.
+
+19
+00:01:17,911 --> 00:01:21,247
+And first, let me tell you
+about the article and how it came about.
+
+20
+00:01:21,314 --> 00:01:25,051
+So last year I applied for the first time
+
+21
+00:01:25,418 --> 00:01:29,155
+to for a residency in Basse-Terre,
+
+22
+00:01:29,355 --> 00:01:32,559
+which is the administrative capital
+
+23
+00:01:32,592 --> 00:01:35,829
+of Guadeloupe, which is where I'm from,
+
+24
+00:01:37,063 --> 00:01:38,998
+among other places that I'm from.
+
+25
+00:01:38,998 --> 00:01:44,571
+But yeah, which is the place
+where I feel connected to the most.
+
+26
+00:01:44,838 --> 00:01:47,941
+And, so this was this was a residency
+
+27
+00:01:47,941 --> 00:01:52,912
+that was organized by administration,
+and it was meant to be
+
+28
+00:01:52,912 --> 00:01:56,182
+either artistic residency
+or a writing residency.
+
+29
+00:01:56,749 --> 00:02:00,253
+And within that context,
+I wanted to explore
+
+30
+00:02:00,587 --> 00:02:04,290
+my proposal was to explore the idea of
+
+31
+00:02:05,024 --> 00:02:07,861
+what is the role of a colonial capital,
+
+32
+00:02:07,861 --> 00:02:10,864
+how to decolonize a colonial capital.
+
+33
+00:02:11,197 --> 00:02:14,167
+Because, for context,
+the city of Basse-Terre is
+
+34
+00:02:14,434 --> 00:02:17,270
+the administrative capital of Guadeloupe.
+
+35
+00:02:17,270 --> 00:02:21,207
+But if we want to envisage to think
+
+36
+00:02:21,207 --> 00:02:24,978
+about decolonized Guadeloupe,
+decolonized territory,
+
+37
+00:02:25,512 --> 00:02:30,216
+decolonized island in the Caribbean,
+what becomes of its colonial capital?
+
+38
+00:02:30,517 --> 00:02:32,352
+Do we still keep it as a capital,
+
+39
+00:02:32,352 --> 00:02:35,955
+and does it even mean
+what is the meaning of a capital?
+
+40
+00:02:35,989 --> 00:02:41,461
+If we try to think of a post-colonial
+or a colonial society?
+
+41
+00:02:41,661 --> 00:02:44,664
+So the work that I was
+
+42
+00:02:44,664 --> 00:02:47,667
+trying to do is first to identify
+
+43
+00:02:47,700 --> 00:02:52,071
+all the ways in which Basse-Terre,
+which really clings on
+
+44
+00:02:52,071 --> 00:02:55,108
+to its status of capital,
+because a little bit more context,
+
+45
+00:02:55,141 --> 00:02:59,379
+Basse-Terre is not the the most populated
+city in Guadeloupe.
+
+46
+00:02:59,412 --> 00:03:02,248
+It's no longer
+the economic center of Guadeloupe.
+
+47
+00:03:02,248 --> 00:03:06,953
+It basically lost everything,
+every status that it once had.
+
+48
+00:03:07,353 --> 00:03:11,624
+All it has left is this official label
+of the capital, right?
+
+49
+00:03:11,658 --> 00:03:15,595
+So how do you build
+your identity as a city?
+
+50
+00:03:16,596 --> 00:03:19,732
+If you
+were to remove the colonial aspect of it?
+
+51
+00:03:19,832 --> 00:03:22,535
+And so that's the question
+that I wanted to explore.
+
+52
+00:03:22,535 --> 00:03:26,806
+And that was for 
+a also research residency.
+
+53
+00:03:26,806 --> 00:03:28,775
+So I didn't
+necessarily have all the answers,
+
+54
+00:03:28,775 --> 00:03:30,310
+although I felt I had some answers.
+
+55
+00:03:30,310 --> 00:03:33,346
+But apparently when you do an application,
+you need to pretend that you don't
+
+56
+00:03:33,346 --> 00:03:36,349
+have the answers, 
+which is something that I've
+
+57
+00:03:37,417 --> 00:03:39,352
+and I hate that.
+
+58
+00:03:39,352 --> 00:03:43,256
+But anyway, that was that was my first
+and also last application for,
+
+59
+00:03:43,256 --> 00:03:44,624
+for this kind of, of process.
+
+60
+00:03:44,624 --> 00:03:49,262
+And I know that in the future I probably
+should get used to doing those things.
+
+61
+00:03:49,262 --> 00:03:52,131
+So that's why having you all in
+the room is very useful,
+
+62
+00:03:52,131 --> 00:03:56,035
+because I'm sure you're going to be able
+to to give me some tips on how to pretend
+
+63
+00:03:56,035 --> 00:03:58,037
+to be doing research on something
+where you think
+
+64
+00:03:58,037 --> 00:03:59,372
+you already have the answers anyway.
+
+65
+00:03:59,372 --> 00:04:04,143
+But yeah, so that was the idea. And,
+
+66
+00:04:05,812 --> 00:04:07,046
+that was a failure.
+
+67
+00:04:07,046 --> 00:04:08,314
+My application.
+
+68
+00:04:08,314 --> 00:04:12,018
+And I'm sure if you do that all the time,
+this is no big deal.
+
+69
+00:04:12,018 --> 00:04:14,220
+But that was my first
+and only application.
+
+70
+00:04:14,220 --> 00:04:18,091
+So that was a little bit of a
+of a learning curve.
+
+71
+00:04:18,091 --> 00:04:20,660
+Partly because I missed the deadline.
+
+72
+00:04:20,660 --> 00:04:23,663
+So. Because.
+
+73
+00:04:24,130 --> 00:04:27,133
+You know, I'm not.
+
+74
+00:04:28,034 --> 00:04:31,571
+I cannot fully blame,
+you know, colonial repression on that.
+
+75
+00:04:31,871 --> 00:04:33,206
+I have to admit.
+
+76
+00:04:33,206 --> 00:04:36,542
+But I missed the deadline by six hours.
+
+77
+00:04:36,542 --> 00:04:39,012
+And when I spoke to other people,
+they told me,
+
+78
+00:04:39,012 --> 00:04:40,513
+this is nothing you could have.
+
+79
+00:04:40,513 --> 00:04:43,349
+You could have asked for an extension.
+I'm sure there would have been.
+
+80
+00:04:43,349 --> 00:04:46,452
+Which I did for for this
+this article actually.
+
+81
+00:04:47,420 --> 00:04:50,890
+But that's also an example of someone
+who's so not used to navigating
+
+82
+00:04:50,890 --> 00:04:55,428
+this kind of administrative
+and things that I didn't know.
+
+83
+00:04:55,428 --> 00:04:58,431
+So I felt bad, I felt terrible,
+I submitted,
+
+84
+00:04:58,464 --> 00:05:00,300
+I missed the deadline by a few hours.
+
+85
+00:05:00,300 --> 00:05:02,268
+I blame it on ADHD.
+
+86
+00:05:02,268 --> 00:05:05,972
+And so yeah,
+that was not a good experience
+
+87
+00:05:05,972 --> 00:05:09,809
+because I'm pretty sure that they didn't
+even open the the file
+
+88
+00:05:09,809 --> 00:05:11,778
+that my application
+that I ended up sending.
+
+89
+00:05:11,778 --> 00:05:15,848
+So I went through a few weeks of feeling
+quite bad,
+
+90
+00:05:15,848 --> 00:05:19,886
+also
+because I had pulled a lot of myself.
+
+91
+00:05:20,053 --> 00:05:24,290
+My because this,
+this is part of a personal journey
+
+92
+00:05:24,290 --> 00:05:29,629
+where I want to reconnect with my roots,
+rebuild a sense of of community,
+
+93
+00:05:29,629 --> 00:05:32,832
+of belonging to a community,
+to an identity, to a territory,
+
+94
+00:05:32,832 --> 00:05:35,902
+to a land, to history as well.
+
+95
+00:05:35,902 --> 00:05:42,809
+So there was a lot of things that are
+very deep to, to me in that application.
+
+96
+00:05:42,809 --> 00:05:46,913
+So the fact that it was probably
+not even ever opened by by the person
+
+97
+00:05:46,913 --> 00:05:51,584
+in charge, that felt a little bit,
+that stung a little bit.
+
+98
+00:05:51,951 --> 00:05:54,854
+Turns out that from everything
+I've heard since then,
+
+99
+00:05:54,854 --> 00:05:56,823
+it was probably a blessing in disguise.
+
+100
+00:05:56,823 --> 00:05:58,591
+A friend of mine even said,
+
+101
+00:05:58,591 --> 00:06:00,993
+yeah, it's probably the ancestors
+who were looking out for you.
+
+102
+00:06:00,993 --> 00:06:05,531
+Because apparently, I mean,
+I don't want to talk too much here, but,
+
+103
+00:06:05,598 --> 00:06:07,266
+yeah, apparently it was a mess. It's.
+
+104
+00:06:07,266 --> 00:06:09,168
+This whole thing is a mess where
+
+105
+00:06:10,703 --> 00:06:11,304
+the people
+
+106
+00:06:11,304 --> 00:06:14,407
+who did get the residency,
+there was some.
+
+107
+00:06:14,407 --> 00:06:15,508
+Yeah.
+
+108
+00:06:15,508 --> 00:06:19,479
+Not not great stories about
+the organization, but so, ironically,
+
+109
+00:06:19,579 --> 00:06:21,381
+I also realized that some of the things
+
+110
+00:06:21,381 --> 00:06:25,651
+that I was proposing, suggesting
+the work that I wanted to do and belongs
+
+111
+00:06:25,651 --> 00:06:29,756
+to me, was very challenging
+to the very institution
+
+112
+00:06:29,756 --> 00:06:34,293
+that was supposed to to be the judge of,
+of the value of, of my proposal.
+
+113
+00:06:34,427 --> 00:06:35,928
+So I didn't know that.
+
+114
+00:06:35,928 --> 00:06:38,998
+But yeah, it turns out that I was yeah,
+pretty much
+
+115
+00:06:39,031 --> 00:06:42,535
+suggesting
+something that would be, would be.
+
+116
+00:06:42,568 --> 00:06:44,370
+Yeah, a little bit too challenging.
+
+117
+00:06:44,370 --> 00:06:48,975
+Anyway, so I had this failed application
+that was very dear to me
+
+118
+00:06:48,975 --> 00:06:52,812
+and that I still wanted,
+I wanted it to become something still.
+
+119
+00:06:52,812 --> 00:06:57,049
+And then came the opportunity to submit,
+
+120
+00:06:57,049 --> 00:07:02,622
+a second article for Minority Acts
+because full disclosure,
+
+121
+00:07:02,622 --> 00:07:06,325
+I was already published last year,
+but not by myself.
+
+122
+00:07:06,325 --> 00:07:11,330
+I was with my colleagues and friends,
+Pauline and Lawrence McCabe.
+
+123
+00:07:11,397 --> 00:07:15,134
+So we there was a three
+three people article last year.
+
+124
+00:07:15,134 --> 00:07:16,736
+This time I went solo.
+
+125
+00:07:16,736 --> 00:07:21,741
+And so I wanted to do something
+and I thought, this is a good opportunity
+
+126
+00:07:21,741 --> 00:07:26,612
+to actually reuse the my proposal
+and turn it into an article.
+
+127
+00:07:26,813 --> 00:07:30,850
+But then I was facing a dilemma
+because how did I turn?
+
+128
+00:07:30,917 --> 00:07:33,619
+How could I turn a failed
+
+129
+00:07:34,687 --> 00:07:36,422
+a colonial administrative
+
+130
+00:07:36,422 --> 00:07:40,726
+application or application
+for something very, very institutional,
+
+131
+00:07:40,726 --> 00:07:45,331
+very administrative
+and turned it into storytelling?
+
+132
+00:07:45,331 --> 00:07:49,068
+Because initially that was not meant to be
+a story, but I wanted to tell a story.
+
+133
+00:07:49,635 --> 00:07:54,574
+And the way I did
+it is through the encryption.
+
+134
+00:07:55,374 --> 00:07:58,144
+So what is decolonial encryption?
+
+135
+00:07:58,144 --> 00:08:01,147
+It's intentionally making
+
+136
+00:08:01,347 --> 00:08:05,718
+a, a piece of, of, of art,
+of writing a piece of knowledge,
+
+137
+00:08:06,185 --> 00:08:12,091
+intentionally making it obscure to the
+people who may not be,
+
+138
+00:08:12,091 --> 00:08:17,230
+who are not ready or who are not deserving
+of getting that knowledge.
+
+139
+00:08:17,530 --> 00:08:20,533
+So decolonial encryption
+
+140
+00:08:20,666 --> 00:08:24,237
+is something that all of us in this room,
+I'm sure,
+
+141
+00:08:24,370 --> 00:08:28,941
+have already practice
+unknowingly or knowingly.
+
+142
+00:08:30,309 --> 00:08:33,312
+And it goes against the,
+
+143
+00:08:33,446 --> 00:08:36,415
+the, the context
+and the society that we live in.
+
+144
+00:08:36,415 --> 00:08:39,652
+Because what happens with knowledge
+in our current society,
+
+145
+00:08:39,819 --> 00:08:43,623
+we are moving in the direction
+where all knowledge is assumed
+
+146
+00:08:43,623 --> 00:08:48,861
+to be universal
+or is meant to be accessible by everyone.
+
+147
+00:08:49,829 --> 00:08:52,832
+So we have a translation AI
+
+148
+00:08:52,999 --> 00:08:56,869
+some some of you may be using it right
+now, and it's it's
+
+149
+00:08:56,869 --> 00:09:01,774
+great in the sense that now virtually
+all knowledge is accessible to everyone.
+
+150
+00:09:02,208 --> 00:09:07,513
+So that means we
+we are more uniquely connected together.
+
+151
+00:09:07,513 --> 00:09:10,383
+We understand each other.
+There's no more exploitation.
+
+152
+00:09:10,383 --> 00:09:12,852
+There's no no, of course
+that's not what's happening.
+
+153
+00:09:12,852 --> 00:09:13,753
+Right?
+
+154
+00:09:13,753 --> 00:09:18,024
+Because what happens
+when whenever something is universal,
+
+155
+00:09:18,558 --> 00:09:19,659
+what does that mean?
+
+156
+00:09:19,659 --> 00:09:21,894
+Who gets to appropriated?
+
+157
+00:09:21,894 --> 00:09:23,095
+Who gets to benefit from it?
+
+158
+00:09:23,095 --> 00:09:25,464
+It's people who already have more power.
+
+159
+00:09:25,464 --> 00:09:27,867
+It's people who already belong
+to the dominant group.
+
+160
+00:09:27,867 --> 00:09:32,071
+They have access to everything
+but people who are marginalized.
+
+161
+00:09:32,104 --> 00:09:35,107
+Does that mean
+does that open up more doors for them?
+
+162
+00:09:35,174 --> 00:09:36,375
+Very rarely.
+
+163
+00:09:36,375 --> 00:09:37,810
+It it usually is.
+
+164
+00:09:37,810 --> 00:09:41,581
+It creates more channels
+to be exploited, to be extracted from.
+
+165
+00:09:41,581 --> 00:09:46,886
+So knowledge in in a world
+where all knowledge is accessible,
+
+166
+00:09:47,153 --> 00:09:52,191
+that means that the oppressors
+and the dominant group has access to
+
+167
+00:09:52,291 --> 00:09:55,294
+what ever it wants for its own,
+
+168
+00:09:55,294 --> 00:09:59,599
+for its own purposes,
+but so that that means
+
+169
+00:09:59,632 --> 00:10:03,836
+amplifying the relationships of extraction
+and domination.
+
+170
+00:10:03,903 --> 00:10:06,906
+So what if we reversed that?
+
+171
+00:10:06,973 --> 00:10:11,010
+And this is this is something an idea
+that I, that I love to, to explore.
+
+172
+00:10:11,277 --> 00:10:14,513
+It's all the ways
+in which we are making our knowledge
+
+173
+00:10:15,214 --> 00:10:20,019
+less accessible to the oppressor,
+less accessible to the people who
+
+174
+00:10:20,620 --> 00:10:24,790
+if it if it ends up in the wrong hands,
+it can become dangerous,
+
+175
+00:10:24,957 --> 00:10:28,127
+it can become exploitative,
+it can become extractive,
+
+176
+00:10:28,327 --> 00:10:33,666
+or it's already extractive
+and and it can be weaponized against us.
+
+177
+00:10:33,899 --> 00:10:35,668
+So this is what happens all the time.
+
+178
+00:10:35,668 --> 00:10:39,772
+And actually throughout history,
+marginalized people, marginalized
+
+179
+00:10:39,772 --> 00:10:44,010
+communities, and experiences
+have always developed ways
+
+180
+00:10:44,343 --> 00:10:49,515
+to sort of gatekeepers,
+gatekeeping their knowledge, and,
+
+181
+00:10:49,548 --> 00:10:53,152
+and access to their knowledge
+and the benefits of their knowledge.
+
+182
+00:10:53,252 --> 00:10:56,656
+So we have the examples of languages
+like Creole,
+
+183
+00:10:57,423 --> 00:11:00,059
+which is very often presented as.
+
+184
+00:11:00,059 --> 00:11:03,696
+Oh, it's a wonderful hybrid
+between the language of the
+
+185
+00:11:03,696 --> 00:11:06,932
+the colonizers
+and the language of the formerly enslaved.
+
+186
+00:11:06,966 --> 00:11:09,035
+But I like to show the other side of it.
+
+187
+00:11:09,035 --> 00:11:14,106
+It's also a way for the formerly enslaved
+to communicate amongst each other
+
+188
+00:11:14,373 --> 00:11:18,010
+without being understood by the colonizer,
+by the settler colonizers.
+
+189
+00:11:18,010 --> 00:11:22,381
+So it is also a way of making it
+less accessible,
+
+190
+00:11:22,415 --> 00:11:26,786
+less palatable to, to the,
+to the white man, to the oppressor.
+
+191
+00:11:26,886 --> 00:11:29,588
+So the example of Creole is an example.
+
+192
+00:11:31,023 --> 00:11:32,892
+And there are many other ways
+
+193
+00:11:32,892 --> 00:11:37,730
+in which 
+we make knowledge less accessible.
+
+194
+00:11:37,830 --> 00:11:40,633
+If you look at shamanic practices
+around the world.
+
+195
+00:11:40,633 --> 00:11:44,070
+Very often there's this idea of
+
+196
+00:11:45,371 --> 00:11:50,309
+you need the appropriate training,
+you need the appropriate
+
+197
+00:11:50,543 --> 00:11:53,546
+you need to be ready
+to receive certain knowledge
+
+198
+00:11:53,612 --> 00:11:57,783
+and to be able to practice
+certain rituals,
+
+199
+00:11:57,783 --> 00:12:02,288
+or to communicate with certain worlds
+or to enter certain worlds.
+
+200
+00:12:02,455 --> 00:12:04,090
+It's not open to anyone.
+
+201
+00:12:04,090 --> 00:12:05,858
+You need to have been trained for it.
+
+202
+00:12:05,858 --> 00:12:11,063
+You need to go through a journey,
+and only then you deserve.
+
+203
+00:12:11,864 --> 00:12:15,701
+And you are responsible enough
+to have access to knowledge.
+
+204
+00:12:15,901 --> 00:12:20,005
+And so there's this idea in in populations
+
+205
+00:12:20,005 --> 00:12:24,510
+and in indigeneity in general,
+that knowledge is a responsibility
+
+206
+00:12:25,611 --> 00:12:30,449
+rather than a right, or as it is today
+in our current society, a currency.
+
+207
+00:12:30,750 --> 00:12:33,953
+Knowledge as it is used today is currency.
+
+208
+00:12:33,953 --> 00:12:37,957
+So that means that people can hold
+it, people can steal it,
+
+209
+00:12:38,190 --> 00:12:41,727
+people can extract it, can exploit it.
+
+210
+00:12:41,894 --> 00:12:45,030
+But knowledge
+shouldn't be just a currency.
+
+211
+00:12:45,064 --> 00:12:47,500
+It should be also a responsibility.
+
+212
+00:12:47,500 --> 00:12:51,270
+So instead of owners of knowledge
+or holders of knowledge,
+
+213
+00:12:51,637 --> 00:12:55,341
+I'd like to see knowledge
+as something that you shepherd, something
+
+214
+00:12:55,341 --> 00:12:58,778
+that you you have, you have been trained,
+you are deserving of,
+
+215
+00:12:58,778 --> 00:13:02,348
+and you are capable
+of shepherding, hosting,
+
+216
+00:13:02,515 --> 00:13:06,018
+and something that you can
+then share in a responsible way.
+
+217
+00:13:06,051 --> 00:13:09,455
+Because knowledge
+without responsibility can become
+
+218
+00:13:09,455 --> 00:13:13,292
+dangerous,
+can become a tool of oppression.
+
+219
+00:13:13,726 --> 00:13:17,229
+So how did I do that
+in that specific article?
+
+220
+00:13:17,229 --> 00:13:18,697
+Going back to to it.
+
+221
+00:13:18,697 --> 00:13:21,700
+So I took this very Western
+
+222
+00:13:21,700 --> 00:13:25,070
+scientific proposal and text
+
+223
+00:13:25,137 --> 00:13:30,309
+which talked a lot about, 
+vehicle theory, eyesight.
+
+224
+00:13:30,342 --> 00:13:32,411
+Bourdieu in that text.
+
+225
+00:13:32,411 --> 00:13:35,514
+And I talk about architecture
+because my background is in architecture.
+
+226
+00:13:35,514 --> 00:13:38,818
+So it's very Western in a sense.
+
+227
+00:13:39,018 --> 00:13:42,421
+But I added to it
+something a little bit more.
+
+228
+00:13:42,788 --> 00:13:49,028
+The white man would say mystical,
+something that is a decolonial aspect,
+
+229
+00:13:49,028 --> 00:13:53,499
+to make it intentionally unpalatable
+to people who are not receptive
+
+230
+00:13:53,532 --> 00:13:56,702
+and open to other cosmologies.
+
+231
+00:13:56,735 --> 00:14:00,739
+Non non-Christian,
+non-Western, nonwhite cosmologies.
+
+232
+00:14:01,106 --> 00:14:03,976
+And so I,
+
+233
+00:14:03,976 --> 00:14:08,514
+I use a don't like the term using,
+but I use the, the,
+
+234
+00:14:08,614 --> 00:14:12,451
+the concept of of borrowed from
+
+235
+00:14:14,086 --> 00:14:16,155
+cosmogony cosmology,
+
+236
+00:14:16,155 --> 00:14:19,158
+which is the
+
+237
+00:14:20,125 --> 00:14:24,797
+someone who is described
+as the deity of chaos and destruction.
+
+238
+00:14:24,797 --> 00:14:27,533
+But that's, that's
+a Western approach to it.
+
+239
+00:14:27,533 --> 00:14:29,869
+But it's Mabouya.
+
+240
+00:14:29,869 --> 00:14:32,872
+Mabouya, or Maboya.
+
+241
+00:14:33,239 --> 00:14:35,007
+Well,
+
+242
+00:14:35,007 --> 00:14:35,541
+well.
+
+243
+00:14:35,541 --> 00:14:37,610
+Yes, yes.
+
+244
+00:14:37,610 --> 00:14:38,277
+Yeah.
+
+245
+00:14:38,277 --> 00:14:44,049
+But well, because from my research
+and at this probably some Keningau in me,
+
+246
+00:14:44,049 --> 00:14:48,854
+but I do not claim that the
+that the that knowledge
+
+247
+00:14:48,888 --> 00:14:55,494
+that I was not raised in a community
+so to with with the limitation
+
+248
+00:14:55,494 --> 00:14:59,131
+of what I know maybe the the lizard
+
+249
+00:14:59,198 --> 00:15:02,468
+and Mabouya is not the same.
+
+250
+00:15:02,468 --> 00:15:03,836
+It's not the same. Etymology.
+
+251
+00:15:03,836 --> 00:15:06,772
+So they sound alike,
+but it's not exactly the same thing,
+
+252
+00:15:06,772 --> 00:15:08,507
+even though there's probably some.
+
+253
+00:15:08,507 --> 00:15:11,510
+But I was not able to establish
+because that's the first thing
+
+254
+00:15:11,510 --> 00:15:14,013
+I thought as well,
+but apparently it's not sure.
+
+255
+00:15:14,013 --> 00:15:20,052
+So yeah, because we have in in Creole,
+which is, which is a type of lizard,
+
+256
+00:15:20,052 --> 00:15:24,957
+but maybe is usually represented
+as a, as a serpent.
+
+257
+00:15:25,424 --> 00:15:26,458
+As a snake.
+
+258
+00:15:28,661 --> 00:15:29,695
+Yeah.
+
+259
+00:15:29,695 --> 00:15:32,031
+But that was because I was talking about.
+
+260
+00:15:32,031 --> 00:15:34,433
+Yeah. Because.
+
+261
+00:15:34,433 --> 00:15:36,769
+Yeah, yeah, yeah, yeah.
+
+262
+00:15:36,769 --> 00:15:39,772
+This is a conversation. Yeah. Yeah okay.
+
+263
+00:15:40,139 --> 00:15:44,743
+You know, and and I talk about, Mabouya
+
+264
+00:15:45,277 --> 00:15:48,314
+and he told me yes, that has happened,
+
+265
+00:15:48,714 --> 00:15:51,717
+but it's also a lizard.
+
+266
+00:15:51,917 --> 00:15:57,089
+So the, the connection
+between the two of them is not so clear.
+
+267
+00:15:57,222 --> 00:16:01,794
+So and by the way,
+this is a, a black speculation.
+
+268
+00:16:02,061 --> 00:16:03,862
+So you're feeling the dots.
+
+269
+00:16:03,862 --> 00:16:06,865
+So it's, you have the right to really
+
+270
+00:16:08,467 --> 00:16:12,371
+write the story in between
+the squares is yours.
+
+271
+00:16:12,471 --> 00:16:14,740
+Yeah.
+You can fill it with whatever you. Yeah.
+
+272
+00:16:14,740 --> 00:16:15,107
+It's true.
+
+273
+00:16:15,107 --> 00:16:18,110
+And I actually play with that
+because I inserted in the text.
+
+274
+00:16:18,110 --> 00:16:20,813
+So the text I wrote it in French.
+
+275
+00:16:20,813 --> 00:16:23,849
+I'm not used to that because usually
+I write much more in English and French,
+
+276
+00:16:23,849 --> 00:16:25,818
+but the original text
+was written in French.
+
+277
+00:16:25,818 --> 00:16:28,988
+And in it
+I inserted some Creole expressions.
+
+278
+00:16:29,021 --> 00:16:33,625
+And in Creole I use maybe as the term for
+Mabouya.
+
+279
+00:16:33,625 --> 00:16:37,196
+So I do play a little bit about that,
+and I play around this ambiguity.
+
+280
+00:16:37,229 --> 00:16:41,166
+But yeah, I'm not sure whether that's
+we're talking about the same thing,
+
+281
+00:16:41,166 --> 00:16:44,903
+but I thought
+obviously the resemblance is very clear.
+
+282
+00:16:44,903 --> 00:16:46,739
+So yeah, I thought I'd play with that.
+
+283
+00:16:46,739 --> 00:16:47,473
+But yeah.
+
+284
+00:16:47,473 --> 00:16:50,476
+So I start the, the, the text
+
+285
+00:16:50,909 --> 00:16:54,179
+with something that appears to, well,
+that is historical.
+
+286
+00:16:54,346 --> 00:16:59,418
+So which is the eruption of Mont Pelée in
+Martinique in 1902,
+
+287
+00:16:59,651 --> 00:17:03,355
+which completely destroyed the
+then capital of the island
+
+288
+00:17:03,355 --> 00:17:06,692
+and capital of the French Caribbean, which
+was Saint-Pierre.
+
+289
+00:17:07,226 --> 00:17:12,297
+And then I go to Montserrat,
+
+290
+00:17:12,631 --> 00:17:16,468
+which also had an eruption in 1995,
+
+291
+00:17:17,936 --> 00:17:20,105
+97, 95. Yes.
+
+292
+00:17:20,105 --> 00:17:24,510
+And which
+also destroyed the capital of the island.
+
+293
+00:17:25,310 --> 00:17:27,513
+And then I go to Basse-Terre.
+
+294
+00:17:27,513 --> 00:17:32,151
+And this is how I get to Basse-Terre,
+which also is at the, at the foot
+
+295
+00:17:32,151 --> 00:17:35,154
+of, of the volcano in Guadeloupe.
+
+296
+00:17:35,254 --> 00:17:40,392
+And as a, as an analogy
+for the destruction for,
+
+297
+00:17:40,392 --> 00:17:46,532
+for pyroclastic flows that have destroyed
+the cities of Saint-Pierre and Plymouth.
+
+298
+00:17:46,865 --> 00:17:49,968
+I use the analogy of Mabouya
+
+299
+00:17:50,369 --> 00:17:54,106
+as this this kind of destruction.
+
+300
+00:17:54,139 --> 00:17:58,610
+But it's not actually destruction, it's
+simply the it reinstates
+
+301
+00:17:58,877 --> 00:18:01,847
+or it establishes the cyclicality of life.
+
+302
+00:18:02,114 --> 00:18:06,718
+So everything is born, it
+grows, it changes,
+
+303
+00:18:06,752 --> 00:18:09,788
+and then it's it dies or it is destroyed.
+
+304
+00:18:09,788 --> 00:18:11,757
+But life is a cycle anyway.
+
+305
+00:18:11,757 --> 00:18:15,594
+So it's it's a very Western understanding
+and perception
+
+306
+00:18:15,594 --> 00:18:20,432
+to understand Mabouya as, as the, the
+deity of destruction.
+
+307
+00:18:20,466 --> 00:18:23,302
+No, it's also the deity of regeneration.
+
+308
+00:18:23,302 --> 00:18:27,106
+So I present, those factual,
+
+309
+00:18:27,139 --> 00:18:30,209
+historical volcanic eruptions
+
+310
+00:18:30,476 --> 00:18:35,314
+as from from the perspective of the West,
+just pure destruction,
+
+311
+00:18:35,414 --> 00:18:39,818
+but from a calendar
+or decolonial perspective
+
+312
+00:18:40,018 --> 00:18:44,456
+as something that regenerates,
+as an opportunity for regeneration.
+
+313
+00:18:44,490 --> 00:18:49,228
+And I suggest in the text
+that maybe only destroys
+
+314
+00:18:49,661 --> 00:18:54,066
+that which refuses to evolve
+and to be cyclical and to change.
+
+315
+00:18:54,066 --> 00:18:57,970
+So everything that is colonial,
+because coloniality
+
+316
+00:18:57,970 --> 00:19:00,906
+is also working against nature.
+
+317
+00:19:00,906 --> 00:19:04,543
+It's this idea
+that the human is above nature
+
+318
+00:19:04,610 --> 00:19:07,446
+and therefore it is meant to last forever.
+
+319
+00:19:07,446 --> 00:19:10,182
+It's meant to remain the same
+all the time.
+
+320
+00:19:10,182 --> 00:19:11,016
+Et cetera.
+
+321
+00:19:11,016 --> 00:19:13,252
+And then happens, Mabouya.
+
+322
+00:19:13,252 --> 00:19:17,756
+And then there's a volcanic eruption,
+and it doesn't care about Western beliefs.
+
+323
+00:19:18,056 --> 00:19:18,690
+I also
+
+324
+00:19:19,758 --> 00:19:21,493
+play with with that in the article.
+
+325
+00:19:21,493 --> 00:19:24,863
+I only refer to beliefs when I talk
+
+326
+00:19:24,897 --> 00:19:30,636
+about Western science and knowledge,
+and I present as science and knowledge
+
+327
+00:19:30,636 --> 00:19:34,606
+what is usually presented
+as belief in in the rest of the world.
+
+328
+00:19:34,606 --> 00:19:37,576
+So I, I played with reversing that.
+
+329
+00:19:37,576 --> 00:19:40,579
+So what does it have to do
+with encryption?
+
+330
+00:19:41,246 --> 00:19:46,585
+It's not that the colonial or colonized
+mind will not understand the text,
+
+331
+00:19:46,652 --> 00:19:50,489
+but someone who is not ready to accept
+as a fact
+
+332
+00:19:50,956 --> 00:19:56,461
+a cosmology that is not Western
+and that is not like the scientific belief
+
+333
+00:19:56,995 --> 00:19:59,731
+will it will not be palatable to them,
+
+334
+00:19:59,731 --> 00:20:00,566
+and they will not
+
+335
+00:20:00,566 --> 00:20:04,269
+get to the part of the text
+where I actually talk about architecture
+
+336
+00:20:04,570 --> 00:20:08,941
+and talk about something that would be
+more Western, scientifically palatable.
+
+337
+00:20:09,074 --> 00:20:13,845
+So it's almost like a gatekeeping
+at the beginning of the text
+
+338
+00:20:13,912 --> 00:20:18,617
+where I include some some spirituality,
+
+339
+00:20:18,650 --> 00:20:23,222
+some non-Western spirituality,
+so that only the people
+
+340
+00:20:23,222 --> 00:20:26,558
+who are ready to accept that
+and to welcome it,
+
+341
+00:20:26,592 --> 00:20:31,129
+this different perspective
+will get to the rest of the text.
+
+342
+00:20:31,196 --> 00:20:33,332
+So it's a form of gatekeeping.
+
+343
+00:20:33,332 --> 00:20:37,769
+It's a form of self-selection
+in order to speak to the people
+
+344
+00:20:37,769 --> 00:20:42,608
+who I really want to speak to
+without appearing to be excluding anyone.
+
+345
+00:20:43,008 --> 00:20:47,846
+But actually it is a process of selection
+of the people I want to speak to.
+
+346
+00:20:48,981 --> 00:20:52,551
+How did I get to wanting to do that?
+
+347
+00:20:53,218 --> 00:20:54,419
+Are there any questions?
+
+348
+00:20:54,419 --> 00:20:58,156
+First, because I might be able
+to put the place the.
+
+349
+00:21:01,460 --> 00:21:03,428
+Context.
+
+350
+00:21:03,428 --> 00:21:05,230
+Cameroon
+
+351
+00:21:05,230 --> 00:21:08,233
+connection or.
+
+352
+00:21:21,713 --> 00:21:22,281
+Yeah,
+
+353
+00:21:22,281 --> 00:21:25,817
+there's there's a kind of difference
+also between,
+
+354
+00:21:25,817 --> 00:21:30,355
+maybe in Asian culture
+and maybe in Guadeloupe.
+
+355
+00:21:31,223 --> 00:21:33,292
+They are not the same.
+That's is a standard music.
+
+356
+00:21:33,292 --> 00:21:35,060
+Yeah, it's a standard laser.
+
+357
+00:21:35,060 --> 00:21:37,262
+And for us it's not a standard.
+
+358
+00:21:37,262 --> 00:21:39,665
+It's a specific behind me.
+
+359
+00:21:39,665 --> 00:21:40,899
+Oh yeah. Yeah.
+
+360
+00:21:40,899 --> 00:21:41,566
+It's a gecko.
+
+361
+00:21:41,566 --> 00:21:45,103
+Yes. Yes I
+because you're talking about that.
+
+362
+00:21:45,170 --> 00:21:48,173
+It's, it's it's kind of haunting the
+house.
+
+363
+00:21:48,373 --> 00:21:50,976
+It's, it's living behind the entry.
+
+364
+00:21:50,976 --> 00:21:55,514
+You know, the whole house is
+you have a kind of bar at the entry.
+
+365
+00:21:55,547 --> 00:21:57,316
+You can find them there. Yeah.
+
+366
+00:21:57,316 --> 00:22:00,752
+So when you're going to the bathroom,
+they hide behind the glass.
+
+367
+00:22:00,752 --> 00:22:03,255
+So and when you talk about
+maybe I was like,
+
+368
+00:22:03,255 --> 00:22:06,792
+oh that's a good idea
+for such self-reflection.
+
+369
+00:22:07,025 --> 00:22:10,862
+So how can I see ourselves
+in another way.
+
+370
+00:22:10,896 --> 00:22:11,430
+Not in a
+
+371
+00:22:12,464 --> 00:22:14,933
+way, but in a kind of contracted way.
+
+372
+00:22:14,933 --> 00:22:18,470
+So and I,
+I try to have the discussion with you
+
+373
+00:22:18,470 --> 00:22:23,775
+because I was I was really interested
+in the tax, but that one with you.
+
+374
+00:22:23,875 --> 00:22:26,878
+But that's, that was really interesting
+because,
+
+375
+00:22:27,746 --> 00:22:30,949
+maybe
+also because I have vivid memories of bad
+
+376
+00:22:30,949 --> 00:22:34,152
+when I was a kid
+at my grandfather's house.
+
+377
+00:22:35,387 --> 00:22:38,623
+There is,
+because it was a clear cut you need
+
+378
+00:22:38,657 --> 00:22:41,660
+how hot the
+
+379
+00:22:42,494 --> 00:22:46,498
+and marble was the thing that was.
+
+380
+00:22:48,367 --> 00:22:48,967
+Yeah.
+
+381
+00:22:48,967 --> 00:22:51,570
+I was afraid of that when I was white.
+
+382
+00:22:51,570 --> 00:22:53,505
+Oh man. That's true.
+
+383
+00:22:53,505 --> 00:22:56,208
+And for me
+that was like almost like the wine man.
+
+384
+00:22:56,208 --> 00:22:57,509
+Yeah. Really.
+
+385
+00:22:57,509 --> 00:22:57,776
+Yeah.
+
+386
+00:22:57,776 --> 00:23:01,580
+So and and it's, it's like the white man
+is hiding behind the.
+
+387
+00:23:03,014 --> 00:23:04,149
+Oh. Oh yeah.
+
+388
+00:23:04,149 --> 00:23:06,251
+That was, that was because it's stuck.
+
+389
+00:23:06,251 --> 00:23:07,786
+It's almost white.
+
+390
+00:23:07,786 --> 00:23:11,022
+But you can see all his belly.
+
+391
+00:23:11,223 --> 00:23:13,759
+Yeah. All his belly. Everything is inside.
+
+392
+00:23:13,759 --> 00:23:17,896
+Oh that's it's a weird because it's
+a sign of luck in our culture isn't it.
+
+393
+00:23:17,963 --> 00:23:21,633
+Oh yeah I don't know. I hate it, so
+
+394
+00:23:22,768 --> 00:23:25,771
+I don't know, I don't know.
+
+395
+00:23:27,305 --> 00:23:30,308
+We are all that cool.
+
+396
+00:23:30,809 --> 00:23:33,512
+Jews are a subtle difference
+
+397
+00:23:33,512 --> 00:23:36,515
+with them with this term.
+
+398
+00:23:36,515 --> 00:23:38,750
+Because,
+
+399
+00:23:38,750 --> 00:23:41,753
+you know, originally by the tiny legends.
+
+400
+00:23:42,020 --> 00:23:42,454
+Okay.
+
+401
+00:23:42,454 --> 00:23:48,026
+This is the is originally the return
+of your revengeful spirits.
+
+402
+00:23:48,493 --> 00:23:50,662
+And now there was a story between.
+
+403
+00:23:50,662 --> 00:23:53,131
+And now the gods had a sister.
+
+404
+00:23:53,131 --> 00:23:54,466
+They had a daughter
+
+405
+00:23:54,466 --> 00:23:58,537
+and a brother, and the brother
+and a sister would go out at night.
+
+406
+00:23:58,904 --> 00:24:01,807
+She had her serpent blubber.
+
+407
+00:24:01,807 --> 00:24:04,309
+So she just happened to lay on the beach,
+
+408
+00:24:04,309 --> 00:24:07,946
+and the serpent would come out of the sea,
+make love to her.
+
+409
+00:24:08,847 --> 00:24:11,249
+But one day.
+
+410
+00:24:11,249 --> 00:24:13,185
+A brother who was very jealous
+
+411
+00:24:13,185 --> 00:24:16,221
+of that spit on them and
+
+412
+00:24:17,556 --> 00:24:22,694
+took his knife out his cutlass
+and cut the serpent into pieces.
+
+413
+00:24:23,094 --> 00:24:27,332
+So legend has it
+that each of these bits became an island,
+
+414
+00:24:27,466 --> 00:24:31,503
+hence the Caribbean, the snake
+like form of a European ark.
+
+415
+00:24:31,970 --> 00:24:35,474
+So the spirit of
+memory of the return of the
+
+416
+00:24:36,475 --> 00:24:37,776
+is both
+
+417
+00:24:37,776 --> 00:24:42,013
+something that is supposed to stir
+the remembrance.
+
+418
+00:24:42,447 --> 00:24:45,317
+Severance ends.
+
+419
+00:24:45,317 --> 00:24:48,487
+You know, the the importance of
+
+420
+00:24:49,287 --> 00:24:52,457
+getting some compensation
+
+421
+00:24:53,024 --> 00:24:56,194
+for this, this membranes, this membrane.
+
+422
+00:24:56,394 --> 00:24:59,397
+So I don't know
+if that makes sense to you,
+
+423
+00:24:59,831 --> 00:25:03,268
+but it looks like parts of your,
+of your essay
+
+424
+00:25:04,236 --> 00:25:06,671
+connected to this idea.
+
+425
+00:25:06,671 --> 00:25:08,874
+I don't know if it makes sense to you.
+
+426
+00:25:08,874 --> 00:25:10,775
+It does more contribution. Yeah.
+
+427
+00:25:10,775 --> 00:25:14,746
+That's that's really interesting
+because I, you know with my career.
+
+428
+00:25:15,046 --> 00:25:18,450
+Yeah I actually work on that. Yeah.
+
+429
+00:25:18,450 --> 00:25:24,856
+So I was talking about so and how this
+we have to talk about this story.
+
+430
+00:25:25,056 --> 00:25:28,026
+Yeah. And speaking about the gods.
+
+431
+00:25:28,460 --> 00:25:31,663
+Now you're the god of creation.
+
+432
+00:25:31,930 --> 00:25:33,198
+That is Huracan.
+
+433
+00:25:33,198 --> 00:25:36,768
+Actually Huracan is the with
+
+434
+00:25:37,335 --> 00:25:42,140
+the volcanoes,
+is it not more that Taino from the time.
+
+435
+00:25:42,173 --> 00:25:43,875
+Oh, no. I'm speaking about loco.
+
+436
+00:25:43,875 --> 00:25:49,581
+No Nago, which were the tribes
+that inhabited the respective islands and.
+
+437
+00:25:50,148 --> 00:25:51,716
+Yes. Yeah, so they say.
+
+438
+00:25:51,716 --> 00:25:55,587
+But more specifically, we have Lokono,
+which means Arawak.
+
+439
+00:25:55,987 --> 00:25:58,990
+Yeah, right. So,
+you know two. Yeah. Okay.
+
+440
+00:25:59,157 --> 00:26:02,794
+Because I did come across all I can
+and I was, I was thinking,
+
+441
+00:26:03,028 --> 00:26:06,498
+I was hesitating between what I can and
+Mabouya, but I.
+
+442
+00:26:08,166 --> 00:26:11,169
+Who's talking.
+
+443
+00:26:11,503 --> 00:26:11,636
+What?
+
+444
+00:26:11,636 --> 00:26:13,905
+I'm sorry, I'm sorry.
+I want to hear everybody.
+
+445
+00:26:13,905 --> 00:26:16,374
+So he thought if you have something
+to say, I'd love to hear it.
+
+446
+00:26:16,374 --> 00:26:18,276
+No, we just have something down.
+
+447
+00:26:18,276 --> 00:26:19,077
+Oh, okay. I'm sorry.
+
+448
+00:26:19,077 --> 00:26:20,211
+I didn't see that.
+
+449
+00:26:20,211 --> 00:26:20,979
+I know you're sorry.
+
+450
+00:26:20,979 --> 00:26:23,982
+I'll take it.
+
+451
+00:26:24,716 --> 00:26:26,651
+But we were just reflecting on that
+real quick.
+
+452
+00:26:26,651 --> 00:26:28,086
+That's okay.
+
+453
+00:26:28,086 --> 00:26:29,487
+Yeah, yeah, yeah.
+
+454
+00:26:29,487 --> 00:26:33,858
+No, that's interesting,
+because when I decided to add something
+
+455
+00:26:33,858 --> 00:26:37,429
+that would be unpalatable
+to the white mind
+
+456
+00:26:37,429 --> 00:26:41,166
+I was looking into because I didn't
+have that knowledge initially.
+
+457
+00:26:41,166 --> 00:26:43,501
+So I was looking into
+
+458
+00:26:43,501 --> 00:26:46,438
+deities and also Taino.
+
+459
+00:26:46,438 --> 00:26:49,140
+And yes, I came across as well.
+
+460
+00:26:49,140 --> 00:26:51,876
+So yeah, it was between Mabouya and
+Uruguayan.
+
+461
+00:26:51,876 --> 00:26:55,714
+And I decided that, yeah, I picked Mabouya
+for this time.
+
+462
+00:26:55,714 --> 00:26:58,950
+But it's interesting that Rackham
+comes back in this conversation.
+
+463
+00:26:58,950 --> 00:26:59,384
+So yeah.
+
+464
+00:26:59,384 --> 00:27:04,189
+And you've both have opened
+some connections that I was not aware of.
+
+465
+00:27:04,356 --> 00:27:07,859
+So you're adding sense, adding
+meaning to my text without even
+
+466
+00:27:07,926 --> 00:27:12,631
+that was the thing to talk to us
+so and remain obscure to the the viewer.
+
+467
+00:27:12,697 --> 00:27:15,700
+Exactly. Yes.
+Yeah. Exactly. Yes. Go ahead.
+
+468
+00:27:15,767 --> 00:27:17,769
+It makes me think
+because you weren't there yesterday.
+
+469
+00:27:17,769 --> 00:27:23,608
+But Julio, his presentation and he was
+about the like this plan that he knew why.
+
+470
+00:27:23,808 --> 00:27:24,175
+Yeah.
+
+471
+00:27:24,175 --> 00:27:25,410
+Sorry I couldn't
+
+472
+00:27:25,410 --> 00:27:29,914
+just like it means protection but it also
+has the name of, like, mother in law's.
+
+473
+00:27:31,750 --> 00:27:32,384
+Yeah.
+
+474
+00:27:32,384 --> 00:27:34,219
+Same plan. A mother a long time. Yeah.
+
+475
+00:27:34,219 --> 00:27:35,887
+So it's like when mother in law's tongue.
+
+476
+00:27:35,887 --> 00:27:38,156
+And it just makes me think of,
+like in Cameroon that you said
+
+477
+00:27:38,156 --> 00:27:39,858
+he means prostitute.
+
+478
+00:27:39,858 --> 00:27:43,461
+But then, so, like,
+the snake is just, like,
+
+479
+00:27:43,662 --> 00:27:47,766
+slithering into all the cultures
+and like the plants, it comes from Africa.
+
+480
+00:27:47,966 --> 00:27:50,969
+But it makes me think from in Mexico.
+
+481
+00:27:51,136 --> 00:27:54,105
+Yes. Like the feathered snake.
+
+482
+00:27:54,105 --> 00:27:56,675
+You know that history with Mexico.
+
+483
+00:27:56,675 --> 00:27:59,411
+So it's just a figure that I feel,
+I don't know, it's.
+
+484
+00:27:59,411 --> 00:28:00,111
+Yeah.
+
+485
+00:28:00,111 --> 00:28:05,917
+And it's beautiful to see how indigenous
+knowledge is, are connected.
+
+486
+00:28:06,251 --> 00:28:09,788
+And there's these connections exist
+outside of the colonizer.
+
+487
+00:28:09,888 --> 00:28:10,555
+Exactly.
+
+488
+00:28:10,555 --> 00:28:14,192
+Because we tend to think
+all the connection is because the French,
+
+489
+00:28:14,259 --> 00:28:18,930
+because the English took us across
+the ocean, one continent at one point.
+
+490
+00:28:19,064 --> 00:28:20,465
+Yeah. Landmass.
+
+491
+00:28:20,465 --> 00:28:23,234
+And yeah, yeah.
+
+492
+00:28:23,234 --> 00:28:25,870
+Most like that's a birth place. Yeah.
+
+493
+00:28:25,870 --> 00:28:27,038
+So I feel like there really
+
+494
+00:28:27,038 --> 00:28:30,909
+is that connection
+where you have a body and it transfers.
+
+495
+00:28:30,942 --> 00:28:34,646
+And that takes us to the epistemic echo,
+which is something that I developed
+
+496
+00:28:34,646 --> 00:28:39,184
+in last year's article that decided
+that we knowledge is connected.
+
+497
+00:28:39,184 --> 00:28:43,088
+Indigenous knowledge is connected
+and connected to the land,
+
+498
+00:28:43,088 --> 00:28:45,790
+but also across oceans, across continents.
+
+499
+00:28:45,790 --> 00:28:47,859
+There is this ancestral,
+
+500
+00:28:48,993 --> 00:28:50,829
+knowledge that exists
+
+501
+00:28:50,829 --> 00:28:55,500
+and that people have either
+the ability to tap into
+
+502
+00:28:55,500 --> 00:28:59,771
+or have been severed from by colonization,
+by the colonial mindset.
+
+503
+00:28:59,771 --> 00:29:03,908
+So that's
+why decolonizing is reconnecting,
+
+504
+00:29:03,975 --> 00:29:07,712
+because the first thing
+that coloniality does is sever connection.
+
+505
+00:29:07,712 --> 00:29:10,815
+Connection to the land, connection
+to the other, connection to the self,
+
+506
+00:29:11,316 --> 00:29:14,419
+connection to the collective,
+the sense of collective as well.
+
+507
+00:29:14,452 --> 00:29:15,987
+And collect this.
+
+508
+00:29:15,987 --> 00:29:18,823
+Yeah, spirituality, ancestral tea, etc..
+
+509
+00:29:18,823 --> 00:29:21,793
+So yeah,
+
+510
+00:29:21,793 --> 00:29:24,796
+the colonial le territoire
+
+511
+00:29:25,096 --> 00:29:28,633
+de de la tete de la la la.
+
+512
+00:29:29,567 --> 00:29:32,570
+Come on.
+
+513
+00:29:34,372 --> 00:29:37,375
+Come on.
+
+514
+00:29:37,408 --> 00:29:40,278
+For example, Cameroon.
+
+515
+00:29:40,278 --> 00:29:42,647
+And what on France.
+
+516
+00:29:42,647 --> 00:29:45,216
+Come on to
+
+517
+00:29:45,216 --> 00:29:46,785
+are you.
+
+518
+00:29:46,785 --> 00:29:49,554
+And just whenever I translate it.
+
+519
+00:29:49,554 --> 00:29:52,557
+Yeah, yeah.
+
+520
+00:29:53,057 --> 00:29:53,591
+I got it.
+
+521
+00:29:53,591 --> 00:29:55,627
+But I was just like, yeah.
+
+522
+00:29:55,627 --> 00:29:58,630
+Oh yeah.
+
+523
+00:29:59,430 --> 00:30:00,899
+And you were going to sign the contract.
+
+524
+00:30:00,899 --> 00:30:01,299
+Yeah, yeah.
+
+525
+00:30:02,367 --> 00:30:04,068
+No, no, she just, she was
+
+526
+00:30:04,068 --> 00:30:07,338
+saying that right to this short like,
+no question.
+
+527
+00:30:07,338 --> 00:30:08,873
+Like colonization
+
+528
+00:30:08,873 --> 00:30:13,044
+is about separating people, places
+and histories, cameras, comments.
+
+529
+00:30:13,144 --> 00:30:16,815
+So how can you connect
+each of these distance? Yes.
+
+530
+00:30:17,115 --> 00:30:20,552
+Potentially connect
+with all places like everywhere
+
+531
+00:30:20,718 --> 00:30:23,555
+in America and so on.
+
+532
+00:30:23,555 --> 00:30:26,558
+Is this the.
+
+533
+00:30:28,726 --> 00:30:31,696
+We we.
+
+534
+00:30:32,330 --> 00:30:32,897
+Différentes
+
+535
+00:30:32,897 --> 00:30:48,046
+we? So.
+
+536
+00:30:50,148 --> 00:30:53,751
+To answer your question
+and then I'll go back to you know.
+
+537
+00:30:53,751 --> 00:30:54,419
+Yeah. Yes.
+
+538
+00:30:54,419 --> 00:30:55,587
+Yeah. You're you're first.
+
+539
+00:30:55,587 --> 00:30:58,289
+But I'm trying to
+to remember to reconnect.
+
+540
+00:30:58,289 --> 00:31:04,696
+I was intrigued when you said that
+the land belongs to one person.
+
+541
+00:31:04,696 --> 00:31:06,931
+What did you mean by that?
+
+542
+00:31:06,931 --> 00:31:09,934
+Kind of.
+
+543
+00:31:10,568 --> 00:31:11,102
+Person?
+
+544
+00:31:11,102 --> 00:31:14,105
+A person de la.
+
+545
+00:31:15,773 --> 00:31:18,776
+De la la la.
+
+546
+00:31:21,112 --> 00:31:24,115
+Presupposes la la.
+
+547
+00:31:28,019 --> 00:31:30,955
+Oh, comma.
+
+548
+00:31:30,955 --> 00:31:33,958
+To connect.
+
+549
+00:31:35,393 --> 00:31:37,896
+Doesn't have the relation on someone.
+
+550
+00:31:37,896 --> 00:31:40,198
+May come on to.
+
+551
+00:31:43,434 --> 00:31:44,769
+Connect
+
+552
+00:31:44,769 --> 00:31:47,772
+Cameron.
+
+553
+00:31:54,112 --> 00:31:54,579
+Okay.
+
+554
+00:31:54,579 --> 00:31:56,547
+So the question
+
+555
+00:31:56,547 --> 00:31:59,550
+is let's do
+
+556
+00:31:59,851 --> 00:32:02,854
+Mabouya and Mabouya.
+
+557
+00:32:02,887 --> 00:32:04,756
+So I think the question is
+
+558
+00:32:04,756 --> 00:32:08,660
+how do we connect to the land
+when we are separated from the land.
+
+559
+00:32:08,660 --> 00:32:11,629
+How can multiple people
+
+560
+00:32:11,629 --> 00:32:13,197
+existing on different lands.
+
+561
+00:32:13,197 --> 00:32:16,167
+How are they connected.
+
+562
+00:32:16,434 --> 00:32:20,705
+Well I'm sorry just to not to interrupt
+but just be back off that because there is
+
+563
+00:32:20,705 --> 00:32:25,476
+a question and some scholarship about 
+how long do you have to be in a place.
+
+564
+00:32:25,743 --> 00:32:25,944
+Yeah.
+
+565
+00:32:25,944 --> 00:32:29,047
+So I think that also ties in.
+
+566
+00:32:29,314 --> 00:32:32,650
+That is the core of the work that I did
+last year.
+
+567
+00:32:32,717 --> 00:32:35,687
+You should have been here last year.
+
+568
+00:32:36,721 --> 00:32:38,423
+That wasn't there.
+
+569
+00:32:38,423 --> 00:32:41,426
+Do you have the recording somewhere?
+
+570
+00:32:41,859 --> 00:32:42,860
+Do you.
+
+571
+00:32:42,860 --> 00:32:43,861
+Oh yeah. It was. Yeah.
+
+572
+00:32:43,861 --> 00:32:46,097
+Yeah you can but yeah.
+
+573
+00:32:46,097 --> 00:32:50,868
+And some of the answer is through
+infungible practices,
+
+574
+00:32:50,868 --> 00:32:53,705
+through infungible stories,
+
+575
+00:32:53,705 --> 00:32:58,176
+because there's more than the physical
+that connects us to the land.
+
+576
+00:32:58,209 --> 00:33:01,646
+There are stories,
+there's ancestral, there's spirituality.
+
+577
+00:33:01,713 --> 00:33:05,383
+Depending on what your spirituality is
+and how willing you are to open up
+
+578
+00:33:05,383 --> 00:33:06,017
+your mind.
+
+579
+00:33:06,017 --> 00:33:10,989
+I was raised an atheist, but I am more
+and more curious and open to
+
+580
+00:33:12,190 --> 00:33:15,727
+ways in which we might be connected,
+in ways
+
+581
+00:33:15,727 --> 00:33:19,597
+that I cannot explain scientifically,
+but I'm willing to receive it. Yes.
+
+582
+00:33:19,630 --> 00:33:21,766
+Go ahead.
+
+583
+00:33:21,766 --> 00:33:24,969
+It's fascinating to me that notion of
+
+584
+00:33:26,037 --> 00:33:29,007
+disconnect.
+
+585
+00:33:30,174 --> 00:33:32,610
+Because
+
+586
+00:33:32,610 --> 00:33:35,613
+in your discussion right now,
+
+587
+00:33:35,780 --> 00:33:40,318
+I was blown away by what's his name,
+Mabouya.
+
+588
+00:33:40,385 --> 00:33:43,021
+Serpent. Mabouya. Yeah. How do you spell
+that?
+
+589
+00:33:43,021 --> 00:33:46,891
+And at some point, it's a colonial concept
+spanning this colonial.
+
+590
+00:33:46,891 --> 00:33:49,127
+I know how your heart feels.
+
+591
+00:33:49,127 --> 00:33:52,130
+It what you said,
+
+592
+00:33:52,196 --> 00:33:54,399
+his body was in some pieces,
+
+593
+00:33:54,399 --> 00:33:57,368
+and he's traded the island.
+
+594
+00:33:57,468 --> 00:33:59,904
+Yeah.
+
+595
+00:33:59,904 --> 00:34:02,907
+Osiris. Oh.
+
+596
+00:34:03,508 --> 00:34:04,208
+Okay.
+
+597
+00:34:04,208 --> 00:34:05,676
+I didn't know about him.
+
+598
+00:34:05,676 --> 00:34:11,215
+Osiris is, this Egyptian deity.
+
+599
+00:34:12,183 --> 00:34:15,153
+Some people call them god, but it's it's
+
+600
+00:34:15,153 --> 00:34:18,156
+a concept way beyond that.
+
+601
+00:34:18,923 --> 00:34:23,027
+Osiris was cut into 14 pieces by,
+
+602
+00:34:24,729 --> 00:34:26,697
+his brother Set.
+
+603
+00:34:26,697 --> 00:34:28,166
+Put,
+
+604
+00:34:30,668 --> 00:34:33,671
+in a coffin and disbanded.
+
+605
+00:34:33,971 --> 00:34:38,276
+And when I, went
+
+606
+00:34:39,610 --> 00:34:42,146
+to, reconnect
+
+607
+00:34:42,146 --> 00:34:45,316
+the pieces and every piece of she,
+
+608
+00:34:45,349 --> 00:34:49,253
+she created a part of the land
+
+609
+00:34:49,554 --> 00:34:52,256
+we call command.
+
+610
+00:34:52,256 --> 00:34:55,026
+So that to me the story.
+
+611
+00:34:55,026 --> 00:34:57,028
+The reason it. Right.
+
+612
+00:34:57,028 --> 00:34:58,296
+There's a resonance.
+
+613
+00:34:58,296 --> 00:35:00,398
+These connections.
+
+614
+00:35:00,398 --> 00:35:03,034
+Yeah. We are connected in ways.
+
+615
+00:35:03,034 --> 00:35:05,837
+How does that mechanism work?
+
+616
+00:35:05,837 --> 00:35:06,537
+Okay.
+
+617
+00:35:06,537 --> 00:35:09,107
+Yeah. I'm,
+
+618
+00:35:09,107 --> 00:35:11,943
+I'm from the scientific world.
+
+619
+00:35:11,943 --> 00:35:14,946
+So was I engineering.
+
+620
+00:35:14,979 --> 00:35:17,415
+And something happened
+a couple of years ago
+
+621
+00:35:17,415 --> 00:35:20,418
+that completely blew my mind.
+
+622
+00:35:22,286 --> 00:35:25,556
+Everybody was saying how math was born
+
+623
+00:35:27,558 --> 00:35:29,093
+everywhere, but.
+
+624
+00:35:29,093 --> 00:35:31,329
+But we know from the papyrus
+
+625
+00:35:31,329 --> 00:35:34,332
+that was actually born in Africa,
+
+626
+00:35:34,499 --> 00:35:37,502
+there was this 3000 year old,
+
+627
+00:35:38,136 --> 00:35:40,171
+mathematic problem
+
+628
+00:35:40,171 --> 00:35:43,174
+that nobody were able to solve.
+
+629
+00:35:43,207 --> 00:35:45,710
+€3,000.
+
+630
+00:35:45,710 --> 00:35:49,947
+Not Westerners, not Arab scientists.
+
+631
+00:35:50,515 --> 00:35:53,518
+Nobody.
+
+632
+00:35:53,551 --> 00:35:57,822
+And 200 from the American South.
+
+633
+00:35:58,456 --> 00:36:01,592
+Not only solve the problem, but gave.
+
+634
+00:36:02,260 --> 00:36:03,661
+Oh my God, it was amazing.
+
+635
+00:36:04,629 --> 00:36:05,830
+Yeah.
+
+636
+00:36:05,830 --> 00:36:09,066
+2 or 3
+other solutions which were verified.
+
+637
+00:36:09,066 --> 00:36:10,535
+Yeah.
+
+638
+00:36:10,535 --> 00:36:13,538
+And that guy is seeking
+
+639
+00:36:14,805 --> 00:36:17,808
+if in your culture.
+
+640
+00:36:19,343 --> 00:36:23,514
+And a culture that has established itself
+
+641
+00:36:23,514 --> 00:36:26,517
+through millennia.
+
+642
+00:36:27,552 --> 00:36:30,655
+If something becomes you know how some,
+
+643
+00:36:30,688 --> 00:36:34,792
+some knowledges are acquired
+and some knowledge is, are within,
+
+644
+00:36:35,860 --> 00:36:38,863
+if these knowledges are within.
+
+645
+00:36:40,231 --> 00:36:44,268
+Then is it possible that they're dormant.
+
+646
+00:36:45,836 --> 00:36:48,873
+That's like you know, just like,
+
+647
+00:36:48,873 --> 00:36:53,544
+scientists have found that trauma
+against get transmitted.
+
+648
+00:36:53,578 --> 00:36:54,412
+Yeah.
+
+649
+00:36:54,412 --> 00:36:58,950
+Do the mother to is it
+something like that.
+
+650
+00:36:59,016 --> 00:37:01,953
+This is the epistemic echo
+that I, that I talked
+
+651
+00:37:01,953 --> 00:37:05,456
+about last year, 
+and this idea that knowledge exists.
+
+652
+00:37:05,456 --> 00:37:09,694
+And then we as people,
+we either have the ability
+
+653
+00:37:09,694 --> 00:37:13,664
+to connect to it, to tap into it,
+or we've lost this ability
+
+654
+00:37:13,731 --> 00:37:17,535
+through violence,
+oppression, colonization, etc..
+
+655
+00:37:17,668 --> 00:37:20,705
+And that would explain why
+we see such similarities
+
+656
+00:37:20,705 --> 00:37:24,675
+across oceans, across times as well,
+because you have civilizations
+
+657
+00:37:24,675 --> 00:37:28,546
+that were centuries apart
+and they seem to have similar practices.
+
+658
+00:37:28,579 --> 00:37:32,750
+So of course, there's the Western
+explanation must be the alien aliens,
+
+659
+00:37:32,750 --> 00:37:37,088
+because black people can't have possibly
+come up with with such technology.
+
+660
+00:37:37,421 --> 00:37:38,756
+But there's the or.
+
+661
+00:37:40,992 --> 00:37:43,995
+Whatever that.
+
+662
+00:37:44,462 --> 00:37:47,331
+And yeah, and then all this,
+
+663
+00:37:47,331 --> 00:37:50,635
+this idea of epistemic echo,
+which is that knowledge.
+
+664
+00:37:50,635 --> 00:37:53,537
+Well, knowledge first of all, emerges
+through connections, through
+
+665
+00:37:53,537 --> 00:37:57,541
+relationships, through conversations,
+but also through practices.
+
+666
+00:37:57,541 --> 00:38:01,812
+So but also those connections, they are
+
+667
+00:38:01,812 --> 00:38:06,017
+they connect us to 
+possibly something you can call it gods.
+
+668
+00:38:06,017 --> 00:38:10,021
+You can call it data, you can call it
+Mother Earth, whatever that is.
+
+669
+00:38:10,021 --> 00:38:14,692
+I don't know, I don't need to know,
+but something that exists that is beyond
+
+670
+00:38:14,759 --> 00:38:18,663
+us, that is above or beneath
+us, well, in wherever
+
+671
+00:38:18,896 --> 00:38:22,433
+interesting to me is that, in
+
+672
+00:38:23,534 --> 00:38:26,737
+in the world we have not made this the,
+
+673
+00:38:27,104 --> 00:38:32,543
+the separation
+between material and immaterial.
+
+674
+00:38:32,943 --> 00:38:35,946
+This was visible
+and of course so when the car
+
+675
+00:38:36,580 --> 00:38:39,750
+articulates its modern materialism,
+he separates.
+
+676
+00:38:39,950 --> 00:38:40,985
+That's coloniality.
+
+677
+00:38:40,985 --> 00:38:41,252
+Yeah.
+
+678
+00:38:41,252 --> 00:38:43,087
+We have not separated them.
+
+679
+00:38:43,087 --> 00:38:45,356
+Yeah. So there has to be
+
+680
+00:38:47,291 --> 00:38:51,295
+a spiritual but also scientific
+explanation.
+
+681
+00:38:51,429 --> 00:38:51,796
+Yeah.
+
+682
+00:38:51,796 --> 00:38:55,333
+Genetics as part of genetic design.
+
+683
+00:38:55,499 --> 00:38:57,034
+That would be an answer.
+
+684
+00:38:57,034 --> 00:39:00,471
+Through which these knowledges,
+
+685
+00:39:00,538 --> 00:39:05,876
+because it links people
+that we think have no limits of course.
+
+686
+00:39:06,077 --> 00:39:08,612
+And so that that's me is like that story.
+
+687
+00:39:08,612 --> 00:39:09,780
+It's very interesting.
+
+688
+00:39:09,780 --> 00:39:11,749
+I want to add something, however.
+
+689
+00:39:11,749 --> 00:39:14,752
+Let me just just yeah, just just,
+
+690
+00:39:15,286 --> 00:39:17,388
+yeah.
+
+691
+00:39:17,388 --> 00:39:21,092
+Let me just reference a work
+that I also had published last year,
+
+692
+00:39:21,092 --> 00:39:25,663
+which is about this colonial disconnect.
+
+693
+00:39:25,830 --> 00:39:28,866
+And that also explains how
+
+694
+00:39:28,866 --> 00:39:31,869
+coloniality severs knowledge.
+
+695
+00:39:31,969 --> 00:39:36,173
+And I just forgot what you said,
+so I forgot where I was about to say
+
+696
+00:39:36,173 --> 00:39:37,208
+as well.
+
+697
+00:39:37,208 --> 00:39:41,512
+But yes, that that relates to 
+it will come back.
+
+698
+00:39:41,545 --> 00:39:43,247
+But you you raise your hand. Yeah.
+
+699
+00:39:43,247 --> 00:39:47,551
+No, I was just wanted to say about,
+Because what I notice a lot of the times.
+
+700
+00:39:47,618 --> 00:39:51,489
+There's this thing
+where they want to know what's inside
+
+701
+00:39:51,489 --> 00:39:54,024
+of a black child's mind.
+
+702
+00:39:54,024 --> 00:39:56,627
+And what happens is there's.
+
+703
+00:39:56,627 --> 00:39:59,530
+They call it a learning disability.
+
+704
+00:39:59,530 --> 00:40:00,798
+I call it a learning.
+
+705
+00:40:00,798 --> 00:40:04,435
+Different, well, teaching disability,
+
+706
+00:40:04,435 --> 00:40:08,339
+you know, it's a teaching
+muscle building, you know, when it comes
+
+707
+00:40:08,339 --> 00:40:11,342
+to, you know, not, you know, believing
+
+708
+00:40:11,876 --> 00:40:14,745
+that this child can learn. Yeah.
+
+709
+00:40:14,745 --> 00:40:16,013
+And you know what I mean?
+
+710
+00:40:16,013 --> 00:40:19,383
+If you're not going to do that
+exercise to, you know, to
+
+711
+00:40:19,417 --> 00:40:22,586
+to learn more in order
+to reach that child.
+
+712
+00:40:23,254 --> 00:40:26,257
+Is it a learning disability
+or is it it teaching.
+
+713
+00:40:26,857 --> 00:40:27,224
+Yeah.
+
+714
+00:40:27,224 --> 00:40:28,526
+That's a that's the question.
+
+715
+00:40:28,526 --> 00:40:31,028
+And also what do we even call knowledge.
+
+716
+00:40:31,028 --> 00:40:32,296
+What do we consider knowledge.
+
+717
+00:40:32,296 --> 00:40:37,368
+And yeah that's also and I just remembered
+what I wanted to say to you.
+
+718
+00:40:37,368 --> 00:40:38,869
+And then there's you and then there's you.
+
+719
+00:40:38,869 --> 00:40:41,172
+And you kicked me out
+because I have no notion of time.
+
+720
+00:40:41,172 --> 00:40:43,274
+So if I'm, if I'm getting. Yeah.
+
+721
+00:40:43,274 --> 00:40:44,108
+Okay. Or you.
+
+722
+00:40:44,108 --> 00:40:45,509
+Okay. Cool.
+
+723
+00:40:45,509 --> 00:40:47,111
+Oh, okay. Cool.
+
+724
+00:40:47,111 --> 00:40:48,946
+All right. Well, no. Yeah.
+
+725
+00:40:48,946 --> 00:40:52,917
+So the part of the colonial disconnect
+is also
+
+726
+00:40:52,917 --> 00:40:57,154
+to compartmentalize and create categories
+and more specifically, binaries
+
+727
+00:40:57,188 --> 00:41:01,592
+and the the,
+the Cartesian binary of spirit
+
+728
+00:41:01,659 --> 00:41:07,698
+versus body, for instance, mind and body,
+that is a colonial binary and
+
+729
+00:41:08,732 --> 00:41:12,436
+or human
+versus nature that that is a binary human
+
+730
+00:41:12,470 --> 00:41:16,874
+animals, human body, mind,
+all of those are binaries.
+
+731
+00:41:16,874 --> 00:41:20,277
+And what they hide as well is that
+there's a hierarchy in those binaries,
+
+732
+00:41:20,344 --> 00:41:22,913
+because when you separate body
+and mind, the assumption,
+
+733
+00:41:22,913 --> 00:41:26,150
+the western colonial assumption
+is that mind above body,
+
+734
+00:41:26,250 --> 00:41:30,554
+mind rules the body
+when you have humans and nature.
+
+735
+00:41:30,588 --> 00:41:35,793
+There's the idea that the humans
+are meant to rule over nature.
+
+736
+00:41:35,860 --> 00:41:38,062
+So there's the coloniality.
+
+737
+00:41:38,062 --> 00:41:43,534
+Does this compartmentalization, those
+binaries, and it creates hierarchies.
+
+738
+00:41:43,567 --> 00:41:47,738
+And all of those things are developed
+in an article that was published last year
+
+739
+00:41:47,938 --> 00:41:49,206
+with with my colleagues.
+
+740
+00:41:49,206 --> 00:41:51,609
+So another one I'll give you the.
+
+741
+00:41:51,609 --> 00:41:53,577
+Oh. Oh yeah.
+
+742
+00:41:53,577 --> 00:41:56,847
+It's it's yeah. It's crazy.
+
+743
+00:41:56,981 --> 00:41:59,617
+So yeah.
+
+744
+00:41:59,617 --> 00:42:01,318
+So I can. Yeah. In the group.
+
+745
+00:42:01,318 --> 00:42:03,487
+Maybe I'll put the references
+in the group.
+
+746
+00:42:03,487 --> 00:42:04,688
+Yes.
+
+747
+00:42:04,688 --> 00:42:07,691
+So who was next to you and.
+
+748
+00:42:07,758 --> 00:42:09,927
+Oh, you got him first. No. You're first.
+
+749
+00:42:09,927 --> 00:42:11,795
+First, first. Absolutely.
+
+750
+00:42:11,795 --> 00:42:14,331
+I just don't remember
+it first. No. No fair.
+
+751
+00:42:17,501 --> 00:42:19,236
+I also just wanted to add that,
+
+752
+00:42:19,236 --> 00:42:24,742
+you know, in regard to what
+Stanley said, there, certain knowledge
+
+753
+00:42:25,209 --> 00:42:29,213
+hasn't been recognized by,
+you know, Western society.
+
+754
+00:42:29,213 --> 00:42:32,316
+So therefore
+maybe it seemed like it doesn't exist.
+
+755
+00:42:32,316 --> 00:42:35,386
+But I would tell you
+that throughout history,
+
+756
+00:42:35,686 --> 00:42:39,156
+there are a lot of different civilizations
+that actually encounter one another.
+
+757
+00:42:39,223 --> 00:42:41,825
+Yeah.
+And they travel from one seat to another.
+
+758
+00:42:41,825 --> 00:42:45,796
+And I think for us,
+we still have to decolonize our minds
+
+759
+00:42:45,930 --> 00:42:51,168
+because it is not true that this planet
+is millions, billion years of age,
+
+760
+00:42:51,168 --> 00:42:54,838
+and that the first time someone crossed
+the notion would have been 500 years ago.
+
+761
+00:42:55,272 --> 00:42:56,574
+You see what I means?
+
+762
+00:42:56,574 --> 00:43:00,210
+And the more you research and what
+you come to realize that there are a lot
+
+763
+00:43:00,277 --> 00:43:03,347
+of people that actually moved around,
+you know, merchants
+
+764
+00:43:04,114 --> 00:43:06,617
+that had to be for war with it,
+whatever you can think of.
+
+765
+00:43:06,617 --> 00:43:08,552
+It happened before 1492.
+
+766
+00:43:08,552 --> 00:43:11,088
+And I think it's up to us to really,
+
+767
+00:43:11,088 --> 00:43:14,391
+you know, go get the data
+and put it together, make it make sense
+
+768
+00:43:14,792 --> 00:43:18,462
+in regards to what the science says and
+also what the spiritual aspect of it all.
