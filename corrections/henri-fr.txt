@@ -1,0 +1,65 @@
+@source=henri-fr.srt
+@sha1=e26f3b50a732b28626624c575a686a4ac1247b2e
+@cues=472
+@output=corrected/henri-fr.srt
+~|ils te mettent dans un grain de beauté. => ils te mettent dans un moule.
+~|Shakespeare ou Malaya ou => Shakespeare ou Molière ou
+~|comme la démocratie de Los Angeles est née => comme la démocratie est née
+~|où on voit juste Baloo. => où on voit juste [mot incertain].
+~|Et ça s’appelait « C’était la technique Meisner ». => Et ça s’appelait la technique Meisner.
+~|c’était de jouer, c’est de faire. => c’était que jouer, c’est faire.
+~|À la conservatoire, => Au conservatoire,
+~|monarque, mon ego, => [mot incertain], mon ego,
+~|dans la pièce, c’est => dans la salle, c’est
+~|Je travaille dans un secteur. => Je travaille dans une industrie.
+~|Voilà ce nouveau mot, contenu dans le cinéma. => Il y a maintenant ce nouveau mot, « contenu », dans le cinéma.
+~|Le contenu est quoi? => Le contenu, c’est quoi?
+~|pas imposteur, mais j’étais => pas imposteur, mais je me demandais si j’étais
+~|C’était de ma faute parce que => Ça venait de moi, parce que
+~|aussi rencontré, chorégraphié un danseur, Zab, => aussi rencontré la chorégraphe et danseuse Zab,
+~|EST, quel quartier => [quartier incertain] — quel quartier
+~|Donc j’ai cette histoire de cette maison haïtienne, => Donc j’ai imaginé cette maison haïtienne,
+2|souvenir, de mes parents,|souvenir des souffrances // de mes parents.
+~|Alors au lieu d’être un chef de mon Dieu, => Alors au lieu d’être un truc de tête— mon Dieu,
+~|pas très spirituelle, => pas très spirituel,
+~|ça m’est juste tombé en l’esprit. => ça m’est simplement tombé dedans.
+~|Elle est tombée en moi comme un lua, => C’est tombé en moi comme un lwa,
+~|dans notre terre tombera dans un corps. => dans notre pays tombe dans un corps.
+~|Le bête te chevauchera comme un cheval. => Il te chevauchera comme un cheval.
+2|et oui, ça a simplement continué|Et oui, ça a simplement continué vers // le film.
+3|et quand je lui ai dit que c’était mon|Et quand je lui ai dit que c’était mon héritage, elle a dit : // « Ton héritage, c’est la pauvreté, le traumatisme », // et j’ai dit : non, non, non, j’ai un fils.
+~|Donc vous avez réussi, => Donc tu as réussi,
+~|été rejouée était en fait quelqu’un qui avait => été rejouée— en fait, quelqu’un avait
+~|Voilà donc lo. => Voilà donc.
+~|premiers Publix que => premiers publics que
+~|avec Ryan, => avec Rayan,
+~|la moitié d’entre elles et les avons remplacées par => la moitié d’entre eux et les avons remplacés par
+~|autour de Ryan. => autour de Rayan.
+~|toute l’équipage. => toute l’équipe.
+~|donc Ryan a traversé => donc Rayan a traversé
+~|Ils ont commencé à quatre heures. => Ils ont commencé quand il avait quatre ans.
+~|le mot en n « back home » signifie homme. => le mot en n, chez nous, signifie « homme ».
+~|Donc c’est assez fort, c’est tout un peu une histoire. => Donc c’est assez particulier, c’est toute une histoire.
+~|appelés neg et => appelés nèg et
+2|et tu sais, et il y a certaines choses|Et tu sais, et il y a certaines choses dans le créole qui sont encore là, // prends « maison ».
+~|LA est un dérivé de La Casa, la cage. => « Lakay » est un dérivé de « la case », la cage.
+~|ce n’est pas peur. => il n’a pas peur.
+~|Il n’est pas drôle. => Il n’est pas [mot incertain].
+~|Tous les Forbes. => Toutes les phobies.
+~|tourné dans Dr.. => tourné en R.D.—
+~|j’étais chez un médecin à Saint-Domingue, => j’étais en R.D., à Saint-Domingue,
+~|je suis mes premiers secours. => [passage incertain]
+3|des femmes de doctor who peinturent|Ils ont été peints par des femmes de la R.D. qui touchaient // légèrement la peau partout pour // réaliser tous les [mot incertain] traditionnels,
+~|c’est une lentille qui nous laisse => c’est [passage incertain], qui nous laisse
+~|Tarik. => [mot incertain].
+~|Donc du cou Mahone, qui appelle => Donc du Nèg Mawon, qui appelle
+~|Henry Christophe, => Henri Christophe,
+~|Lula défend => Ezili défend
+~|203 cents ans, => [nombre incertain] cents ans,
+~|facilement, prêts à se battre => Ezili, prête à se battre
+2|vous jouerez monsieur. disons que tu|Vous jouerez Monsieur [nom incertain], vous // jouerez l’église, et vous jouerez la
+~|machette est la décision, non? => machette est l’appel, non?
+~|du Nygma. => du Nèg Mawon.
+~|Nous avions des bordeaux partout. => Nous avions des marrons partout.
+~|L’autre autre chose, => L’autre chose,
+~|dans la bordure, comme on dit, pour => dans le bordel, comme on dit, pour
