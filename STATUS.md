@@ -8,8 +8,8 @@ Status values: Done (corrected files generated and verified on GitHub), In progr
 | --- | --- | --- | --- | --- | --- |
 | 1 | Tonya Paris | tonya.srt / tonya-fr.srt | Done | corrected/tonya-en.srt, corrected/tonya-fr.srt (commit 9891abb34cd950ee5266bd962dfa056fbf34a900) | Editorial draft; unresolved names listed in README. |
 | 2 | Kim Cain | kim.srt / kim-fr.srt | Done | corrected/kim-en.srt, corrected/kim-fr.srt (generated in commit 76d9e2960eaf471ddf19e1a71d1b30ba9c8f8e59) | English read back in full from GitHub after the cue 160 fix; unresolved names listed in README. |
-| 3 | Dana Edmonds | dana.srt / dana-fr.srt | In progress | corrected/dana-en.srt, corrected/dana-fr.srt | Generated (commit eed6aba3768973c3a9f87d689c7085d2878c0882). English read back through cue 381 only; the connector truncates the rest. French read-back still to do. Source files were attached in chat. |
-| 4 | Henri Pardo | henri.srt / henri-fr.srt | To do | | About 37 KB. |
+| 3 | Dana Edmonds | dana.srt / dana-fr.srt | In progress | corrected/dana-en.srt, corrected/dana-fr.srt | Generated (commit eed6aba3768973c3a9f87d689c7085d2878c0882). English read back through cue 381 only; the connector truncates the rest. French read-back still to do; file sizes match the tested versions. Source files were attached in chat. |
+| 4 | Henri Pardo | henri.srt / henri-fr.srt | Done | corrected/henri-en.srt, corrected/henri-fr.srt (generated in commit ca6e7bc8094c2dca011696ca7f4e13daa5463f78) | Source files were attached in chat. The generated files' blob hashes (97ab8323... and 2b0d509e...) equal the files tested and reviewed cue by cue in the sandbox. Unresolved names listed in README. |
 | 5 | Julio E. Pereyra Silva | Julio-en.srt / Julio-spanish.srt | To do | | Language direction to confirm from content. |
 | 6 | Frédéric Lefrançois | frederic.srt / frederic-fr.srt | To do | | About 40 KB. |
 | 7 | Sébastien Lefèvre | sebastian.srt / sebastian-fr.srt | To do | | About 41 KB. |
@@ -22,4 +22,4 @@ Status values: Done (corrected files generated and verified on GitHub), In progr
 | 14 | Wendi Lee Wilson | wendi.srt / wendifr.srt | To do | | About 72 KB; French file name has no hyphen. |
 | 15 | Keisha Cuffie | Keisha.srt / Keisha-fr.srt | To do | | About 79 KB. |
 
-Order is smallest first and can be changed. Files longer than about 30 KB must be attached in chat because the GitHub connector truncates them. Update this table in the same commit as each new batch of corrected files, and mark a speaker Done only after reading the generated SRT files back from GitHub.
+Order is smallest first and can be changed. Files longer than about 30 KB must be attached in chat because the GitHub connector truncates them. Update this table in the same commit as each new batch of corrected files, and mark a speaker Done only after reading the generated SRT files back from GitHub or matching their blob hashes to the tested sandbox output.

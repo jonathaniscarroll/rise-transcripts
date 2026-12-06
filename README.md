@@ -35,7 +35,7 @@ Keep existing filename spelling and case for source references. Ignore files beg
 9. Validate the complete outputs. Check sequential cue numbers, expected cue counts, SRT timestamp syntax, positive durations, nonempty text, and exact timestamp preservation when retiming was not authorized. Flag pre-existing overlaps, new overlaps, excessive reading speed, and awkward line breaks. Aim for two display lines and roughly 42 characters per line where feasible; these are project review targets, not certification to a broadcaster's specification. Never drop content merely to pass a formatting check. When the source files are available in the sandbox, run scripts/apply_corrections.py on a copy and diff every changed cue before committing.
 10. Review the diff against the originals and prior corrected versions. Ensure nothing is missing, duplicated, reordered, silently fact-checked, or left as machine-translation nonsense. When a whole-cue correction row replaces a cue, confirm that every original word that should survive is still present: such a row replaces the whole cue, including lines the editor did not retype. Prefer word-level rows for small fixes. Report unresolved uncertainty markers and whether audio was checked. Mark work as an editorial draft until the required review is complete.
 11. Prepare the corrected SRT files and relevant documentation changes. Obtain any confirmation required by the connector before committing the exact approved content. Prefer direct file commits; use generation workflows only when appropriate and explicitly approved. Do not add automation or broaden token permissions silently.
-12. Verify the actual repository results after committing. If a workflow generates the files, read the generated SRT files back from GitHub and compare them with the originals, not just the workflow commit. If the connector truncates the read-back, say which cues were checked and compare the blob hash or size with the tested sandbox output. Report the output paths and verified commit. Never say 'uploaded', 'committed', or 'finished' when the action is only proposed, queued, or unverified.
+12. Verify the actual repository results after committing. If a workflow generates the files, read the generated SRT files back from GitHub and compare them with the originals, not just the workflow commit. If the connector truncates the read-back, compare the generated files' blob hashes with the tested sandbox output (a matching hash proves the files are identical) and say which method was used. Report the output paths and verified commit. Never say 'uploaded', 'committed', or 'finished' when the action is only proposed, queued, or unverified.
 
 ## Generation automation
 
@@ -54,13 +54,14 @@ Status meanings:
 - Provisional: plausible contextual reading; do not apply globally without review.
 - Needs audio/context: not resolved; keep out of automatic replacements.
 
-The entries below carry forward decisions and sources from the Tonya, Kim and Dana reviews. Their scope and uncertainty are intentional.
+The entries below carry forward decisions and sources from the Tonya, Kim, Dana and Henri reviews. Their scope and uncertainty are intentional.
 
 | English / source form | French / preferred treatment | Meaning and usage | Status / evidence |
 | --- | --- | --- | --- |
 | Tonya Paris | Tonya Paris | Presenter's name; not 'Tanya Pierce'. | Verified spelling: S1, S2. |
 | Kim Cain | Kim Cain | Presenter; talk 'The Black Default'. | Verified spelling and title: S1. |
 | Dana Edmonds | Dana Edmonds | Presenter. The programme title is 'Rhythm Travels Yet Leaves Traces: Remixing the Diaspora'; she says 'Rhythms Travel Yet Leave Traces: Remix in the Diaspora', and the corrected files keep her spoken wording. | Verified name and programme title: S1. |
+| Henri Pardo | Henri Pardo | Presenter; actor, writer and director of the film Kanaval. | Verified name: S1; film role: S11, S12. |
 | SamQwan / Sam'Gwan | Preserve the verified chosen spelling in context. | Public artist-name variants exist; the stage-name passage in the transcript is not thereby resolved. | Verified public name, needs audio for the spoken introduction: S2. |
 | Eddy Firmin | Eddy Firmin | Symposium participant; do not substitute Eddie without evidence. | Verified spelling: S1. |
 | Wendi Lee Wilson | Wendi Lee Wilson | Symposium participant; Wendi is the documented first-name spelling. | Verified spelling: S1. |
@@ -109,6 +110,13 @@ The entries below carry forward decisions and sources from the Tonya, Kim and Da
 | Soul Train; Don Cornelius; DJ Kool Herc; Kurtis Blow, 'The Breaks'; Frankie Knuckles; The Warehouse | Keep names and titles; 'Soul Train' without translation | Hip-hop and house music figures and places Dana names; 'the hippest trip in America' is Soul Train's tagline (transcript: 'hippies trip'). Dana's dates (for example house music in the 1970s) are hers and are not fact-checked. | Project convention: not source-checked in this task. |
 | house, house mother / house father, ballroom, realness, cipher, B-boys / B-girls | house; « house mother » (mère de la maison) / « house father » (père de la maison); ballroom; « realness »; cipher (le cercle); B-boys / B-girls | Ballroom and hip-hop community terms. Do not translate 'house' as 'maison' when it means house music or a ballroom house, and do not use 'mère au foyer'. | Project convention. |
 | sampling / sample / trace | échantillonnage / échantillon / trace | Dana uses 'trace' for what remains and 'sampling' for the practice; keep the pair consistent. | Project convention. |
+| Kanaval (film); Rico; Erzulie; Rayan Dieudonné | Kanaval; Rico; Erzulie; Rayan Dieudonné | Henri's 2023 film, which centres on Rico, a young boy who emigrates with his mother Erzulie from Haiti to a small town in Quebec. Rico is played by Rayan Dieudonné, so the transcripts' 'Ryan' is 'Rayan'. In the talk Henri names the actor only as 'Ryan', so the surname is kept out of the subtitles. | Verified: S12 (Henri, about 12:09 and 13:29). |
+| Zab Maboungou | Zab Maboungou (written 'Zab' in the subtitles, as spoken) | Montreal choreographer, dancer and founder of Compagnie Danse Nyata Nyata; Henri says 'she'. The French transcript's 'chorégraphié un danseur' is corrected to 'la chorégraphe et danseuse Zab'. | Probable identification from context; the spoken name is only 'Zab' (Henri, about 05:09). Evidence: S13. |
+| Nèg Mawon (maroon) | Nèg Mawon; des marrons | Haitian Creole term for a runaway slave and revolutionary figure; the transcripts gave 'neck Mahone', 'Nygma' and, in French, 'bordeaux'. 'Nèg' (man) is also the word Henri discusses as the 'n word back home'. | Provisional spelling, fits the passages on the call to revolution and 'maroons everywhere' (Henri, about 22:07, 25:33 and 25:37). |
+| lwa; Ezili (Ezili Dantor) | lwa; Ezili | Spirits of Haitian Vodou that 'ride' a person like a horse; Ezili Dantor is the warrior spirit with scars on her cheek who defends women and children. The transcripts gave 'lua', 'Lula', 'easily', 'Silly' and, in French, 'Le bête'. | Verified background: S14. Reading of 'Lula' and 'easily' as Ezili is provisional (Henri, about 09:13, 22:47 and 23:08). |
+| lakay | « Lakay » | Haitian Creole for 'home', which Henri says derives from 'la case'; the transcript gave 'LA' and 'La Casa, the cage'. Whether he said 'case' (hut) or 'cage' is unresolved. | Provisional (Henri, about 14:59). |
+| Meisner technique; Neighborhood Playhouse | technique Meisner; Neighborhood Playhouse | Acting technique and school Henri names; 'acting is doing'. | Project convention: not source-checked in this task (Henri, about 02:05). |
+| the D.R. (Dominican Republic) | la R.D. (République dominicaine) | The transcripts gave 'Dr.', 'a doctor' and 'Doctor Who' for 'D.R.'; the French also gave 'chez un médecin'. The film was shot in the Dominican Republic and Canada; Santo Domingo is Henri's own mention. | Verified shoot country: S12 (Henri, about 17:22 to 20:05). |
 
 ### Evidence used for entries
 
@@ -132,6 +140,14 @@ S9: Harris Neck Land Trust, 'Amelia's Song' (1933 recording by Lorenzo Turner; A
 
 S10: Smithsonian Magazine, 'How the Memory of a Song Reunited Two Women Separated by the Trans-Atlantic Slave Trade' (29 February 2024): https://www.smithsonianmag.com/history/how-the-memory-of-a-song-reunited-two-women-separated-by-the-trans-atlantic-slave-trade-180983864/
 
+S11: Radio-Canada, 'Kanaval : d'Haïti au Québec, le déracinement à hauteur d'enfant' (3 May 2024; read as a search-result excerpt): https://ici.radio-canada.ca/nouvelle/2069718/kanaval-film-henri-pardo-haiti-quebec
+
+S12: Wikipedia, 'Kanaval (film)' (director, cast, plot summary, Dominican Republic and Canada shoot; read in full): https://en.wikipedia.org/wiki/Kanaval_(film)
+
+S13: Compagnie Danse Nyata Nyata, about Zab Maboungou (read as a search-result excerpt): https://www.nyata-nyata.org/en/zab-maboungou
+
+S14: Wikipedia, 'Ezili Dantor' (read as a search-result excerpt): https://en.wikipedia.org/wiki/Ezili_Dantor
+
 These references support specific spelling/context decisions, not all historical, legal, or genealogical assertions made in a presentation. If a reference is unavailable, state that rather than claiming a new verification.
 
 ### Add a glossary entry
@@ -153,6 +169,7 @@ Do not store unnecessary personal or genealogical information. Record only what 
 - Tonya Paris: uses she/her; French uses feminine agreement for her own statements.
 - Kim Cain: speaks of herself as a Black woman; the existing French translation used masculine agreement for her own statements, which the corrected French changes to feminine. Timecodes cited above are approximate.
 - Dana Edmonds: speaks of herself as a woman (nervous, 'when I was a little girl', 'I'm 59'); the existing French mostly used feminine agreement but missed several places (for example 'désolé', 'déçu', 'devenu musicien', 'sorti'), now corrected. Her sister is in the room.
+- Henri Pardo: speaks of himself as a man ('a man', 'my son Noah'); the existing French used feminine agreement once ('spirituelle'), now corrected. He sometimes addresses audience members and his mother in the second person, and he switches between 'you' and 'vous' in the French, so check who is addressed before changing a pronoun. He mentions reverting to French.
 
 ## Unresolved items carried from Tonya
 
@@ -167,6 +184,10 @@ Preserve the distinction between editorial repair and factual review for claims 
 ## Unresolved items carried from Dana
 
 The dance name and the phrase 'sick, sick Lily' (marked [phrase unclear]; the dance was perhaps 'shake' plus a word, and the Zulu 'Lele' passage is related); the venue 'the fly center' and the equipment word 'Emax' (marked); the phrase 'the whole point was the disc' (marked); 'Sound off, my sister remembers or not' (changed to 'Not sure if my sister remembers or not'); 'around 60 or 6 years old' (changed to '5 or 6' because she says she is 59 and the song is from 1972); the Mary Moran interview clip, about 08:44 to 09:30, whose transcription is unreliable (marked at its first cue, otherwise left as transcribed); the rhythm name after 'It's called' and the counting passage '3123 121231 2312' (name marked, count left as transcribed); the film 'North Rejoice' (marked [title unclear]); 'what's boiled' (marked); 'the backtest' (read as 'back to the'); 'Stanley messed me up' (not resolved; Stanley Wany is another presenter); 'LL's' for 'El'; 'above the Jackson 100%' (read as 'about the Jackson 5— 100%', the '100%' possibly being her sister's reply); and the unfinished ending at 31:01. The attribution of 'I find sampling as archival' is unclear, so the French drops the guillemets that implied the drummer said it. The English transcript has 443 cues and the French 453; neither was re-segmented.
+
+## Unresolved items carried from Henri
+
+Marked in the files: 'Baloo' in the westerns remark; 'monarch' before 'my ego' (about 02:31); the Montreal district ('EST', about 05:23); 'Machias' in the carnival costumes (possibly papier-mâché); the word after 'lens' and 'Tarik' near the start of the carnival clip (about 21:29 to 21:49; 'Arawak ... without the H' is left as transcribed); '203 hundred years old' (about 22:55); 'Monsieur. Say' in the domino scene (about 24:02); and the French rendering of 'my first aid' (about 19:09; possibly 'first AD', so the French is marked). Not marked but doubtful: 'Universidad' for the school (about 00:10); 'God is Haiti within me' (possibly 'the gods of Haiti'); 'on page D, but sand' (about 04:37); 'He's not fun' (about 15:16); 'Pinon' (about 16:02); 'We la Concorde' (about 25:23); and 'put it in the border' (read as 'bordel'). The readings 'lwa' for 'lua', 'It'll ride you' for 'Silly will ride you', 'Ezili' for 'Lula' and 'easily', 'Nèg Mawon' for 'neck Mahone' and 'Nygma', and 'Molière' for 'Malaya' are provisional and need audio. The attribution in the heritage passage (who says 'your heritage is poverty, trauma' and who says 'I got a son', about 10:00 to 10:10) is a judgement call in the French. The English transcript has 473 cues and the French 472; neither was re-segmented. Henri's factual claims (for example about the young actor's journey, the kidnapping remark and the carnival history) are his own and were not fact-checked.
 
 ## Completion message
 
