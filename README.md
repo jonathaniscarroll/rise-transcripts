@@ -11,7 +11,7 @@ This document is the project's shared terminology record. Update it when a task 
 ## Repository layout
 
 - Root SRT files: original inputs. Do not overwrite, rename, or delete them without explicit approval.
-- corrected/<speaker>-en.srt and corrected/<speaker>-fr.srt: corrected deliverables. Use -es or another appropriate language code when required; do not assume every pair is English/French.
+- corrected/<speaker>-en.srt and corrected/<speaker>-fr.srt: corrected deliverables. Use -es or another appropriate language code when required; do not assume every pair is English/French. For Julio the original is Spanish (julio-es.srt) and the existing translation is English (julio-en.srt).
 - corrections/<speaker>-<lang>.txt: reviewed cue-level corrections that the generator applies to a root SRT file (see below).
 - scripts/: reproducible correction or validation scripts.
 - .github/workflows/: automation. Inspect relevant workflows before changing files that may trigger them.
@@ -54,7 +54,7 @@ Status meanings:
 - Provisional: plausible contextual reading; do not apply globally without review.
 - Needs audio/context: not resolved; keep out of automatic replacements.
 
-The entries below carry forward decisions and sources from the Tonya, Kim, Dana and Henri reviews. Their scope and uncertainty are intentional.
+The entries below carry forward decisions and sources from the Tonya, Kim, Dana, Henri and Julio reviews. Their scope and uncertainty are intentional.
 
 | English / source form | French / preferred treatment | Meaning and usage | Status / evidence |
 | --- | --- | --- | --- |
@@ -62,8 +62,9 @@ The entries below carry forward decisions and sources from the Tonya, Kim, Dana 
 | Kim Cain | Kim Cain | Presenter; talk 'The Black Default'. | Verified spelling and title: S1. |
 | Dana Edmonds | Dana Edmonds | Presenter. The programme title is 'Rhythm Travels Yet Leaves Traces: Remixing the Diaspora'; she says 'Rhythms Travel Yet Leave Traces: Remix in the Diaspora', and the corrected files keep her spoken wording. | Verified name and programme title: S1. |
 | Henri Pardo | Henri Pardo | Presenter; actor, writer and director of the film Kanaval. | Verified name: S1; film role: S11, S12. |
+| Julio E. Pereyra Silva | Julio E. Pereyra Silva | Presenter; one of the three curators of Montevideo Muntu (the transcripts and translations show 'Julio Pereyra' in some sources). | Verified name and curator role: S15. |
 | SamQwan / Sam'Gwan | Preserve the verified chosen spelling in context. | Public artist-name variants exist; the stage-name passage in the transcript is not thereby resolved. | Verified public name, needs audio for the spoken introduction: S2. |
-| Eddy Firmin | Eddy Firmin | Symposium participant; do not substitute Eddie without evidence. | Verified spelling: S1. |
+| Eddy Firmin | Eddy Firmin | Symposium participant; do not substitute Eddie without evidence. In Julio's thanks the transcript says 'Eddie', possibly the same person; left as transcribed. | Verified spelling: S1. |
 | Wendi Lee Wilson | Wendi Lee Wilson | Symposium participant; Wendi is the documented first-name spelling. | Verified spelling: S1. |
 | NSCAD | NSCAD | Preserve the institutional acronym; not NASCAR (recurs in Tonya and Kim). | Verified institution/context: S1, S2. |
 | Institute for the Study of Canadian Slavery | Retain the official English name unless an official French name is verified. | Institution named in NSCAD's account of Tonya's residency; do not invent an official French title. | Verified official English name: S2. |
@@ -87,9 +88,9 @@ The entries below carry forward decisions and sources from the Tonya, Kim, Dana 
 | one R / two Rs in Paris / Parris | un R / deux R | Surname spelling discussion; not hours, air, or art. Do not normalize distinct family spellings without evidence. | Contextual decision from Tonya, about 18:19 and 37:38. |
 | Taurus | Taureau | Probable reading of 'tourist' in the personality/astrological remarks. | Provisional: Tonya, about 21:31 and 29:10; needs audio. |
 | tinctures | teintures; teintures médicinales | Probable reading of 'tensions' in the medicinal-preparation passage. | Provisional: Tonya, about 39:49 onward; needs audio. |
-| infungibility / infungible practice | Record the presenter's established French term before choosing a preferred equivalent. | Central symposium terminology; do not silently substitute non-fungible-token terminology or collapse theoretical distinctions. | Needs presentation-specific definition and bilingual source. |
+| infungibility / infungible practice | Record the presenter's established French term before choosing a preferred equivalent. In Spanish, Julio's transcript has 'infungible' (see the Julio entry below). | Central symposium terminology; do not silently substitute non-fungible-token terminology or collapse theoretical distinctions. | Needs presentation-specific definition and bilingual source. |
 | Nnedi Okorafor; Africanfuturism / Africanfuturist | Nnedi Okorafor; africanfuturisme / africanfuturiste | Nigerian-American author who coined the term and distinguishes it from Afrofuturism. The transcript gave 'Nita Okafor' and 'African Futurism / African futurist'; the coined form is one word. Kim says the term is 'capitalized'; keep her wording. | Verified spelling: S5 (Kim, about 05:40 to 06:20). |
-| Afrofuturism | afrofuturisme | Distinct from Africanfuturism (Kim's source says it focuses on the Black diasporic experience). | Project convention. |
+| Afrofuturism | afrofuturisme (Spanish: afrofuturismo) | Distinct from Africanfuturism (Kim's source says it focuses on the Black diasporic experience). Julio names it as one of the exhibition's three axes. | Project convention. |
 | George Elliott Clarke | George Elliott Clarke | Poet and writer; not 'Eliot'. | Verified spelling: S6 (Kim, about 08:28). |
 | Beatrice Chancy | Beatrice Chancy | Verse play and opera by Clarke (libretto); not 'Beaches Clancy'. Keep the title untranslated. | Verified title: S6 (Kim, about 09:39 to 09:49). |
 | Measha Brueggergosman | Measha Brueggergosman | Soprano who sang the title role in the opera's premiere; transcript gave 'Misha. Bruce.' | Verified spelling and role: S6; the audio of the two-cue name is not checked (Kim, about 09:53). |
@@ -117,6 +118,16 @@ The entries below carry forward decisions and sources from the Tonya, Kim, Dana 
 | lakay | « Lakay » | Haitian Creole for 'home', which Henri says derives from 'la case'; the transcript gave 'LA' and 'La Casa, the cage'. Whether he said 'case' (hut) or 'cage' is unresolved. | Provisional (Henri, about 14:59). |
 | Meisner technique; Neighborhood Playhouse | technique Meisner; Neighborhood Playhouse | Acting technique and school Henri names; 'acting is doing'. | Project convention: not source-checked in this task (Henri, about 02:05). |
 | the D.R. (Dominican Republic) | la R.D. (République dominicaine) | The transcripts gave 'Dr.', 'a doctor' and 'Doctor Who' for 'D.R.'; the French also gave 'chez un médecin'. The film was shot in the Dominican Republic and Canada; Santo Domingo is Henri's own mention. | Verified shoot country: S12 (Henri, about 17:22 to 20:05). |
+| Montevideo Muntu; MUMI (Museo de las Migraciones) | Montevideo Muntu (title kept); Museo de las Migraciones (MUMI) | Participatory exhibition on Afro Montevideo for the city's 300th anniversary; opened 23 May 2024. 'Muntu' is the Bantu term for 'person', which Julio links to Bantu philosophy. The transcripts gave 'Montu', 'Mundo' and 'Montevideo Montu'. English: 'Museum of Migrations'. | Verified: S15 (Julio, about 01:04, 02:56 and 03:54). |
+| sanseviera / sansevieria; espada de San Jorge | sanseviera; « espada de San Jorge » (Saint George's sword) | The plant at the centre of the exhibition. The transcripts gave 'San Severa', 'san severas' and 'the severe plant'; 'San Salvador' in the interpreter's English is left as transcribed. In English the form 'sansevieria' is used. Spanish: espada de San Jorge, as Julio says it is called in Uruguay and Brazil. | Provisional spelling of the plant name; the common name is from Julio's own explanation (Julio, about 00:52, 04:22, 13:42 and 31:12). |
+| infungible (Spanish) | infungible (Spanish form); keep the symposium's term in other languages unless an official equivalent is chosen | Julio says the term the organizers chose for the meeting 'worked' for his exhibition because the plant stayed alive as it passed from nursery to museum to homes. The transcripts gave 'infundirle', 'infusing you', 'infuse you' and 'to instill'. | Provisional: inferred from context and the symposium's theme; needs audio (Julio, about 17:00, 21:42 and 22:26). |
+| Nuestra Raza | Nuestra Raza (title kept) | Afro-Uruguayan periodical (1917, then 1933 to 1948). Julio calls the oldest book in the exhibition a compilation of this newspaper; the date he gives is 1920 and is left as spoken. The transcripts gave 'our race' and 'Okay Race'. | Verified title: S16 (Julio, about 10:15 to 10:26). |
+| Changó, el gran putas; Manuel Zapata Olivella | Changó, el gran putas (title kept in Spanish); Manuel Zapata Olivella | Novel by the Colombian writer; the transcripts gave 'El Gran Putas de Manual Zapata' and 'The Great Whores of Manual Zapata'. Julio refers to its idea of 'mundo' (world) linking the living, the dead, animals, plants and objects. | Verified title: S17 (an excerpt only; Julio, about 17:50). |
+| Luiz Rufino | Luiz Rufino | Brazilian pedagogue whom Julio cites on the crossroads (encruzilhada) as a field of invention; the transcripts gave 'Luis Rufino'. The Brazilian spelling is used. | Project convention: not source-checked in this task (Julio, about 15:50). |
+| Lélia Gonzalez | Lélia Gonzalez | Brazilian intellectual named in the children's comics and books passage; the transcripts gave 'Lelia González'. | Project convention: not source-checked in this task (Julio, about 11:08). |
+| Nicolas Bourriaud (relational aesthetics) | Nicolas Bourriaud; esthétique relationnelle | The reading 'Nicolas Bourriaud' replaces 'Nicolás' because the next lines discuss 'relational aesthetics' and art opening 'social interstices'. Julio's wording is not checked against Bourriaud's text. | Provisional (Julio, about 20:03 to 20:35). |
+| lengua de suegra (mother-in-law's tongue) | « langue de belle-mère » (mother-in-law's tongue) | The nickname of the plant that an audience member says is also used in her home; the transcript gave 'lengua segura' and 'safe language'. Julio adds that his wife is a feminist and does not let him say it. The French form is a suggested equivalent, not verified. | Provisional: needs audio (Julio, about 31:12 to 31:29). |
+| Ogún (Ogun) | Ogún (Spanish); Ogun (English) | Orisha associated with the plant and with protection, as Julio says. | Project convention: not source-checked in this task (Julio, about 13:42). |
 
 ### Evidence used for entries
 
@@ -148,6 +159,12 @@ S13: Compagnie Danse Nyata Nyata, about Zab Maboungou (read as a search-result e
 
 S14: Wikipedia, 'Ezili Dantor' (read as a search-result excerpt): https://en.wikipedia.org/wiki/Ezili_Dantor
 
+S15: Intendencia de Montevideo, 'Exposición Montevideo Muntu' (opening 23 May 2024 at the MUMI; curators Fernanda Olivar, Julio Pereyra and María Nela Lebeque; read as a search-result excerpt): https://montevideo.gub.uy/noticias/sociedad/exposicion-montevideo-muntu ; MUMI exhibitions page: https://mumi.montevideo.gub.uy/exposiciones ; arteinformado listing with 'Julio E. Pereyra Silva': https://www.arteinformado.com/agenda/f/montevideo-muntu-241864
+
+S16: Wikipedia (es), 'Nuestra Raza' (Uruguayan periodical, 1917 and 1933 to 1948; read as a search-result excerpt): https://es.wikipedia.org/wiki/Nuestra_Raza ; Redalyc article on the periodical: https://www.redalyc.org/journal/5255/525558151012/
+
+S17: Memorias, Congreso Internacional Negritudes Latinoamericanas (excerpt that names 'Changó, el gran putas'; the author attribution to Zapata Olivella is general knowledge and was not read in this source): https://www.academia.edu/79097008/MEMORIAS_CONGRESO_INTERNACIONAL_NEGRITUDES_LATINOAMERICANAS
+
 These references support specific spelling/context decisions, not all historical, legal, or genealogical assertions made in a presentation. If a reference is unavailable, state that rather than claiming a new verification.
 
 ### Add a glossary entry
@@ -170,6 +187,7 @@ Do not store unnecessary personal or genealogical information. Record only what 
 - Kim Cain: speaks of herself as a Black woman; the existing French translation used masculine agreement for her own statements, which the corrected French changes to feminine. Timecodes cited above are approximate.
 - Dana Edmonds: speaks of herself as a woman (nervous, 'when I was a little girl', 'I'm 59'); the existing French mostly used feminine agreement but missed several places (for example 'désolé', 'déçu', 'devenu musicien', 'sorti'), now corrected. Her sister is in the room.
 - Henri Pardo: speaks of himself as a man ('a man', 'my son Noah'); the existing French used feminine agreement once ('spirituelle'), now corrected. He sometimes addresses audience members and his mother in the second person, and he switches between 'you' and 'vous' in the French, so check who is addressed before changing a pronoun. He mentions reverting to French.
+- Julio E. Pereyra Silva: speaks Spanish and refers to his wife and daughter ('mi esposa', 'mi hija'). An interpreter and colleagues interject in English and Spanish, so both files mix the two languages; interpreter passages were left as transcribed except for clear name and term fixes. In the English file a grandmother is 'she' (her gender comes from the Spanish 'mi abuela'), and the three curators are described as Black.
 
 ## Unresolved items carried from Tonya
 
@@ -188,6 +206,10 @@ The dance name and the phrase 'sick, sick Lily' (marked [phrase unclear]; the da
 ## Unresolved items carried from Henri
 
 Marked in the files: 'Baloo' in the westerns remark; 'monarch' before 'my ego' (about 02:31); the Montreal district ('EST', about 05:23); 'Machias' in the carnival costumes (possibly papier-mâché); the word after 'lens' and 'Tarik' near the start of the carnival clip (about 21:29 to 21:49; 'Arawak ... without the H' is left as transcribed); '203 hundred years old' (about 22:55); 'Monsieur. Say' in the domino scene (about 24:02); and the French rendering of 'my first aid' (about 19:09; possibly 'first AD', so the French is marked). Not marked but doubtful: 'Universidad' for the school (about 00:10); 'God is Haiti within me' (possibly 'the gods of Haiti'); 'on page D, but sand' (about 04:37); 'He's not fun' (about 15:16); 'Pinon' (about 16:02); 'We la Concorde' (about 25:23); and 'put it in the border' (read as 'bordel'). The readings 'lwa' for 'lua', 'It'll ride you' for 'Silly will ride you', 'Ezili' for 'Lula' and 'easily', 'Nèg Mawon' for 'neck Mahone' and 'Nygma', and 'Molière' for 'Malaya' are provisional and need audio. The attribution in the heritage passage (who says 'your heritage is poverty, trauma' and who says 'I got a son', about 10:00 to 10:10) is a judgement call in the French. The English transcript has 473 cues and the French 472; neither was re-segmented. Henri's factual claims (for example about the young actor's journey, the kidnapping remark and the carnival history) are his own and were not fact-checked.
+
+## Unresolved items carried from Julio
+
+Marked in the files: the musicians 'Martiño Dávila', 'Tótem' and 'Dayan Boric Golden Heights' (about 12:19 to 12:32); the Brazilian author 'Márcio de Jabón' (about 13:28); the word 'la era' in 'La planta de la era no resuelve sus tensiones' (about 16:14); and the missing word before 'no es lo inmutable' (about 16:20). Not marked but doubtful: 'Eddie' (and 'Eddie Trading') in the thanks (about 00:14 and 00:27); 'Ella es de estar' (about 04:18); 'Si tienes todo mi te use' (about 05:17); the 'Si en España colocamos 300 libros' exchange (about 08:29); the date 1920 for the oldest book (about 10:01); 'cross line' for the crossroads (about 15:57 to 16:02); 'En otros estudiamos a la tierra' (about 29:47); and the closing exchange about feminist and 'féminas' (about 31:27 to 31:39). The readings 'infungible' for 'infundirle', 'lengua de suegra' for 'lengua segura', 'Al ser arrancada' for 'No ser arrancaba', 'Nicolas Bourriaud' for 'Nicolás', 'Luiz Rufino', 'Ogun' (spelled 'Ogún' in Spanish), 'casi no había puertas' for 'casi novia puertas', and 'What do we have in common' for 'What do we have income' are provisional and need audio. In the English file, 'doors' and 'curtains' follow the corrected Spanish rather than the interpreter's garbled English. The English interpretation passages are largely unreliable and were not rewritten. The Spanish transcript has 543 cues and the English 507; neither was re-segmented. Julio's factual claims (for example the 300 books for the 300th anniversary and the dates of Nuestra Raza) are his own and were not fact-checked.
 
 ## Completion message
 

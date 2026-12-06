@@ -1,6 +1,6 @@
 # Transcript status
 
-Last updated: 2026-12-05. Speaker names come from the NSCAD RISE Symposium II programme (README source S1) where one is listed. All corrected files are text-only editorial drafts and have not been checked against audio.
+Last updated: 2026-12-06. Speaker names come from the NSCAD RISE Symposium II programme (README source S1) where one is listed. All corrected files are text-only editorial drafts and have not been checked against audio.
 
 Status values: Done (corrected files generated and verified on GitHub), In progress (work committed but not yet fully verified), To do.
 
@@ -10,7 +10,7 @@ Status values: Done (corrected files generated and verified on GitHub), In progr
 | 2 | Kim Cain | kim.srt / kim-fr.srt | Done | corrected/kim-en.srt, corrected/kim-fr.srt (generated in commit 76d9e2960eaf471ddf19e1a71d1b30ba9c8f8e59) | English read back in full from GitHub after the cue 160 fix; unresolved names listed in README. |
 | 3 | Dana Edmonds | dana.srt / dana-fr.srt | In progress | corrected/dana-en.srt, corrected/dana-fr.srt | Generated (commit eed6aba3768973c3a9f87d689c7085d2878c0882). English read back through cue 381 only; the connector truncates the rest. French read-back still to do; file sizes match the tested versions. Source files were attached in chat. |
 | 4 | Henri Pardo | henri.srt / henri-fr.srt | Done | corrected/henri-en.srt, corrected/henri-fr.srt (generated in commit ca6e7bc8094c2dca011696ca7f4e13daa5463f78) | Source files were attached in chat. The generated files' blob hashes (97ab8323... and 2b0d509e...) equal the files tested and reviewed cue by cue in the sandbox. Unresolved names listed in README. |
-| 5 | Julio E. Pereyra Silva | Julio-en.srt / Julio-spanish.srt | To do | | Language direction to confirm from content. |
+| 5 | Julio E. Pereyra Silva | Julio-spanish.srt (original, Spanish) / Julio-en.srt (existing English translation) | Done | corrected/julio-es.srt, corrected/julio-en.srt (corrections committed in 22cef059c36765e0194b95605c3bdd29b3ed0119) | Source files were attached in chat. The generated files' blob hashes (cf5fc8a5... and fa5b9a13...) equal the files tested and reviewed cue by cue in the sandbox. No French file exists and none was requested. Both files contain interleaved English interpretation from the session, left as transcribed. Unresolved names listed in README. |
 | 6 | Frédéric Lefrançois | frederic.srt / frederic-fr.srt | To do | | About 40 KB. |
 | 7 | Sébastien Lefèvre | sebastian.srt / sebastian-fr.srt | To do | | About 41 KB. |
 | 8 | Sobaz Benjamin | sobaz.srt / sobaz-fr.srt | To do | | About 48 KB. |
